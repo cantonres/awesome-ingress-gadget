@@ -148,7 +148,7 @@
           "description": "A Telegram group entry verifier using a Mini App and image question to block spam bots.",
           "description_zh": "基于小程序与图片问答的 Telegram 入群验证工具，用于拦截垃圾机器人。",
           "tags": ["telegram", "bot", "verification"],
-          "image": "assets/xm-gatekeeper.png",
+          "image": "assets/xm-gatekeeper.jpg",
           "added": "2026-11-24",
           "updated": null,
           "maintainedBy": null,

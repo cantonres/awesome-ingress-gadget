@@ -62,17 +62,27 @@ function checkImages() {
 function stageAssets() {
   const destDir = path.join(root, 'docs', 'assets');
   fs.mkdirSync(destDir, { recursive: true });
+  const needed = new Set();
   let copied = 0;
   for (const category of categories) {
     for (const item of category.items) {
       if (!item.image) continue;
+      const file = path.basename(item.image);
+      needed.add(file);
       const src = path.join(root, item.image);
       if (!fs.existsSync(src)) continue;
-      fs.copyFileSync(src, path.join(destDir, path.basename(item.image)));
+      fs.copyFileSync(src, path.join(destDir, file));
       copied++;
     }
   }
-  return copied;
+  let removed = 0;
+  for (const file of fs.readdirSync(destDir)) {
+    if (!needed.has(file)) {
+      fs.unlinkSync(path.join(destDir, file));
+      removed++;
+    }
+  }
+  return { copied, removed };
 }
 
 const T = {
@@ -417,14 +427,14 @@ a:hover{text-decoration:underline}
 function main() {
   console.log('Building from data/projects.json…');
   const missing = checkImages();
-  const copied = stageAssets();
+  const { copied, removed } = stageAssets();
   fs.writeFileSync(path.join(root, 'README.md'), buildReadme('en'), 'utf8');
   fs.writeFileSync(path.join(root, 'README_zh.md'), buildReadme('zh'), 'utf8');
   fs.writeFileSync(path.join(root, 'docs', 'index.html'), buildHtml(), 'utf8');
   console.log('  wrote README.md');
   console.log('  wrote README_zh.md');
   console.log('  wrote docs/index.html');
-  console.log(`  staged ${copied} image(s) into docs/assets/`);
+  console.log(`  staged ${copied} image(s) into docs/assets/, removed ${removed} stale`);
   if (missing > 0) console.warn(`  ${missing} image(s) missing — build completed with warnings.`);
   else console.log('  all images present');
 }

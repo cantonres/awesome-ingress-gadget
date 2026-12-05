@@ -140,7 +140,7 @@ _1 个项目_
 
 ### [XM Gatekeeper](https://github.com/g0ddag/xm-gatekeeper)
 
-![XM Gatekeeper](assets/xm-gatekeeper.png)
+![XM Gatekeeper](assets/xm-gatekeeper.jpg)
 
 基于小程序与图片问答的 Telegram 入群验证工具，用于拦截垃圾机器人。
 

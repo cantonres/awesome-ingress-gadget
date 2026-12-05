@@ -12,11 +12,21 @@ Thanks for helping improve Awesome Ingress Gadget. This project is a curated, co
 
 1. Fork the repository and create a branch.
 2. Add an entry to `data/projects.json` under the most appropriate category. Do **not** edit `README.md` or `docs/index.html` — both are generated.
-3. Place a **real** preview image in `assets/` using a short lowercase slug (e.g. `assets/my-tool.png`). Use the site's favicon, Open Graph image, or a screenshot — not a generated placeholder. PNG or JPEG, square images preferred.
+3. Place a **real** preview image in `assets/` using a short lowercase slug (e.g. `assets/my-tool.png`). Follow the image priority below. Never use a generated placeholder.
 4. Run `node scripts/build.mjs` to regenerate `README.md`, `README_zh.md`, and `docs/index.html`.
 5. Commit all changed files (data, asset, and generated outputs) and open a pull request.
 
 Category titles and link labels also carry Chinese variants (`title_zh`, `label_zh`). Supply them when adding a category or link.
+
+### Image selection priority
+
+Entries render their preview at roughly 64×64 px, so square, compact images read best. Choose in this order:
+
+1. **The project's icon or favicon.** Prefer a square logo, app icon, or favicon (PNG/SVG/JPEG). This almost always looks best at small sizes.
+2. **Homepage screenshot or a signature site image.** If no icon exists, use a distinctive image from the site — a hero graphic, an Open Graph image, or a representative screenshot.
+3. **For repositories only:** check the README first. If it contains screenshots, use one of those. Only if the README has no usable image, fall back to the GitHub-generated Open Graph card.
+
+Save the chosen image into `assets/` with a short lowercase slug. Store the real image — do not generate a placeholder. Square images are preferred; wide screenshots are acceptable but will be center-cropped in the card view.
 
 ### Entry fields
 

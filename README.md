@@ -140,7 +140,7 @@ _1 project_
 
 ### [XM Gatekeeper](https://github.com/g0ddag/xm-gatekeeper)
 
-![XM Gatekeeper](assets/xm-gatekeeper.png)
+![XM Gatekeeper](assets/xm-gatekeeper.jpg)
 
 A Telegram group entry verifier using a Mini App and image question to block spam bots.
 
