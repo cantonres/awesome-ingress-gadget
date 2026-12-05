@@ -24,7 +24,11 @@ Entries render their preview at roughly 64×64 px, so square, compact images rea
 
 1. **The project's icon or favicon.** Prefer a square logo, app icon, or favicon (PNG/SVG/JPEG). This almost always looks best at small sizes.
 2. **Homepage screenshot or a signature site image.** If no icon exists, use a distinctive image from the site — a hero graphic, an Open Graph image, or a representative screenshot.
-3. **For repositories only:** check the README first. If it contains screenshots, use one of those. Only if the README has no usable image, fall back to the GitHub-generated Open Graph card.
+3. **For repositories only, follow this chain in order:**
+   1. Check the repository's own files for an icon or favicon (e.g. `public/favicon.svg`, `docs/logo.jpg`). If found, use it.
+   2. If there is no icon, check the repository or README for screenshots. If found, use one of those.
+   3. If there are no screenshots, check whether the repository has a demo site or social-media presence. If so, capture a screenshot of that page.
+   4. Only if none of the above exist, fall back to the GitHub-generated Open Graph card.
 
 Save the chosen image into `assets/` with a short lowercase slug. Store the real image — do not generate a placeholder. Square images are preferred; wide screenshots are acceptable but will be center-cropped in the card view.
 

@@ -80,7 +80,7 @@ _3 个项目_
 
 ### [Ingress Banner Atlas](https://github.com/cantonres/ingress-banner-atlas) *(维护者 [cantonres](https://github.com/cantonres))*
 
-![Ingress Banner Atlas](assets/banner-atlas.png)
+![Ingress Banner Atlas](assets/banner-atlas.svg)
 
 可检索、可筛选的 Ingress 拼图任务地图与统计视图。
 
@@ -108,7 +108,7 @@ _1 个项目_
 
 ### [Ingress GDPR Personal Data Visualizer](https://github.com/cantonres/ingress-gdpr-personal-data-visualizer) *(维护者 [cantonres](https://github.com/cantonres))*
 
-![Ingress GDPR Personal Data Visualizer](assets/gdpr-visualizer.png)
+![Ingress GDPR Personal Data Visualizer](assets/gdpr-visualizer.svg)
 
 交互式、本地优先的个人 Ingress GDPR 数据可视化工具，含地图、热力图与仪表盘。
 

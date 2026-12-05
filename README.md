@@ -80,7 +80,7 @@ A community platform for browsing, mapping, and tracking Ingress banner missions
 
 ### [Ingress Banner Atlas](https://github.com/cantonres/ingress-banner-atlas) *(maintained by [cantonres](https://github.com/cantonres))*
 
-![Ingress Banner Atlas](assets/banner-atlas.png)
+![Ingress Banner Atlas](assets/banner-atlas.svg)
 
 A searchable, filterable map and statistics view of Ingress banner missions.
 
@@ -108,7 +108,7 @@ _1 project_
 
 ### [Ingress GDPR Personal Data Visualizer](https://github.com/cantonres/ingress-gdpr-personal-data-visualizer) *(maintained by [cantonres](https://github.com/cantonres))*
 
-![Ingress GDPR Personal Data Visualizer](assets/gdpr-visualizer.png)
+![Ingress GDPR Personal Data Visualizer](assets/gdpr-visualizer.svg)
 
 An interactive, local-first visualization of personal Ingress GDPR exports with maps, heatmaps, and dashboards.
 
