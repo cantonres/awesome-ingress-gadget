@@ -1,0 +1,182 @@
+{
+  "meta": {
+    "name": "Awesome Ingress Gadget",
+    "description": "A curated collection of gadgets, tools, and resources for the Ingress community.",
+    "description_zh": "为 Ingress 玩家社区精选的小玩意儿、工具与资源。",
+    "generated": true
+  },
+  "categories": [
+    {
+      "id": "community-directories",
+      "title": "Community & Directories",
+      "title_zh": "社区与导航",
+      "items": [
+        {
+          "name": "Ingress Plus",
+          "url": "https://ingress.plus/",
+          "description": "A comprehensive collection of Ingress resources, badges, media, and tools.",
+          "description_zh": "Ingress 资源、徽章、媒体与工具的综合性集合。",
+          "tags": ["resources", "badges", "media", "community"],
+          "image": "assets/ingress-plus.png",
+          "added": "2026-11-24",
+          "updated": null,
+          "maintainedBy": null,
+          "links": [{ "label": "Website", "label_zh": "网站", "url": "https://ingress.plus/" }]
+        }
+      ]
+    },
+    {
+      "id": "badges-achievements",
+      "title": "Badges & Achievements",
+      "title_zh": "徽章与成就",
+      "items": [
+        {
+          "name": "BadgeLab",
+          "url": "https://badge.vtx.space/",
+          "description": "An Ingress badge and medal layout simulator with profile planning and screenshot import.",
+          "description_zh": "Ingress 徽章与奖牌布局模拟器，支持档案规划与截图导入。",
+          "tags": ["badges", "simulator", "profile"],
+          "image": "assets/badgelab.png",
+          "added": "2026-11-24",
+          "updated": null,
+          "maintainedBy": null,
+          "links": [{ "label": "Website", "label_zh": "网站", "url": "https://badge.vtx.space/" }]
+        },
+        {
+          "name": "Ingress Plus Badges",
+          "url": "https://ingress.plus/badges",
+          "description": "A curated catalog of Ingress badges compiled for the player community.",
+          "description_zh": "为玩家社区整理的 Ingress 徽章目录。",
+          "tags": ["badges", "catalog"],
+          "image": "assets/ingress-plus-badges.png",
+          "added": "2026-11-24",
+          "updated": null,
+          "maintainedBy": null,
+          "links": [{ "label": "Catalog", "label_zh": "目录", "url": "https://ingress.plus/badges" }]
+        }
+      ]
+    },
+    {
+      "id": "missions-banners",
+      "title": "Missions & Banners",
+      "title_zh": "任务与拼图",
+      "items": [
+        {
+          "name": "Bannergress",
+          "url": "https://bannergress.com/",
+          "description": "A community platform for browsing, mapping, and tracking Ingress banner missions.",
+          "description_zh": "用于浏览、地图标注与追踪 Ingress 拼图任务的社区平台。",
+          "tags": ["missions", "banners", "mapping"],
+          "image": "assets/bannergress.png",
+          "added": "2026-11-24",
+          "updated": null,
+          "maintainedBy": null,
+          "links": [{ "label": "Website", "label_zh": "网站", "url": "https://bannergress.com/" }]
+        },
+        {
+          "name": "Ingress Banner Atlas",
+          "url": "https://github.com/cantonres/ingress-banner-atlas",
+          "description": "A searchable, filterable map and statistics view of Ingress banner missions.",
+          "description_zh": "可检索、可筛选的 Ingress 拼图任务地图与统计视图。",
+          "tags": ["banners", "missions", "map", "statistics"],
+          "image": "assets/banner-atlas.png",
+          "added": "2026-11-24",
+          "updated": null,
+          "maintainedBy": "cantonres",
+          "links": [{ "label": "GitHub", "url": "https://github.com/cantonres/ingress-banner-atlas" }]
+        },
+        {
+          "name": "MD Atlas",
+          "url": "https://md-atlas.reiinoki.dpdns.org/",
+          "description": "An explorer for Ingress Mission Days with a map, archive, and calendar views.",
+          "description_zh": "Ingress Mission Day 探索工具，提供地图、档案与日历视图。",
+          "tags": ["missions", "mission-days", "map", "calendar"],
+          "image": "assets/md-atlas.png",
+          "added": "2026-11-24",
+          "updated": null,
+          "maintainedBy": null,
+          "links": [{ "label": "Website", "label_zh": "网站", "url": "https://md-atlas.reiinoki.dpdns.org/" }]
+        }
+      ]
+    },
+    {
+      "id": "data-visualization",
+      "title": "Data & Visualization",
+      "title_zh": "数据与可视化",
+      "items": [
+        {
+          "name": "Ingress GDPR Personal Data Visualizer",
+          "url": "https://github.com/cantonres/ingress-gdpr-personal-data-visualizer",
+          "description": "An interactive, local-first visualization of personal Ingress GDPR exports with maps, heatmaps, and dashboards.",
+          "description_zh": "交互式、本地优先的个人 Ingress GDPR 数据可视化工具，含地图、热力图与仪表盘。",
+          "tags": ["data", "visualization", "privacy", "local-first"],
+          "image": "assets/gdpr-visualizer.png",
+          "added": "2026-11-24",
+          "updated": null,
+          "maintainedBy": "cantonres",
+          "links": [{ "label": "GitHub", "url": "https://github.com/cantonres/ingress-gdpr-personal-data-visualizer" }]
+        }
+      ]
+    },
+    {
+      "id": "planning-utilities",
+      "title": "Planning & Utilities",
+      "title_zh": "规划与工具",
+      "items": [
+        {
+          "name": "AgentsKit",
+          "url": "https://agentskit.org/",
+          "description": "A planner for Ingress seasons with progress tracking, token estimation, and medal tier forecasts.",
+          "description_zh": "Ingress 赛季规划工具，支持进度跟踪、令牌估算与奖牌等级预测。",
+          "tags": ["planning", "season", "tokens", "medals"],
+          "image": "assets/agentskit.jpg",
+          "added": "2026-11-24",
+          "updated": null,
+          "maintainedBy": null,
+          "links": [{ "label": "Website", "label_zh": "网站", "url": "https://agentskit.org/" }]
+        }
+      ]
+    },
+    {
+      "id": "bots-automation",
+      "title": "Bots & Automation",
+      "title_zh": "机器人与自动化",
+      "items": [
+        {
+          "name": "XM Gatekeeper",
+          "url": "https://github.com/g0ddag/xm-gatekeeper",
+          "description": "A Telegram group entry verifier using a Mini App and image question to block spam bots.",
+          "description_zh": "基于小程序与图片问答的 Telegram 入群验证工具，用于拦截垃圾机器人。",
+          "tags": ["telegram", "bot", "verification"],
+          "image": "assets/xm-gatekeeper.png",
+          "added": "2026-11-24",
+          "updated": null,
+          "maintainedBy": null,
+          "links": [
+            { "label": "GitHub", "url": "https://github.com/g0ddag/xm-gatekeeper" },
+            { "label": "Telegram", "url": "https://t.me/XMGatekeeperBot" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "collections",
+      "title": "Collections",
+      "title_zh": "卡册收藏",
+      "items": [
+        {
+          "name": "Canton Cards",
+          "url": "https://cantonres.com/canton-ingress-cards/",
+          "description": "An archive of official and player cards, designed to be forked and adapted to other regions.",
+          "description_zh": "官方卡与玩家卡的档案库，可被其他地区玩家 fork 后改为本地版本。",
+          "tags": ["cards", "collection", "forkable"],
+          "image": "assets/canton-cards.png",
+          "added": "2026-11-24",
+          "updated": null,
+          "maintainedBy": "cantonres",
+          "links": [{ "label": "Website", "label_zh": "网站", "url": "https://cantonres.com/canton-ingress-cards/" }]
+        }
+      ]
+    }
+  ]
+}
