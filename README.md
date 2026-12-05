@@ -80,7 +80,7 @@ A community platform for browsing, mapping, and tracking Ingress banner missions
 
 ### [Ingress Banner Atlas](https://github.com/cantonres/ingress-banner-atlas) *(maintained by [cantonres](https://github.com/cantonres))*
 
-![Ingress Banner Atlas](assets/banner-atlas.svg)
+![Ingress Banner Atlas](assets/banner-atlas.png)
 
 A searchable, filterable map and statistics view of Ingress banner missions.
 
@@ -92,7 +92,7 @@ A searchable, filterable map and statistics view of Ingress banner missions.
 
 ### [MD Atlas](https://md-atlas.reiinoki.dpdns.org/)
 
-![MD Atlas](assets/md-atlas.png)
+![MD Atlas](assets/md-atlas.svg)
 
 An explorer for Ingress Mission Days with a map, archive, and calendar views.
 

@@ -80,7 +80,7 @@ _3 个项目_
 
 ### [Ingress Banner Atlas](https://github.com/cantonres/ingress-banner-atlas) *(维护者 [cantonres](https://github.com/cantonres))*
 
-![Ingress Banner Atlas](assets/banner-atlas.svg)
+![Ingress Banner Atlas](assets/banner-atlas.png)
 
 可检索、可筛选的 Ingress 拼图任务地图与统计视图。
 
@@ -92,7 +92,7 @@ _3 个项目_
 
 ### [MD Atlas](https://md-atlas.reiinoki.dpdns.org/)
 
-![MD Atlas](assets/md-atlas.png)
+![MD Atlas](assets/md-atlas.svg)
 
 Ingress Mission Day 探索工具，提供地图、档案与日历视图。
 
