@@ -1,13 +1,20 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { loadAndValidate } from './validate.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, '..');
-const dataPath = path.join(root, 'data', 'projects.json');
 
-const data = JSON.parse(fs.readFileSync(dataPath, 'utf8'));
+const loaded = loadAndValidate(root);
+if (loaded.errors.length) {
+  console.error(`Cannot build: data validation failed with ${loaded.errors.length} problem(s):`);
+  for (const error of loaded.errors) console.error(`  - ${error}`);
+  process.exit(1);
+}
+const data = loaded.projects;
 const categories = data.categories;
+const communities = loaded.communities.communities;
 
 function escapeHtml(value) {
   return String(value)
@@ -63,22 +70,6 @@ function linkLabel(link, lang) {
   return localized(link.label, link.label_zh, lang);
 }
 
-function checkImages() {
-  let missing = 0;
-  for (const category of categories) {
-    for (const item of category.items) {
-      if (!item.image) continue;
-      if (/^https?:\/\//i.test(item.image)) continue;
-      const imagePath = path.join(root, item.image);
-      if (!fs.existsSync(imagePath)) {
-        console.warn(`  [warn] missing image: ${item.image} (${item.name})`);
-        missing++;
-      }
-    }
-  }
-  return missing;
-}
-
 function stageAssets() {
   const destDir = path.join(root, 'docs', 'assets');
   fs.mkdirSync(destDir, { recursive: true });
@@ -86,35 +77,16 @@ function stageAssets() {
   let copied = 0;
   for (const category of categories) {
     for (const item of category.items) {
-      if (!item.image) continue;
-      if (/^https?:\/\//i.test(item.image)) continue;
       const file = path.basename(item.image);
       needed.add(file);
-      const src = path.join(root, item.image);
-      if (!fs.existsSync(src)) continue;
-      fs.copyFileSync(src, path.join(destDir, file));
+      fs.copyFileSync(path.join(root, item.image), path.join(destDir, file));
       copied++;
     }
   }
-  // Community logos from data/communities.json
-  const communitiesPath = path.join(root, 'data/communities.json');
-  if (fs.existsSync(communitiesPath)) {
-    const communities = JSON.parse(fs.readFileSync(communitiesPath, 'utf8'));
-    for (const c of communities.communities || []) {
-      if (!c.logo) continue;
-      const file = path.basename(c.logo);
-      needed.add(file);
-      const src = path.join(root, c.logo);
-      if (!fs.existsSync(src)) continue;
-      fs.copyFileSync(src, path.join(destDir, file));
-      copied++;
-    }
-  }
-  // Map marker icon
-  const markerIcon = path.join(root, 'assets/guangzhou-resistance.png');
-  if (fs.existsSync(markerIcon)) {
-    needed.add('guangzhou-resistance.png');
-    fs.copyFileSync(markerIcon, path.join(destDir, 'guangzhou-resistance.png'));
+  for (const community of communities) {
+    const file = path.basename(community.logo);
+    needed.add(file);
+    fs.copyFileSync(path.join(root, community.logo), path.join(destDir, file));
     copied++;
   }
   // Site favicon (SVG) referenced by the generated page
@@ -141,6 +113,17 @@ const CHANGELOG = {
     '### Added',
     '',
     '- **Automatic freshness for project dates.** GitHub-backed entries now refresh their "latest commit" date every day, so the list stays current without manual edits.',
+    '- **Ingress Guide**, **Ingress Game** and **Smurfling.Guide** — three guides to playing Ingress. Added to *Resources & Tutorials*.',
+    '- **Softspot Ingress** and **IITC Next**. Added to *Intel*.',
+    '- **Ingress Skills Graph** — a hexagonal skills graph generator. Added to *Personal Data*.',
+    '- **Shareable view links.** The address bar now keeps the current language and view, so a link opens the same page for whoever receives it.',
+    '- **Site favicon.**',
+    '',
+    '### Changed',
+    '',
+    '- **The list now contains 38 projects**, up from 32.',
+    '- **The Regional Communities map is now driven by `data/communities.json`**, so adding a community no longer needs a code change.',
+    '- **Contributors no longer commit generated files.** Pull requests change only `data/` and `assets/`; the READMEs and the site are rebuilt automatically after merge, and every pull request is validated.',
     '',
     '## [2026-12-09]',
     '',
@@ -172,6 +155,17 @@ const CHANGELOG = {
     '### 新增',
     '',
     '- **项目日期自动更新。** 带 GitHub 仓库的条目现在每日刷新「最新提交」日期，清单保持时效。',
+    '- **Ingress Guide**、**Ingress Game**、**Smurfling.Guide** —— 三个 Ingress 玩法指南。加入 *资料与教程*。',
+    '- **Softspot Ingress** 与 **IITC Next**。加入 *Intel*。',
+    '- **Ingress Skills Graph** —— 六边形技能图生成器。加入 *个人数据*。',
+    '- **可分享的视图链接。** 地址栏会保留当前语言与视图，对方打开链接看到的是同一页面。',
+    '- **站点图标。**',
+    '',
+    '### 变更',
+    '',
+    '- **清单现收录 38 个项目**，此前为 32 个。',
+    '- **地区社群地图改由 `data/communities.json` 驱动**，新增社群无需再改代码。',
+    '- **贡献者不再提交生成文件。** PR 只改 `data/` 与 `assets/`；README 与站点在合并后自动重建，每个 PR 都会自动校验。',
     '',
     '## [2026-12-09]',
     '',
@@ -201,7 +195,7 @@ const CHANGELOG = {
 
 const T = {
   en: {
-    nav: '[English](README.md) | [中文](README_zh.md) | [Changelog](#changelog)',
+    nav: (site) => `[Website](${site}) | [English](README.md) | [中文](README_zh.md) | [Changelog](#changelog)`,
     generated: 'This file is generated from `data/projects.json` by `scripts/build.mjs`. Do not edit it directly. See [contributing.md](contributing.md) to add a project.',
     contents: 'Contents',
     changelog: 'Changelog',
@@ -218,7 +212,7 @@ const T = {
     disclaimer: 'Fan-made and community-maintained. Not affiliated with Niantic, Inc. Ingress is a registered trademark of Niantic, Inc.'
   },
   zh: {
-    nav: '[English](README.md) | [中文](README_zh.md) | [更新日志](#更新日志)',
+    nav: (site) => `[网站](${site}#lang=zh) | [English](README.md) | [中文](README_zh.md) | [更新日志](#更新日志)`,
     generated: '本文件由 `scripts/build.mjs` 从 `data/projects.json` 生成，请勿直接编辑。添加项目请参阅 [contributing.md](contributing.md)。',
     contents: '目录',
     changelog: '更新日志',
@@ -267,7 +261,7 @@ function buildReadme(lang) {
   lines.push('');
   lines.push(desc);
   lines.push('');
-  lines.push(t.nav);
+  lines.push(t.nav(safeUrl(data.meta.site)));
   lines.push('');
   lines.push(`> ${t.generated}`);
   lines.push('');
@@ -312,10 +306,23 @@ function biAttr(en, zh) {
 function imageSrc(image) {
   const raw = String(image ?? '').trim();
   if (/^https?:\/\//i.test(raw)) return raw;
-  if (/^assets\/[A-Za-z0-9._-]+$/.test(raw)) return raw;
+  if (/^assets\/[A-Za-z0-9][A-Za-z0-9._-]*$/.test(raw)) return raw;
   unsafeUrlCount++;
   console.warn(`  [warn] unsafe image path rejected: ${raw.slice(0, 80)}`);
   return '';
+}
+
+// Serialized into an inline <script>; escape "<" so data can never close the script element.
+function communitiesForScript() {
+  const entries = communities.map((community) => ({
+    name: community.name,
+    name_zh: community.name_zh,
+    website: safeUrl(community.website),
+    logo: imageSrc(community.logo),
+    lat: community.position.lat,
+    lng: community.position.lng
+  }));
+  return JSON.stringify(entries).replaceAll('<', '\\u003c');
 }
 
 function buildCardHtml(item) {
@@ -693,15 +700,28 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
   var viewSub = document.getElementById('view-sub');
   var mapReady = false;
   var map = null;
-  var communityMarker = null;
+  var communities = ${communitiesForScript()};
+  var communityMarkers = [];
 
-  function popupHtml(){
+  function popupNode(community){
     var zh = document.documentElement.lang === 'zh-CN';
-    var name = zh ? '泛广州抵抗军' : 'Canton Resistance';
-    var visit = zh ? '访问网站' : 'Visit website';
-    return '<img class="popup-logo" src="assets/guangzhou-resistance.png" alt="' + name + ' logo">' +
-      '<strong>' + name + '</strong>' +
-      '<a href="https://cantonres.com/" target="_blank" rel="noopener">' + visit + ' ↗</a>';
+    var name = zh ? community.name_zh : community.name;
+    var wrap = document.createElement('div');
+    var logo = document.createElement('img');
+    logo.className = 'popup-logo';
+    logo.src = community.logo;
+    logo.alt = name + ' logo';
+    var title = document.createElement('strong');
+    title.textContent = name;
+    var link = document.createElement('a');
+    link.href = community.website;
+    link.target = '_blank';
+    link.rel = 'noopener';
+    link.textContent = (zh ? '访问网站' : 'Visit website') + ' ↗';
+    wrap.appendChild(logo);
+    wrap.appendChild(title);
+    wrap.appendChild(link);
+    return wrap;
   }
 
   function initMap(){
@@ -719,15 +739,19 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
       referrerPolicy: 'origin-when-cross-origin',
       attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors'
     }).addTo(map);
-    var icon = L.icon({
-      iconUrl: 'assets/guangzhou-resistance.png',
-      iconSize: [44, 44],
-      iconAnchor: [22, 22],
-      popupAnchor: [0, -24],
-      className: 'community-marker'
+    communityMarkers = communities.map(function(community){
+      var icon = L.icon({
+        iconUrl: community.logo,
+        iconSize: [44, 44],
+        iconAnchor: [22, 22],
+        popupAnchor: [0, -24],
+        className: 'community-marker'
+      });
+      var marker = L.marker([community.lat, community.lng], { icon: icon, title: community.name }).addTo(map);
+      // A function is re-evaluated on every open and update, so the popup follows the current language.
+      marker.bindPopup(function(){ return popupNode(community); });
+      return marker;
     });
-    communityMarker = L.marker([23.1291, 113.3236], { icon: icon, title: 'Canton Resistance' }).addTo(map);
-    communityMarker.bindPopup(popupHtml);
     map.invalidateSize();
   }
 
@@ -773,11 +797,9 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
     viewSub.textContent = isCommunities
       ? (lang === 'zh' ? '地图上的 Ingress 玩家社群。' : 'Ingress player communities on the map.')
       : (lang === 'zh' ? '共 ' + ${total} + ' 个项目，' + ${categories.length} + ' 个分类。' : ${total} + ' curated projects across ' + ${categories.length} + ' categories.');
-    if(isCommunities && communityMarker){
-      var isOpen = communityMarker.isPopupOpen();
-      communityMarker.setPopupContent(popupHtml());
-      if(isOpen) communityMarker.openPopup();
-    }
+    communityMarkers.forEach(function(marker){
+      if(marker.isPopupOpen()) marker.getPopup().update();
+    });
   };
 
   // Faction (ENL/RES) and theme (dark/light) switching, persisted
@@ -805,7 +827,6 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
 
 function main() {
   console.log('Building from data/projects.json…');
-  const missing = checkImages();
   const { copied, removed } = stageAssets();
   fs.writeFileSync(path.join(root, 'README.md'), buildReadme('en'), 'utf8');
   fs.writeFileSync(path.join(root, 'README_zh.md'), buildReadme('zh'), 'utf8');
@@ -813,11 +834,11 @@ function main() {
   console.log('  wrote README.md');
   console.log('  wrote README_zh.md');
   console.log('  wrote docs/index.html');
-  // Community map page is built by build-communities.mjs, invoked separately or via npm script.
   console.log(`  staged ${copied} image(s) into docs/assets/, removed ${removed} stale`);
-  if (missing > 0) console.warn(`  ${missing} image(s) missing — build completed with warnings.`);
-  else console.log('  all images present');
-  if (unsafeUrlCount > 0) console.warn(`  ${unsafeUrlCount} unsafe URL(s) rejected (see warnings above) — fix data/projects.json.`);
+  if (unsafeUrlCount > 0) {
+    console.error(`  ${unsafeUrlCount} unsafe URL(s) rejected (see warnings above) — fix the data files.`);
+    process.exitCode = 1;
+  }
 }
 
 main();

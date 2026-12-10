@@ -11,10 +11,14 @@ Thanks for helping improve Awesome Ingress Gadget. This project is a curated, co
 ## Adding a project
 
 1. Fork the repository and create a branch.
-2. Add an entry to `data/projects.json` under the most appropriate category. Do **not** edit `README.md` or `docs/index.html` — both are generated.
+2. Add an entry to `data/projects.json` under the most appropriate category.
 3. Place a **real** preview image in `assets/` using a short lowercase slug (e.g. `assets/my-tool.png`). Follow the image priority below. Never use a generated placeholder.
-4. Run `node scripts/build.mjs` to regenerate `README.md`, `README_zh.md`, and `docs/index.html`.
-5. Commit all changed files (data, asset, and generated outputs) and open a pull request.
+4. Run `node scripts/validate.mjs` to check your entry. It needs Node.js 22 or newer and no dependencies.
+5. Commit only your changes under `data/` and `assets/`, and open a pull request.
+
+Do **not** commit `README.md`, `README_zh.md`, `docs/index.html` or anything in `docs/assets/`. They are generated, and are rebuilt automatically once your pull request is merged; a pull request that changes them fails its check. To preview the result locally, run `node scripts/build.mjs` and open `docs/index.html`, then discard the generated changes with `git checkout -- README.md README_zh.md docs && git clean -fd docs/assets` before committing.
+
+To add a regional community to the map, add an entry to `data/communities.json` and its logo to `assets/` in the same way.
 
 Category titles and link labels also carry Chinese variants (`title_zh`, `label_zh`). Supply them when adding a category or link.
 
@@ -59,7 +63,7 @@ Save the chosen image into `assets/` with a short lowercase slug. Store the real
 
 ## Pull requests
 
-Fill in the pull request template. Reviews are lightweight, but incomplete entries may be asked for clarification. There is no automated gate at this time; this may change as the list grows.
+Fill in the pull request template. Every pull request is checked automatically: the data files are validated, the build is run, and generated files must be left untouched. Reviews are lightweight, but incomplete entries may be asked for clarification.
 
 ## License
 

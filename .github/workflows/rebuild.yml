@@ -1,6 +1,12 @@
-name: Update project commit dates
+name: Rebuild generated files
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'data/**'
+      - 'assets/**'
+      - 'scripts/**'
   schedule:
     # 02:00 UTC daily (10:00 Beijing time)
     - cron: '0 2 * * *'
@@ -9,12 +15,19 @@ on:
 permissions:
   contents: write
 
+# Runs push their result to main, so they must not overlap.
+concurrency:
+  group: rebuild-generated-files
+  cancel-in-progress: false
+
 jobs:
-  update:
+  rebuild:
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
+        with:
+          ref: main
 
       - name: Set up Node.js
         uses: actions/setup-node@v4
@@ -22,6 +35,7 @@ jobs:
           node-version: '22'
 
       - name: Update last-commit dates from GitHub API
+        if: github.event_name != 'push'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node scripts/update-commits.mjs
@@ -33,10 +47,11 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data/projects.json README.md README_zh.md docs/index.html docs/assets/
+          git add -A data/projects.json README.md README_zh.md docs/index.html docs/assets
           if git diff --cached --quiet; then
             echo 'No changes to commit.'
           else
-            git commit -m "chore: refresh project last-commit dates [skip ci]"
+            git commit -m "chore: rebuild generated files [skip ci]"
+            git pull --rebase origin main
             git push
           fi
