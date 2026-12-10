@@ -2,7 +2,7 @@
 
 为 Ingress 玩家社区精选的小玩意儿、工具与资源。
 
-[English](README.md) | [中文](README_zh.md) | [Changelog](CHANGELOG.md)
+[English](README.md) | [中文](README_zh.md) | [更新日志](#更新日志)
 
 > 本文件由 `scripts/build.mjs` 从 `data/projects.json` 生成，请勿直接编辑。添加项目请参阅 [contributing.md](contributing.md)。
 
@@ -25,11 +25,9 @@
 
 ## 资料与教程
 
-_4 个项目_
+_7 个项目_
 
 ### [Ingress Plus](https://ingress.plus/)
-
-![Ingress Plus](assets/ingress-plus.png)
 
 Ingress 资源、徽章、媒体与工具的综合性集合。
 
@@ -41,8 +39,6 @@ Ingress 资源、徽章、媒体与工具的综合性集合。
 
 ### [Ingress Wiki](https://ingress.wiki/)
 
-![Ingress Wiki](assets/ingress-wiki.svg)
-
 开放、由玩家社区维护的 Ingress 维基。
 
 **标签:** `wiki` · `reference` · `community`
@@ -51,8 +47,6 @@ Ingress 资源、徽章、媒体与工具的综合性集合。
 
 
 ### [Ingress Wiki (Fandom)](https://ingress.fandom.com/wiki/Main_Page)
-
-![Ingress Wiki (Fandom)](assets/ingress-fandom.webp)
 
 托管于 Fandom 的 Ingress 玩家维基，涵盖游戏背景、机制与术语。
 
@@ -63,8 +57,6 @@ Ingress 资源、徽章、媒体与工具的综合性集合。
 
 ### [Ingress Index](https://t.me/s/ingressindex)
 
-![Ingress Index](assets/ingressindex.jpg)
-
 索引 Ingress 工具、机器人与社区资源的 Telegram 频道。
 
 **标签:** `telegram` · `index` · `community` · `resources`
@@ -72,13 +64,38 @@ Ingress 资源、徽章、媒体与工具的综合性集合。
 **链接:** [Telegram](https://t.me/s/ingressindex)
 
 
+### [Ingress Guide](https://ingress.guide/)
+
+多语言 Ingress 入门到进阶玩法指南。
+
+**标签:** `guide` · `beginner` · `multilingual` · `tutorial`
+
+**链接:** [网站](https://ingress.guide/)
+
+
+### [Ingress Game](https://ingressgame.com/)
+
+Ingress 玩法社区指南：占领传送门、建造控制场、加入 Resistance，适用于 Android 与 iOS。
+
+**标签:** `guide` · `beginner` · `gameplay` · `tutorial`
+
+**链接:** [网站](https://ingressgame.com/)
+
+
+### [Smurfling.Guide](https://smurfling.guide/)
+
+百科式 Ingress 攻略站，涵盖扫描器、入侵、链接、控制场、装备与术语，支持英文与西语。
+
+**标签:** `guide` · `wiki` · `encyclopedia` · `terminology` · `multilingual`
+
+**链接:** [网站](https://smurfling.guide/)
+
+
 ## Intel
 
-_1 个项目_
+_3 个项目_
 
 ### [IITC (Community Edition)](https://iitc.app/)
-
-![IITC (Community Edition)](assets/iitc.png)
 
 Ingress Intel Total Conversion——扩展 Ingress 情报地图的浏览器插件，由社区维护。
 
@@ -88,13 +105,29 @@ Ingress Intel Total Conversion——扩展 Ingress 情报地图的浏览器插�
 
 <sub>最新提交 2026-12-09</sub>
 
+### [Softspot Ingress](https://softspot.nl/ingress/)
+
+Softspot 提供的 Ingress 工具合集，包括任务拼图裁切等特工资源。
+
+**标签:** `intel` · `tools` · `utilities` · `resources`
+
+**链接:** [网站](https://softspot.nl/ingress/)
+
+
+### [IITC Next](https://iitcnext.homans.world/)
+
+Ingress Intel Total Conversion 的新一代版本，提供更新的情报地图体验。
+
+**标签:** `iitc` · `intel-map` · `browser` · `plugin`
+
+**链接:** [网站](https://iitcnext.homans.world/)
+
+
 ## 个人数据
 
-_5 个项目_
+_6 个项目_
 
 ### [AgentRank](https://agentrank.cradlelabs.com/)
-
-![AgentRank](assets/agentrank.png)
 
 非官方 Ingress 特工竞技排行榜，支持上传数据、全球排名与城市/阵营对比。
 
@@ -105,8 +138,6 @@ _5 个项目_
 
 ### [Ingress Agent Ranking](https://www.luizcasara.com/ingress/ranking)
 
-![Ingress Agent Ranking](assets/ingress-ranking.png)
-
 公开的 Ingress 特工数据实时排行，按建造、摧毁、探索、入侵、连线与控制区域五个维度对比 AP 等统计指标。
 
 **标签:** `ranking` · `statistics` · `comparison` · `agent-stats`
@@ -116,8 +147,6 @@ _5 个项目_
 
 ### [Agent Stats](https://www.agent-stats.com/)
 
-![Agent Stats](assets/agent-stats.png)
-
 为 Ingress 特工提供游戏统计与成长概览的工具。
 
 **标签:** `stats` · `profile` · `progress`
@@ -126,8 +155,6 @@ _5 个项目_
 
 
 ### [Ingress GDPR Personal Data Visualizer](https://github.com/cantonres/ingress-gdpr-personal-data-visualizer) *(维护者 [cantonres](https://github.com/cantonres))*
-
-![Ingress GDPR Personal Data Visualizer](assets/gdpr-visualizer.svg)
 
 交互式、本地优先的个人 Ingress GDPR 数据可视化工具，含地图、热力图与仪表盘。
 
@@ -139,8 +166,6 @@ _5 个项目_
 
 ### [Ingress AP Round](https://nigh.github.io/ingress-ap-round/)
 
-![Ingress AP Round](assets/ap-round.svg)
-
 规划工具，计算要达成指定 AP 目标需要执行哪些游戏操作。
 
 **标签:** `ap` · `planner` · `calculator`
@@ -149,13 +174,20 @@ _5 个项目_
 
 <sub>最新提交 2026-08-07</sub>
 
+### [Ingress Skills Graph](https://cantonres.com/ingress-skills-graph/) *(维护者 [cantonres](https://github.com/cantonres))*
+
+Ingress 六边形技能图生成器——粘贴特工资料或自定义轴，导出透明高清 PNG。
+
+**标签:** `skills` · `hexagon` · `generator` · `visualization` · `profile`
+
+**链接:** [网站](https://cantonres.com/ingress-skills-graph/)
+
+
 ## 徽章与成就
 
 _2 个项目_
 
 ### [BadgeLab](https://badge.vtx.space/)
-
-![BadgeLab](assets/badgelab.png)
 
 Ingress 徽章与奖牌布局模拟器，支持档案规划与截图导入。
 
@@ -165,8 +197,6 @@ Ingress 徽章与奖牌布局模拟器，支持档案规划与截图导入。
 
 
 ### [Ingress Plus Badges](https://ingress.plus/badges)
-
-![Ingress Plus Badges](assets/ingress-plus-badges.png)
 
 为玩家社区整理的 Ingress 徽章目录。
 
@@ -181,8 +211,6 @@ _5 个项目_
 
 ### [Bannergress](https://bannergress.com/)
 
-![Bannergress](assets/bannergress.png)
-
 用于浏览、地图标注与追踪 Ingress 拼图任务的社区平台。
 
 **标签:** `missions` · `banners` · `mapping`
@@ -192,8 +220,6 @@ _5 个项目_
 <sub>最新提交 2026-11-10</sub>
 
 ### [Ingress Banner Atlas](https://github.com/cantonres/ingress-banner-atlas) *(维护者 [cantonres](https://github.com/cantonres))*
-
-![Ingress Banner Atlas](assets/banner-atlas.png)
 
 可检索、可筛选的 Ingress 拼图任务地图与统计视图。
 
@@ -205,8 +231,6 @@ _5 个项目_
 
 ### [OpenBanners](https://www.openbanners.org/)
 
-![OpenBanners](assets/openbanners.svg)
-
 开源前端，可按地点查找 Ingress 拼图、规划 Mission Day，并用 OpenBanners Overlay 实地走访。
 
 **标签:** `banners` · `missions` · `map` · `open-source`
@@ -217,8 +241,6 @@ _5 个项目_
 
 ### [Mission Banner Cropper](https://softspot.nl/ingress/bannercropper/)
 
-![Mission Banner Cropper](assets/bannercropper.png)
-
 改进版任务拼图裁切工具，修正 Ingress Prime 徽章间距并增加额外功能。
 
 **标签:** `banners` · `cropper` · `tool`
@@ -227,8 +249,6 @@ _5 个项目_
 
 
 ### [Ultimate Mission Maker](https://umm.vashiru.tech/)
-
-![Ultimate Mission Maker](assets/umm.jpg)
 
 IITC 插件，用于设计 Ingress 任务拼图并导出 JSON，可导入 Niantic MAT 自动填充任务，避开 MAT 自带地图的缺陷。
 
@@ -243,8 +263,6 @@ _4 个项目_
 
 ### [MD Atlas](https://md-atlas.reiinoki.dpdns.org/)
 
-![MD Atlas](assets/md-atlas.svg)
-
 Ingress Mission Day 探索工具，提供地图、档案与日历视图。
 
 **标签:** `missions` · `mission-days` · `map` · `calendar`
@@ -255,8 +273,6 @@ Ingress Mission Day 探索工具，提供地图、档案与日历视图。
 
 ### [Mission Day Sites](https://missionday.site/)
 
-![Mission Day Sites](assets/missionday-site.png)
-
 按地区、季度与类型整理的历史及即将举办的 Mission Day 活动目录。
 
 **标签:** `mission-day` · `events` · `directory`
@@ -266,8 +282,6 @@ Ingress Mission Day 探索工具，提供地图、档案与日历视图。
 
 ### [Guangzhou Mission Day 2026](https://gzmd.boki.one/)
 
-![Guangzhou Mission Day 2026](assets/gzmd.png)
-
 广州 Mission Day 2026 指南：24 个任务、交互地图、美食与交通指引。
 
 **标签:** `mission-day` · `guangzhou` · `guide`
@@ -276,8 +290,6 @@ Ingress Mission Day 探索工具，提供地图、档案与日历视图。
 
 
 ### [MDTrace](https://szres.github.io/MDtrace-Data/)
-
-![MDTrace](assets/mdtrace.png)
 
 静态面板，每 5 分钟从 Ingress Intel 采集 Mission Day 任务完成数、评分、节奏、地图与天气数据。
 
@@ -293,8 +305,6 @@ _2 个项目_
 
 ### [AgentsKit](https://agentskit.org/)
 
-![AgentsKit](assets/agentskit.jpg)
-
 Ingress 赛季规划工具，支持进度跟踪、令牌估算与奖牌等级预测。
 
 **标签:** `planning` · `season` · `tokens` · `medals`
@@ -303,8 +313,6 @@ Ingress 赛季规划工具，支持进度跟踪、令牌估算与奖牌等级预
 
 
 ### [Ingress Anomaly Stats](https://linktr.ee/ingressanomalystats)
-
-![Ingress Anomaly Stats](assets/anomaly-stats.avif)
 
 Ingress 异常活动档案库。
 
@@ -319,8 +327,6 @@ _2 个项目_
 
 ### [Ingress Shards Map](https://ingress-shards.github.io/)
 
-![Ingress Shards Map](assets/ingress-shards.png)
-
 交互式碎片事件地图，追踪各赛季碎片的移动、连线、得分与站点统计。
 
 **标签:** `shards` · `map` · `events` · `statistics`
@@ -330,8 +336,6 @@ _2 个项目_
 <sub>最新提交 2026-12-07</sub>
 
 ### [Ingress Shards Map (i18n)](https://shards.ingress.observer/)
-
-![Ingress Shards Map (i18n)](assets/ingress-shards-i18n.png)
 
 碎片地图的 fork 改进版，提供多语言界面与社区增量改进。
 
@@ -347,8 +351,6 @@ _1 个项目_
 
 ### [IngressFS](https://globalresonator.com/ifs/)
 
-![IngressFS](assets/globalresonator.png)
-
 Global Resonator 的 Ingress First Saturday（FS）活动资讯站。
 
 **标签:** `events` · `first-saturday` · `community`
@@ -362,8 +364,6 @@ _3 个项目_
 
 ### [Ingress Glyph Tools](https://gm9.github.io/ingress-glyph-tools/)
 
-![Ingress Glyph Tools](assets/glyph-tools.png)
-
 Ingress 图纹（Glyph）的 JavaScript 库与工具，提供输入板与图纹码生成。
 
 **标签:** `glyph` · `tool` · `library` · `input`
@@ -374,8 +374,6 @@ Ingress 图纹（Glyph）的 JavaScript 库与工具，提供输入板与图纹�
 
 ### [The Glyphtionary](http://glyphtionary.com/)
 
-![The Glyphtionary](assets/glyphtionary.ico)
-
 全面的 Ingress 图纹（Glyph）列表，持续收录游戏内外公布的图纹。
 
 **标签:** `glyph` · `reference` · `dictionary`
@@ -384,8 +382,6 @@ Ingress 图纹（Glyph）的 JavaScript 库与工具，提供输入板与图纹�
 
 
 ### [Dynamic Glyph](https://glyph.szres.org/)
-
-![Dynamic Glyph](assets/dynamic-glyph.png)
 
 iOS 工具，在每次入侵后读取物品面板、统计获得的物资并保留入侵记录。
 
@@ -401,8 +397,6 @@ _1 个项目_
 
 ### [XM Gatekeeper](https://github.com/g0ddag/xm-gatekeeper)
 
-![XM Gatekeeper](assets/xm-gatekeeper.jpg)
-
 基于小程序与图片问答的 Telegram 入群验证工具，用于拦截垃圾机器人。
 
 **标签:** `telegram` · `bot` · `verification`
@@ -417,8 +411,6 @@ _2 个项目_
 
 ### [Canton Cards](https://cantonres.com/canton-ingress-cards/) *(维护者 [cantonres](https://github.com/cantonres))*
 
-![Canton Cards](assets/canton-cards.png)
-
 官方卡与玩家卡的档案库，可被其他地区玩家 fork 后改为本地版本。
 
 **标签:** `cards` · `collection` · `forkable`
@@ -429,14 +421,44 @@ _2 个项目_
 
 ### [Ingress Swag](https://www.ingress-swag.com/)
 
-![Ingress Swag](assets/ingress-swag.png)
-
 Ingress 实体周边与收藏卡数据库。
 
 **标签:** `swag` · `cards` · `merchandise`
 
 **链接:** [网站](https://www.ingress-swag.com/)
 
+
+## 更新日志
+
+## [2026-12-10]
+
+### 新增
+
+- **项目日期自动更新。** 带 GitHub 仓库的条目现在每日刷新「最新提交」日期，清单保持时效。
+
+## [2026-12-09]
+
+### 新增
+
+- **四套视觉主题。** 可在阵营 **ENL**（绿）/ **RES**（蓝）与**暗色**/**明亮**模式间切换，选择会在本机记住。
+- **Ingress Anomaly Stats** —— Ingress 异常活动档案库，另有配套时间线页。加入 *活动：异常*。
+- **Ingress Index** —— 索引 Ingress 工具、机器人与社区资源的 Telegram 频道。加入 *资料与教程*。
+- **Ultimate Mission Maker** —— IITC 插件，用于设计任务拼图并导出到 Niantic MAT。加入 *拼图任务*。
+- 侧栏新增「欢迎提交项目」按钮，指向贡献指南。
+
+### 变更
+
+- **重组为 12 个分类**，活动（任务日、异常、碎片战、首周六）、图纹与个人数据划分更清晰。侧栏与中英 README 同步。
+- **清单现收录 32 个项目**，最初为 29 个。
+- **地区社群地图**放大，标记弹窗显示大尺寸社群标志。
+- 点击侧栏目录不再把中文界面切回英文。
+- 中文 README 目录链接现在可正确跳转。
+
+## [2026-12-04]
+
+### 新增
+
+- **首次公开发布**：Ingress 小玩意儿、工具与资源精选清单，含中英 README 与项目网站，支持搜索与标签筛选。
 
 ## 许可
 

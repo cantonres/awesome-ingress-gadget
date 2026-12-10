@@ -117,6 +117,13 @@ function stageAssets() {
     fs.copyFileSync(markerIcon, path.join(destDir, 'guangzhou-resistance.png'));
     copied++;
   }
+  // Site favicon (SVG) referenced by the generated page
+  const faviconSvg = path.join(root, 'assets/favicon.svg');
+  if (fs.existsSync(faviconSvg)) {
+    needed.add('favicon.svg');
+    fs.copyFileSync(faviconSvg, path.join(destDir, 'favicon.svg'));
+    copied++;
+  }
   let removed = 0;
   for (const file of fs.readdirSync(destDir)) {
     if (!needed.has(file)) {
@@ -127,11 +134,77 @@ function stageAssets() {
   return { copied, removed };
 }
 
+const CHANGELOG = {
+  en: [
+    '## [2026-12-10]',
+    '',
+    '### Added',
+    '',
+    '- **Automatic freshness for project dates.** GitHub-backed entries now refresh their "latest commit" date every day, so the list stays current without manual edits.',
+    '',
+    '## [2026-12-09]',
+    '',
+    '### Added',
+    '',
+    '- **Four visual themes.** Switch between **ENL** (green) and **RES** (blue) faction palettes, and between **dark** and **light** modes. Your choice is remembered on this device.',
+    '- **Ingress Anomaly Stats** — an archive of Ingress anomalies, with a companion timeline page. Added to *Events: Anomaly*.',
+    '- **Ingress Index** — a Telegram channel indexing Ingress tools, bots, and community resources. Added to *Resources & Tutorials*.',
+    '- **Ultimate Mission Maker** — an IITC plugin for designing mission banners and exporting them to Niantic MAT. Added to *Mission Banners*.',
+    '- **"Contribute a project" button** in the sidebar, linking to the contribution guide.',
+    '',
+    '### Changed',
+    '',
+    '- **Reorganized into 12 categories** with a clearer split for events (Mission Day, Anomaly, Shard Event, First Saturday), glyphs, and personal data. The sidebar and both READMEs follow the same structure.',
+    '- **The list now contains 32 projects**, up from the initial 29.',
+    '- **Regional Communities map** is now larger and shows a full-size community logo in each marker’s popup.',
+    '- Clicking a category in the sidebar now keeps the current language instead of switching back to English.',
+    '- Table-of-contents links in the Chinese README now jump to the correct sections.',
+    '',
+    '## [2026-12-04]',
+    '',
+    '### Added',
+    '',
+    '- **Initial public release** of the list: a curated set of Ingress gadgets, tools, and resources, with English and Chinese READMEs and a project website. Search and tag filtering were available from the start.'
+  ].join('\n'),
+  zh: [
+    '## [2026-12-10]',
+    '',
+    '### 新增',
+    '',
+    '- **项目日期自动更新。** 带 GitHub 仓库的条目现在每日刷新「最新提交」日期，清单保持时效。',
+    '',
+    '## [2026-12-09]',
+    '',
+    '### 新增',
+    '',
+    '- **四套视觉主题。** 可在阵营 **ENL**（绿）/ **RES**（蓝）与**暗色**/**明亮**模式间切换，选择会在本机记住。',
+    '- **Ingress Anomaly Stats** —— Ingress 异常活动档案库，另有配套时间线页。加入 *活动：异常*。',
+    '- **Ingress Index** —— 索引 Ingress 工具、机器人与社区资源的 Telegram 频道。加入 *资料与教程*。',
+    '- **Ultimate Mission Maker** —— IITC 插件，用于设计任务拼图并导出到 Niantic MAT。加入 *拼图任务*。',
+    '- 侧栏新增「欢迎提交项目」按钮，指向贡献指南。',
+    '',
+    '### 变更',
+    '',
+    '- **重组为 12 个分类**，活动（任务日、异常、碎片战、首周六）、图纹与个人数据划分更清晰。侧栏与中英 README 同步。',
+    '- **清单现收录 32 个项目**，最初为 29 个。',
+    '- **地区社群地图**放大，标记弹窗显示大尺寸社群标志。',
+    '- 点击侧栏目录不再把中文界面切回英文。',
+    '- 中文 README 目录链接现在可正确跳转。',
+    '',
+    '## [2026-12-04]',
+    '',
+    '### 新增',
+    '',
+    '- **首次公开发布**：Ingress 小玩意儿、工具与资源精选清单，含中英 README 与项目网站，支持搜索与标签筛选。'
+  ].join('\n')
+};
+
 const T = {
   en: {
-    nav: '[English](README.md) | [中文](README_zh.md) | [Changelog](CHANGELOG.md)',
+    nav: '[English](README.md) | [中文](README_zh.md) | [Changelog](#changelog)',
     generated: 'This file is generated from `data/projects.json` by `scripts/build.mjs`. Do not edit it directly. See [contributing.md](contributing.md) to add a project.',
     contents: 'Contents',
+    changelog: 'Changelog',
     project: 'project',
     projects: 'projects',
     maintained: 'maintained by',
@@ -145,9 +218,10 @@ const T = {
     disclaimer: 'Fan-made and community-maintained. Not affiliated with Niantic, Inc. Ingress is a registered trademark of Niantic, Inc.'
   },
   zh: {
-    nav: '[English](README.md) | [中文](README_zh.md) | [Changelog](CHANGELOG.md)',
+    nav: '[English](README.md) | [中文](README_zh.md) | [更新日志](#更新日志)',
     generated: '本文件由 `scripts/build.mjs` 从 `data/projects.json` 生成，请勿直接编辑。添加项目请参阅 [contributing.md](contributing.md)。',
     contents: '目录',
+    changelog: '更新日志',
     project: '个项目',
     projects: '个项目',
     maintained: '维护者',
@@ -167,8 +241,6 @@ function renderEntryMarkdown(item, lang) {
   const lines = [];
   const badges = item.maintainedBy ? ` *(${t.maintained} [${item.maintainedBy}](https://github.com/${item.maintainedBy}))*` : '';
   lines.push(`### [${item.name}](${safeUrl(item.url)})${badges}`);
-  lines.push('');
-  lines.push(`![${item.name}](${imageSrc(item.image)})`);
   lines.push('');
   lines.push(itemDescription(item, lang));
   lines.push('');
@@ -217,6 +289,10 @@ function buildReadme(lang) {
       lines.push(renderEntryMarkdown(item, lang));
     }
   }
+  lines.push(`## ${t.changelog}`);
+  lines.push('');
+  lines.push(CHANGELOG[lang]);
+  lines.push('');
   lines.push(`## ${t.license}`);
   lines.push('');
   lines.push(t.licenseText);
@@ -312,6 +388,9 @@ function buildHtml() {
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="origin-when-cross-origin">
 <title>${escapeHtml(data.meta.name)}</title>
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="icon" type="image/x-icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="assets/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Figtree:wght@400;500;600&family=Martian+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -335,11 +414,11 @@ a:hover{text-decoration:underline}
 body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(ellipse 70% 42% at 14% -8%,rgba(var(--accent-rgb),var(--glow-a)),transparent),radial-gradient(ellipse 60% 42% at 88% -4%,rgba(var(--sub-rgb),var(--glow-a)),transparent)}
 .layout{position:relative;z-index:1}
 .view-tabs{display:flex;gap:24px;margin-bottom:0}
-.view-tabs button{position:relative;border:none;background:transparent;color:var(--muted);font-family:var(--font-display);font-size:24px;font-weight:600;letter-spacing:-.03em;padding:0 0 6px;cursor:pointer;line-height:1.3;transition:color .18s ease}
-.view-tabs button::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform .22s ease}
-.view-tabs button:hover{color:var(--fg)}
-.view-tabs button.active{color:var(--fg)}
-.view-tabs button.active::after{transform:scaleX(1)}
+.view-tabs a{position:relative;border:none;background:transparent;color:var(--muted);font-family:var(--font-display);font-size:24px;font-weight:600;letter-spacing:-.03em;padding:0 0 6px;cursor:pointer;line-height:1.3;transition:color .18s ease}
+.view-tabs a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform .22s ease}
+.view-tabs a:hover{color:var(--fg);text-decoration:none}
+.view-tabs a.active{color:var(--fg)}
+.view-tabs a.active::after{transform:scaleX(1)}
 .map-view{display:none;position:relative}
 .map-view.active{display:block}
 #map{width:100%;height:calc(100vh - 210px);min-height:520px;border:1px solid var(--border);border-radius:8px;background:var(--surface)}
@@ -464,15 +543,15 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
     <div class="disclaimer">
       <span ${biAttr('Maintained by players with AI (errors possible). Not affiliated with Niantic, Inc. Ingress is a registered trademark of Niantic, Inc.', '玩家通过 AI 维护（可能有错）。与 Niantic, Inc. 无官方关联。Ingress 是 Niantic, Inc. 的注册商标。')}>Maintained by players with AI (errors possible). Not affiliated with Niantic, Inc. Ingress is a registered trademark of Niantic, Inc.</span>
       <br><br>
-      <a href="CHANGELOG.md" target="_blank" rel="noopener"><span ${biAttr('What’s new', '更新日志')}>What’s new</span> ↗</a>
+      <a id="changelog-link" href="https://github.com/cantonres/awesome-ingress-gadget/blob/main/README.md#changelog" data-en-href="https://github.com/cantonres/awesome-ingress-gadget/blob/main/README.md#changelog" data-zh-href="https://github.com/cantonres/awesome-ingress-gadget/blob/main/README_zh.md#%E6%9B%B4%E6%96%B0%E6%97%A5%E5%BF%97" target="_blank" rel="noopener"><span ${biAttr('What’s new', '更新日志')}>What’s new</span> ↗</a>
       <a href="https://github.com/cantonres/awesome-ingress-gadget" target="_blank" rel="noopener"><span ${biAttr('Source on GitHub', 'GitHub 仓库')}>Source on GitHub</span> ↗</a>
     </div>
   </aside>
   <main>
     <div class="content-header">
       <div class="view-tabs" role="tablist">
-        <button type="button" class="active" data-view="projects" role="tab" aria-selected="true"><span ${biAttr('Projects', '项目')}>Projects</span></button>
-        <button type="button" data-view="communities" role="tab" aria-selected="false"><span ${biAttr('Regional Communities', '地区社群')}>Regional Communities</span></button>
+        <a class="active" href="#lang=en&view=projects" data-view-href="projects" data-view="projects" role="tab" aria-selected="true"><span ${biAttr('Projects', '项目')}>Projects</span></a>
+        <a href="#lang=en&view=communities" data-view-href="communities" data-view="communities" role="tab" aria-selected="false"><span ${biAttr('Regional Communities', '地区社群')}>Regional Communities</span></a>
       </div>
       <p id="view-sub" ${biAttr(total + ' curated projects across ' + categories.length + ' categories.', '共 ' + total + ' 个项目，' + categories.length + ' 个分类。')}>${total} curated projects across ${categories.length} categories.</p>
     </div>
@@ -504,13 +583,19 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
     return params;
   }
 
-  function writeHash(lang, section){
+  function writeHash(lang, section, view){
     var parts = ['lang=' + lang];
     if(section) parts.push('section=' + section);
+    if(view === 'communities') parts.push('view=communities');
     var next = '#' + parts.join('&');
     if(location.hash !== next){
       history.replaceState(null, '', next);
     }
+    // Keep shareable hrefs on the view tabs in sync with the current language.
+    document.querySelectorAll('.view-tabs a[data-view-href]').forEach(function(a){
+      var v = a.getAttribute('data-view-href');
+      a.href = '#lang=' + lang + (v === 'communities' ? '&view=communities' : '');
+    });
   }
 
   function setLang(lang, updateHash){
@@ -523,9 +608,12 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
       button.classList.toggle('active', button.getAttribute('data-lang') === lang);
     });
     input.placeholder = input.getAttribute('data-ph-' + lang);
+    var changelogLink = document.getElementById('changelog-link');
+    if(changelogLink) changelogLink.href = changelogLink.getAttribute('data-' + lang + '-href');
     filter();
     var section = parseHash().section;
-    if(updateHash) writeHash(lang, section);
+    var currentView = document.getElementById('communities-view') && document.getElementById('communities-view').classList.contains('active') ? 'communities' : 'projects';
+    if(updateHash) writeHash(lang, section, parseHash().view || currentView);
   }
 
   function filter(){
@@ -589,6 +677,7 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
   window.addEventListener('hashchange', function(){
     var params = parseHash();
     setLang(params.lang || 'en', false);
+    setView(params.view || 'projects', false);
     if(params.section){
       var target = document.getElementById(params.section);
       if(target) target.scrollIntoView({behavior:'smooth', block:'start'});
@@ -598,7 +687,7 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
   setLang(parseHash().lang || 'en', true);
 
   // ---- View switching: projects <-> regional communities map ----
-  var viewTabs = Array.prototype.slice.call(document.querySelectorAll('.view-tabs button'));
+  var viewTabs = Array.prototype.slice.call(document.querySelectorAll('.view-tabs a'));
   var projectsView = document.getElementById('projects-view');
   var communitiesView = document.getElementById('communities-view');
   var viewSub = document.getElementById('view-sub');
@@ -642,7 +731,7 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
     map.invalidateSize();
   }
 
-  function setView(view){
+  function setView(view, updateHash){
     var isCommunities = view === 'communities';
     viewTabs.forEach(function(b){
       var on = b.getAttribute('data-view') === view;
@@ -660,11 +749,21 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
         ? '共 ' + ${total} + ' 个项目，' + ${categories.length} + ' 个分类。'
         : ${total} + ' curated projects across ' + ${categories.length} + ' categories.';
     }
+    if(updateHash){
+      writeHash(document.documentElement.lang === 'zh-CN' ? 'zh' : 'en', parseHash().section, view);
+    }
   }
 
   viewTabs.forEach(function(b){
-    b.addEventListener('click', function(){ setView(b.getAttribute('data-view')); });
+    b.addEventListener('click', function(e){
+      e.preventDefault();
+      setView(b.getAttribute('data-view'), true);
+    });
   });
+
+  // Open the view encoded in the URL on load (e.g. #lang=en&view=communities).
+  var initialView = parseHash().view;
+  if(initialView === 'projects' || initialView === 'communities') setView(initialView, false);
 
   // Keep view labels in sync when language changes
   var originalSetLang = setLang;

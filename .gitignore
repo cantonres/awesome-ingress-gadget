@@ -6,6 +6,7 @@
 docs/.workbuddy/
 docs/.workbuddy-ai/
 skills-lock.json
+designs/
 
 # Browser / headless check profiles (may contain Login Data, Cookies)
 .taste-skill/chrome-*/

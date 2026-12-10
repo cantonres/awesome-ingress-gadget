@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="origin-when-cross-origin">
 <title>Awesome Ingress Gadget</title>
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="icon" type="image/x-icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="assets/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Figtree:wght@400;500;600&family=Martian+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -28,11 +31,11 @@ a:hover{text-decoration:underline}
 body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(ellipse 70% 42% at 14% -8%,rgba(var(--accent-rgb),var(--glow-a)),transparent),radial-gradient(ellipse 60% 42% at 88% -4%,rgba(var(--sub-rgb),var(--glow-a)),transparent)}
 .layout{position:relative;z-index:1}
 .view-tabs{display:flex;gap:24px;margin-bottom:0}
-.view-tabs button{position:relative;border:none;background:transparent;color:var(--muted);font-family:var(--font-display);font-size:24px;font-weight:600;letter-spacing:-.03em;padding:0 0 6px;cursor:pointer;line-height:1.3;transition:color .18s ease}
-.view-tabs button::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform .22s ease}
-.view-tabs button:hover{color:var(--fg)}
-.view-tabs button.active{color:var(--fg)}
-.view-tabs button.active::after{transform:scaleX(1)}
+.view-tabs a{position:relative;border:none;background:transparent;color:var(--muted);font-family:var(--font-display);font-size:24px;font-weight:600;letter-spacing:-.03em;padding:0 0 6px;cursor:pointer;line-height:1.3;transition:color .18s ease}
+.view-tabs a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform .22s ease}
+.view-tabs a:hover{color:var(--fg);text-decoration:none}
+.view-tabs a.active{color:var(--fg)}
+.view-tabs a.active::after{transform:scaleX(1)}
 .map-view{display:none;position:relative}
 .map-view.active{display:block}
 #map{width:100%;height:calc(100vh - 210px);min-height:520px;border:1px solid var(--border);border-radius:8px;background:var(--surface)}
@@ -141,7 +144,7 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
       </div>
     </div>
     <label class="search-label" for="search" data-en="Search projects" data-zh="搜索项目">Search projects</label>
-    <input id="search" class="search" type="search" data-ph-en="Search 32 projects…" data-ph-zh="搜索 32 个项目…" placeholder="Search 32 projects…" aria-label="Search">
+    <input id="search" class="search" type="search" data-ph-en="Search 38 projects…" data-ph-zh="搜索 38 个项目…" placeholder="Search 38 projects…" aria-label="Search">
     <p class="toc-title" data-en="Contents" data-zh="目录">Contents</p>
     <nav class="toc">
         <a href="#resources-tutorials" data-section="resources-tutorials" data-en="Resources &amp; Tutorials" data-zh="资料与教程">Resources &amp; Tutorials</a>
@@ -168,21 +171,21 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
     <div class="disclaimer">
       <span data-en="Maintained by players with AI (errors possible). Not affiliated with Niantic, Inc. Ingress is a registered trademark of Niantic, Inc." data-zh="玩家通过 AI 维护（可能有错）。与 Niantic, Inc. 无官方关联。Ingress 是 Niantic, Inc. 的注册商标。">Maintained by players with AI (errors possible). Not affiliated with Niantic, Inc. Ingress is a registered trademark of Niantic, Inc.</span>
       <br><br>
-      <a href="CHANGELOG.md" target="_blank" rel="noopener"><span data-en="What’s new" data-zh="更新日志">What’s new</span> ↗</a>
+      <a id="changelog-link" href="https://github.com/cantonres/awesome-ingress-gadget/blob/main/README.md#changelog" data-en-href="https://github.com/cantonres/awesome-ingress-gadget/blob/main/README.md#changelog" data-zh-href="https://github.com/cantonres/awesome-ingress-gadget/blob/main/README_zh.md#%E6%9B%B4%E6%96%B0%E6%97%A5%E5%BF%97" target="_blank" rel="noopener"><span data-en="What’s new" data-zh="更新日志">What’s new</span> ↗</a>
       <a href="https://github.com/cantonres/awesome-ingress-gadget" target="_blank" rel="noopener"><span data-en="Source on GitHub" data-zh="GitHub 仓库">Source on GitHub</span> ↗</a>
     </div>
   </aside>
   <main>
     <div class="content-header">
       <div class="view-tabs" role="tablist">
-        <button type="button" class="active" data-view="projects" role="tab" aria-selected="true"><span data-en="Projects" data-zh="项目">Projects</span></button>
-        <button type="button" data-view="communities" role="tab" aria-selected="false"><span data-en="Regional Communities" data-zh="地区社群">Regional Communities</span></button>
+        <a class="active" href="#lang=en&view=projects" data-view-href="projects" data-view="projects" role="tab" aria-selected="true"><span data-en="Projects" data-zh="项目">Projects</span></a>
+        <a href="#lang=en&view=communities" data-view-href="communities" data-view="communities" role="tab" aria-selected="false"><span data-en="Regional Communities" data-zh="地区社群">Regional Communities</span></a>
       </div>
-      <p id="view-sub" data-en="32 curated projects across 12 categories." data-zh="共 32 个项目，12 个分类。">32 curated projects across 12 categories.</p>
+      <p id="view-sub" data-en="38 curated projects across 12 categories." data-zh="共 38 个项目，12 个分类。">38 curated projects across 12 categories.</p>
     </div>
     <div id="projects-view" class="projects-view">
     <section class="category" id="resources-tutorials">
-  <div class="category-head"><h2 data-en="Resources &amp; Tutorials" data-zh="资料与教程">Resources &amp; Tutorials</h2><span class="count">4</span></div>
+  <div class="category-head"><h2 data-en="Resources &amp; Tutorials" data-zh="资料与教程">Resources &amp; Tutorials</h2><span class="count">7</span></div>
   <div class="cards">
 <article class="card" data-search="ingress plus a comprehensive collection of ingress resources, badges, media, and tools. ingress 资源、徽章、媒体与工具的综合性集合。 resources badges media community">
   <img class="card-img" src="assets/ingress-plus.png" alt="Ingress Plus" loading="lazy">
@@ -229,10 +232,43 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
     <div class="card-tags"><button type="button" class="tag" data-tag="telegram" title="Filter by telegram">telegram</button><button type="button" class="tag" data-tag="index" title="Filter by index">index</button><button type="button" class="tag" data-tag="community" title="Filter by community">community</button><button type="button" class="tag" data-tag="resources" title="Filter by resources">resources</button></div>
   </div>
 </article>
+<article class="card" data-search="ingress guide a multilingual beginner-to-advanced guide to playing ingress. 多语言 ingress 入门到进阶玩法指南。 guide beginner multilingual tutorial">
+  <img class="card-img" src="assets/ingress-guide.svg" alt="Ingress Guide" loading="lazy">
+  <div class="card-body">
+    <div class="card-head">
+      <h3><a href="https://ingress.guide/" target="_blank" rel="noopener">Ingress Guide</a></h3>
+    </div>
+    <div class="card-links"><a href="https://ingress.guide/" target="_blank" rel="noopener"><span data-en="Website" data-zh="网站">Website</span> ↗</a></div>
+    <p class="card-desc" data-en="A multilingual beginner-to-advanced guide to playing Ingress." data-zh="多语言 Ingress 入门到进阶玩法指南。">A multilingual beginner-to-advanced guide to playing Ingress.</p>
+    <div class="card-tags"><button type="button" class="tag" data-tag="guide" title="Filter by guide">guide</button><button type="button" class="tag" data-tag="beginner" title="Filter by beginner">beginner</button><button type="button" class="tag" data-tag="multilingual" title="Filter by multilingual">multilingual</button><button type="button" class="tag" data-tag="tutorial" title="Filter by tutorial">tutorial</button></div>
+  </div>
+</article>
+<article class="card" data-search="ingress game a community guide to how to play ingress — capturing portals, building control fields, and joining the resistance — for android and ios. ingress 玩法社区指南：占领传送门、建造控制场、加入 resistance，适用于 android 与 ios。 guide beginner gameplay tutorial">
+  <img class="card-img" src="assets/ingressgame.svg" alt="Ingress Game" loading="lazy">
+  <div class="card-body">
+    <div class="card-head">
+      <h3><a href="https://ingressgame.com/" target="_blank" rel="noopener">Ingress Game</a></h3>
+    </div>
+    <div class="card-links"><a href="https://ingressgame.com/" target="_blank" rel="noopener"><span data-en="Website" data-zh="网站">Website</span> ↗</a></div>
+    <p class="card-desc" data-en="A community guide to how to play Ingress — capturing portals, building control fields, and joining the Resistance — for Android and iOS." data-zh="Ingress 玩法社区指南：占领传送门、建造控制场、加入 Resistance，适用于 Android 与 iOS。">A community guide to how to play Ingress — capturing portals, building control fields, and joining the Resistance — for Android and iOS.</p>
+    <div class="card-tags"><button type="button" class="tag" data-tag="guide" title="Filter by guide">guide</button><button type="button" class="tag" data-tag="beginner" title="Filter by beginner">beginner</button><button type="button" class="tag" data-tag="gameplay" title="Filter by gameplay">gameplay</button><button type="button" class="tag" data-tag="tutorial" title="Filter by tutorial">tutorial</button></div>
+  </div>
+</article>
+<article class="card" data-search="smurfling.guide an encyclopedia-style ingress guide covering the scanner, hacking, links, fields, equipment, and terminology, in english and spanish. 百科式 ingress 攻略站，涵盖扫描器、入侵、链接、控制场、装备与术语，支持英文与西语。 guide wiki encyclopedia terminology multilingual">
+  <img class="card-img" src="assets/smurfling-guide.ico" alt="Smurfling.Guide" loading="lazy">
+  <div class="card-body">
+    <div class="card-head">
+      <h3><a href="https://smurfling.guide/" target="_blank" rel="noopener">Smurfling.Guide</a></h3>
+    </div>
+    <div class="card-links"><a href="https://smurfling.guide/" target="_blank" rel="noopener"><span data-en="Website" data-zh="网站">Website</span> ↗</a></div>
+    <p class="card-desc" data-en="An encyclopedia-style Ingress guide covering the scanner, hacking, links, fields, equipment, and terminology, in English and Spanish." data-zh="百科式 Ingress 攻略站，涵盖扫描器、入侵、链接、控制场、装备与术语，支持英文与西语。">An encyclopedia-style Ingress guide covering the scanner, hacking, links, fields, equipment, and terminology, in English and Spanish.</p>
+    <div class="card-tags"><button type="button" class="tag" data-tag="guide" title="Filter by guide">guide</button><button type="button" class="tag" data-tag="wiki" title="Filter by wiki">wiki</button><button type="button" class="tag" data-tag="encyclopedia" title="Filter by encyclopedia">encyclopedia</button><button type="button" class="tag" data-tag="terminology" title="Filter by terminology">terminology</button><button type="button" class="tag" data-tag="multilingual" title="Filter by multilingual">multilingual</button></div>
+  </div>
+</article>
   </div>
 </section>
 <section class="category" id="intel">
-  <div class="category-head"><h2 data-en="Intel" data-zh="Intel">Intel</h2><span class="count">1</span></div>
+  <div class="category-head"><h2 data-en="Intel" data-zh="Intel">Intel</h2><span class="count">3</span></div>
   <div class="cards">
 <article class="card" data-search="iitc (community edition) ingress intel total conversion — a browser add-on that extends the ingress intel map with new features, maintained by the community. ingress intel total conversion——扩展 ingress 情报地图的浏览器插件，由社区维护。 iitc browser intel-map plugin">
   <img class="card-img" src="assets/iitc.png" alt="IITC (Community Edition)" loading="lazy">
@@ -246,10 +282,32 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
     <div class="card-meta"><span data-en="commit 2026-12-09" data-zh="最新提交 2026-12-09">commit 2026-12-09</span></div>
   </div>
 </article>
+<article class="card" data-search="softspot ingress a collection of ingress tools and utilities hosted by softspot, including mission banner cropping and other agent resources. softspot 提供的 ingress 工具合集，包括任务拼图裁切等特工资源。 intel tools utilities resources">
+  <img class="card-img" src="assets/softspot.ico" alt="Softspot Ingress" loading="lazy">
+  <div class="card-body">
+    <div class="card-head">
+      <h3><a href="https://softspot.nl/ingress/" target="_blank" rel="noopener">Softspot Ingress</a></h3>
+    </div>
+    <div class="card-links"><a href="https://softspot.nl/ingress/" target="_blank" rel="noopener"><span data-en="Website" data-zh="网站">Website</span> ↗</a></div>
+    <p class="card-desc" data-en="A collection of Ingress tools and utilities hosted by Softspot, including mission banner cropping and other agent resources." data-zh="Softspot 提供的 Ingress 工具合集，包括任务拼图裁切等特工资源。">A collection of Ingress tools and utilities hosted by Softspot, including mission banner cropping and other agent resources.</p>
+    <div class="card-tags"><button type="button" class="tag" data-tag="intel" title="Filter by intel">intel</button><button type="button" class="tag" data-tag="tools" title="Filter by tools">tools</button><button type="button" class="tag" data-tag="utilities" title="Filter by utilities">utilities</button><button type="button" class="tag" data-tag="resources" title="Filter by resources">resources</button></div>
+  </div>
+</article>
+<article class="card" data-search="iitc next the next version of ingress intel total conversion, with an updated intel map experience. ingress intel total conversion 的新一代版本，提供更新的情报地图体验。 iitc intel-map browser plugin">
+  <img class="card-img" src="assets/iitc-next.ico" alt="IITC Next" loading="lazy">
+  <div class="card-body">
+    <div class="card-head">
+      <h3><a href="https://iitcnext.homans.world/" target="_blank" rel="noopener">IITC Next</a></h3>
+    </div>
+    <div class="card-links"><a href="https://iitcnext.homans.world/" target="_blank" rel="noopener"><span data-en="Website" data-zh="网站">Website</span> ↗</a></div>
+    <p class="card-desc" data-en="The next version of Ingress Intel Total Conversion, with an updated intel map experience." data-zh="Ingress Intel Total Conversion 的新一代版本，提供更新的情报地图体验。">The next version of Ingress Intel Total Conversion, with an updated intel map experience.</p>
+    <div class="card-tags"><button type="button" class="tag" data-tag="iitc" title="Filter by iitc">iitc</button><button type="button" class="tag" data-tag="intel-map" title="Filter by intel-map">intel-map</button><button type="button" class="tag" data-tag="browser" title="Filter by browser">browser</button><button type="button" class="tag" data-tag="plugin" title="Filter by plugin">plugin</button></div>
+  </div>
+</article>
   </div>
 </section>
 <section class="category" id="personal-data">
-  <div class="category-head"><h2 data-en="Personal Data" data-zh="个人数据">Personal Data</h2><span class="count">5</span></div>
+  <div class="category-head"><h2 data-en="Personal Data" data-zh="个人数据">Personal Data</h2><span class="count">6</span></div>
   <div class="cards">
 <article class="card" data-search="agentrank an unofficial community leaderboard for competitive ingress agents, with stats upload and global rankings. 非官方 ingress 特工竞技排行榜，支持上传数据、全球排名与城市/阵营对比。 ranking leaderboard stats">
   <img class="card-img" src="assets/agentrank.png" alt="AgentRank" loading="lazy">
@@ -307,6 +365,18 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
     <p class="card-desc" data-en="A planner that calculates which in-game actions hit an exact AP target for a farm session." data-zh="规划工具，计算要达成指定 AP 目标需要执行哪些游戏操作。">A planner that calculates which in-game actions hit an exact AP target for a farm session.</p>
     <div class="card-tags"><button type="button" class="tag" data-tag="ap" title="Filter by ap">ap</button><button type="button" class="tag" data-tag="planner" title="Filter by planner">planner</button><button type="button" class="tag" data-tag="calculator" title="Filter by calculator">calculator</button></div>
     <div class="card-meta"><span data-en="commit 2026-08-07" data-zh="最新提交 2026-08-07">commit 2026-08-07</span></div>
+  </div>
+</article>
+<article class="card" data-search="ingress skills graph a hexagonal ingress skills graph generator — paste your agent profile or customize the axes, then export a transparent high-resolution png. ingress 六边形技能图生成器——粘贴特工资料或自定义轴，导出透明高清 png。 skills hexagon generator visualization profile">
+  <img class="card-img" src="assets/ingress-skills-graph.svg" alt="Ingress Skills Graph" loading="lazy">
+  <div class="card-body">
+    <div class="card-head">
+      <h3><a href="https://cantonres.com/ingress-skills-graph/" target="_blank" rel="noopener">Ingress Skills Graph</a></h3>
+      <span class="badge-own" data-en="Maintained by cantonres" data-zh="由 cantonres 维护">by cantonres</span>
+    </div>
+    <div class="card-links"><a href="https://cantonres.com/ingress-skills-graph/" target="_blank" rel="noopener"><span data-en="Website" data-zh="网站">Website</span> ↗</a></div>
+    <p class="card-desc" data-en="A hexagonal Ingress skills graph generator — paste your agent profile or customize the axes, then export a transparent high-resolution PNG." data-zh="Ingress 六边形技能图生成器——粘贴特工资料或自定义轴，导出透明高清 PNG。">A hexagonal Ingress skills graph generator — paste your agent profile or customize the axes, then export a transparent high-resolution PNG.</p>
+    <div class="card-tags"><button type="button" class="tag" data-tag="skills" title="Filter by skills">skills</button><button type="button" class="tag" data-tag="hexagon" title="Filter by hexagon">hexagon</button><button type="button" class="tag" data-tag="generator" title="Filter by generator">generator</button><button type="button" class="tag" data-tag="visualization" title="Filter by visualization">visualization</button><button type="button" class="tag" data-tag="profile" title="Filter by profile">profile</button></div>
   </div>
 </article>
   </div>
@@ -637,13 +707,19 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
     return params;
   }
 
-  function writeHash(lang, section){
+  function writeHash(lang, section, view){
     var parts = ['lang=' + lang];
     if(section) parts.push('section=' + section);
+    if(view === 'communities') parts.push('view=communities');
     var next = '#' + parts.join('&');
     if(location.hash !== next){
       history.replaceState(null, '', next);
     }
+    // Keep shareable hrefs on the view tabs in sync with the current language.
+    document.querySelectorAll('.view-tabs a[data-view-href]').forEach(function(a){
+      var v = a.getAttribute('data-view-href');
+      a.href = '#lang=' + lang + (v === 'communities' ? '&view=communities' : '');
+    });
   }
 
   function setLang(lang, updateHash){
@@ -656,9 +732,12 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
       button.classList.toggle('active', button.getAttribute('data-lang') === lang);
     });
     input.placeholder = input.getAttribute('data-ph-' + lang);
+    var changelogLink = document.getElementById('changelog-link');
+    if(changelogLink) changelogLink.href = changelogLink.getAttribute('data-' + lang + '-href');
     filter();
     var section = parseHash().section;
-    if(updateHash) writeHash(lang, section);
+    var currentView = document.getElementById('communities-view') && document.getElementById('communities-view').classList.contains('active') ? 'communities' : 'projects';
+    if(updateHash) writeHash(lang, section, parseHash().view || currentView);
   }
 
   function filter(){
@@ -722,6 +801,7 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
   window.addEventListener('hashchange', function(){
     var params = parseHash();
     setLang(params.lang || 'en', false);
+    setView(params.view || 'projects', false);
     if(params.section){
       var target = document.getElementById(params.section);
       if(target) target.scrollIntoView({behavior:'smooth', block:'start'});
@@ -731,7 +811,7 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
   setLang(parseHash().lang || 'en', true);
 
   // ---- View switching: projects <-> regional communities map ----
-  var viewTabs = Array.prototype.slice.call(document.querySelectorAll('.view-tabs button'));
+  var viewTabs = Array.prototype.slice.call(document.querySelectorAll('.view-tabs a'));
   var projectsView = document.getElementById('projects-view');
   var communitiesView = document.getElementById('communities-view');
   var viewSub = document.getElementById('view-sub');
@@ -775,7 +855,7 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
     map.invalidateSize();
   }
 
-  function setView(view){
+  function setView(view, updateHash){
     var isCommunities = view === 'communities';
     viewTabs.forEach(function(b){
       var on = b.getAttribute('data-view') === view;
@@ -790,14 +870,24 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
       map.invalidateSize();
     } else {
       viewSub.textContent = document.documentElement.lang === 'zh-CN'
-        ? '共 ' + 32 + ' 个项目，' + 12 + ' 个分类。'
-        : 32 + ' curated projects across ' + 12 + ' categories.';
+        ? '共 ' + 38 + ' 个项目，' + 12 + ' 个分类。'
+        : 38 + ' curated projects across ' + 12 + ' categories.';
+    }
+    if(updateHash){
+      writeHash(document.documentElement.lang === 'zh-CN' ? 'zh' : 'en', parseHash().section, view);
     }
   }
 
   viewTabs.forEach(function(b){
-    b.addEventListener('click', function(){ setView(b.getAttribute('data-view')); });
+    b.addEventListener('click', function(e){
+      e.preventDefault();
+      setView(b.getAttribute('data-view'), true);
+    });
   });
+
+  // Open the view encoded in the URL on load (e.g. #lang=en&view=communities).
+  var initialView = parseHash().view;
+  if(initialView === 'projects' || initialView === 'communities') setView(initialView, false);
 
   // Keep view labels in sync when language changes
   var originalSetLang = setLang;
@@ -806,7 +896,7 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
     var isCommunities = communitiesView.classList.contains('active');
     viewSub.textContent = isCommunities
       ? (lang === 'zh' ? '地图上的 Ingress 玩家社群。' : 'Ingress player communities on the map.')
-      : (lang === 'zh' ? '共 ' + 32 + ' 个项目，' + 12 + ' 个分类。' : 32 + ' curated projects across ' + 12 + ' categories.');
+      : (lang === 'zh' ? '共 ' + 38 + ' 个项目，' + 12 + ' 个分类。' : 38 + ' curated projects across ' + 12 + ' categories.');
     if(isCommunities && communityMarker){
       var isOpen = communityMarker.isPopupOpen();
       communityMarker.setPopupContent(popupHtml());

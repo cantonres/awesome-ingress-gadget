@@ -99,6 +99,60 @@
               "url": "https://t.me/s/ingressindex"
             }
           ]
+        },
+        {
+          "name": "Ingress Guide",
+          "url": "https://ingress.guide/",
+          "description": "A multilingual beginner-to-advanced guide to playing Ingress.",
+          "description_zh": "多语言 Ingress 入门到进阶玩法指南。",
+          "tags": ["guide", "beginner", "multilingual", "tutorial"],
+          "image": "assets/ingress-guide.svg",
+          "added": "2026-12-10",
+          "updated": null,
+          "maintainedBy": null,
+          "links": [
+            {
+              "label": "Website",
+              "label_zh": "网站",
+              "url": "https://ingress.guide/"
+            }
+          ]
+        },
+        {
+          "name": "Ingress Game",
+          "url": "https://ingressgame.com/",
+          "description": "A community guide to how to play Ingress — capturing portals, building control fields, and joining the Resistance — for Android and iOS.",
+          "description_zh": "Ingress 玩法社区指南：占领传送门、建造控制场、加入 Resistance，适用于 Android 与 iOS。",
+          "tags": ["guide", "beginner", "gameplay", "tutorial"],
+          "image": "assets/ingressgame.svg",
+          "added": "2026-12-10",
+          "updated": null,
+          "maintainedBy": null,
+          "links": [
+            {
+              "label": "Website",
+              "label_zh": "网站",
+              "url": "https://ingressgame.com/"
+            }
+          ]
+        },
+        {
+          "name": "Smurfling.Guide",
+          "url": "https://smurfling.guide/",
+          "description": "An encyclopedia-style Ingress guide covering the scanner, hacking, links, fields, equipment, and terminology, in English and Spanish.",
+          "description_zh": "百科式 Ingress 攻略站，涵盖扫描器、入侵、链接、控制场、装备与术语，支持英文与西语。",
+          "tags": ["guide", "wiki", "encyclopedia", "terminology", "multilingual"],
+          "image": "assets/smurfling-guide.ico",
+          "added": "2026-12-10",
+          "updated": null,
+          "maintainedBy": null,
+          "links": [
+            {
+              "label": "Website",
+              "label_zh": "网站",
+              "url": "https://smurfling.guide/"
+            }
+          ]
         }
       ]
     },
@@ -131,6 +185,42 @@
             {
               "label": "GitHub",
               "url": "https://github.com/IITC-CE/ingress-intel-total-conversion"
+            }
+          ]
+        },
+        {
+          "name": "Softspot Ingress",
+          "url": "https://softspot.nl/ingress/",
+          "description": "A collection of Ingress tools and utilities hosted by Softspot, including mission banner cropping and other agent resources.",
+          "description_zh": "Softspot 提供的 Ingress 工具合集，包括任务拼图裁切等特工资源。",
+          "tags": ["intel", "tools", "utilities", "resources"],
+          "image": "assets/softspot.ico",
+          "added": "2026-12-10",
+          "updated": null,
+          "maintainedBy": null,
+          "links": [
+            {
+              "label": "Website",
+              "label_zh": "网站",
+              "url": "https://softspot.nl/ingress/"
+            }
+          ]
+        },
+        {
+          "name": "IITC Next",
+          "url": "https://iitcnext.homans.world/",
+          "description": "The next version of Ingress Intel Total Conversion, with an updated intel map experience.",
+          "description_zh": "Ingress Intel Total Conversion 的新一代版本，提供更新的情报地图体验。",
+          "tags": ["iitc", "intel-map", "browser", "plugin"],
+          "image": "assets/iitc-next.ico",
+          "added": "2026-12-10",
+          "updated": null,
+          "maintainedBy": null,
+          "links": [
+            {
+              "label": "Website",
+              "label_zh": "网站",
+              "url": "https://iitcnext.homans.world/"
             }
           ]
         }
@@ -253,6 +343,24 @@
             {
               "label": "GitHub",
               "url": "https://github.com/Nigh/ingress-ap-round"
+            }
+          ]
+        },
+        {
+          "name": "Ingress Skills Graph",
+          "url": "https://cantonres.com/ingress-skills-graph/",
+          "description": "A hexagonal Ingress skills graph generator — paste your agent profile or customize the axes, then export a transparent high-resolution PNG.",
+          "description_zh": "Ingress 六边形技能图生成器——粘贴特工资料或自定义轴，导出透明高清 PNG。",
+          "tags": ["skills", "hexagon", "generator", "visualization", "profile"],
+          "image": "assets/ingress-skills-graph.svg",
+          "added": "2026-12-10",
+          "updated": null,
+          "maintainedBy": "cantonres",
+          "links": [
+            {
+              "label": "Website",
+              "label_zh": "网站",
+              "url": "https://cantonres.com/ingress-skills-graph/"
             }
           ]
         }
