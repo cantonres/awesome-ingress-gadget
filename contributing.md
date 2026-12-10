@@ -50,6 +50,7 @@ Save the chosen image into `assets/` with a short lowercase slug. Store the real
 
 ### Guidelines
 
+- **Websites come first.** This list prioritizes projects with a web page. If the thing you want to add lives only in the Telegram ecosystem (a channel, bot, or group), consider submitting it to [t.me/ingressindex](https://t.me/ingressindex) instead of here.
 - Only submit projects you have used or verified. Describe what the project does, not why it is great.
 - Keep descriptions neutral and factual. Avoid marketing language.
 - If you developed or maintain the project, say so via `maintainedBy`. Disclosure is expected, not penalized.

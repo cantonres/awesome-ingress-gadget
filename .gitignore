@@ -1,0 +1,24 @@
+# Local tooling and scratch data
+.tmp/
+.agents/
+.codebuddy/
+.taste-skill/
+docs/.workbuddy/
+docs/.workbuddy-ai/
+skills-lock.json
+
+# Browser / headless check profiles (may contain Login Data, Cookies)
+.taste-skill/chrome-*/
+chrome-check/
+*.log
+
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/

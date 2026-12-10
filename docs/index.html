@@ -1,52 +1,122 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-faction="enl" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="origin-when-cross-origin">
 <title>Awesome Ingress Gadget</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Figtree:wght@400;500;600&family=Martian+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<script src="vendor/leaflet/leaflet.js"></script>
 <style>
-:root{--bg:#ffffff;--fg:#1f2328;--muted:#59636e;--border:#d1d9e0;--accent:#0969da;--surface:#f6f8fa;--tag-bg:#ddf4ff;--tag-fg:#0969da;--own-bg:#fff8c5;--own-fg:#7d4e00}
+:root{--font-display:"Sora",system-ui,sans-serif;--font-text:"Figtree",system-ui,sans-serif;--font-mono:"Martian Mono",ui-monospace,Menlo,monospace;--accent-rgb:58,212,90;--sub-rgb:9,145,253;--tag-bg:rgba(var(--accent-rgb),.12);--tag-fg:var(--accent);--own-bg:rgba(245,215,110,.14);--own-fg:#f5d76e;--shadow:0 1px 2px rgba(0,0,0,.22),0 12px 32px rgba(0,0,0,.22)}
+/* Faction: ENL green-led, RES blue-led */
+html[data-faction="enl"]{--accent:#3ad45a;--accent-rgb:58,212,90;--sub:#0991fd;--sub-rgb:9,145,253}
+html[data-faction="res"]{--accent:#0991fd;--accent-rgb:9,145,253;--sub:#3ad45a;--sub-rgb:58,212,90}
+/* Theme: dark / light */
+html[data-theme="dark"]{--bg:#0f0f0f;--surface:#1b1b1b;--fg:#eef0e3;--muted:#9ba1a5;--border:#333734;--accent-ink:#0f0f0f;--header-bg:rgba(15,15,15,.92);--glow-a:.12}
+html[data-theme="light"]{--bg:#ffffff;--surface:#f5f7fa;--fg:#1a1f26;--muted:#4a5561;--border:#d8dee6;--accent-ink:#ffffff;--header-bg:rgba(255,255,255,.92);--glow-a:.10;--shadow:0 1px 2px rgba(16,24,40,.05),0 12px 32px rgba(16,24,40,.08)}
 *{box-sizing:border-box}
-body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;color:var(--fg);background:var(--bg);line-height:1.5;font-size:14px}
+html{scrollbar-gutter:stable}
+body{margin:0;font-family:var(--font-text);color:var(--fg);background:var(--bg);line-height:1.6;font-size:14px;-webkit-font-smoothing:antialiased;transition:background .25s ease,color .25s ease}
 a{color:var(--accent);text-decoration:none}
 a:hover{text-decoration:underline}
-.layout{display:grid;grid-template-columns:260px minmax(0,1fr);max-width:1200px;margin:0 auto;gap:32px;padding:32px 24px}
-.sidebar{position:sticky;top:32px;align-self:start}
-.brand{font-size:18px;font-weight:600;margin:0 0 4px}
-.tagline{font-size:13px;color:var(--muted);margin:0 0 16px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+/* Faction-tinted glow, visible on body AND carried by the sticky header */
+body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(ellipse 70% 42% at 14% -8%,rgba(var(--accent-rgb),var(--glow-a)),transparent),radial-gradient(ellipse 60% 42% at 88% -4%,rgba(var(--sub-rgb),var(--glow-a)),transparent)}
+.layout{position:relative;z-index:1}
+.view-tabs{display:flex;gap:24px;margin-bottom:0}
+.view-tabs button{position:relative;border:none;background:transparent;color:var(--muted);font-family:var(--font-display);font-size:24px;font-weight:600;letter-spacing:-.03em;padding:0 0 6px;cursor:pointer;line-height:1.3;transition:color .18s ease}
+.view-tabs button::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform .22s ease}
+.view-tabs button:hover{color:var(--fg)}
+.view-tabs button.active{color:var(--fg)}
+.view-tabs button.active::after{transform:scaleX(1)}
+.map-view{display:none;position:relative}
+.map-view.active{display:block}
+#map{width:100%;height:calc(100vh - 210px);min-height:520px;border:1px solid var(--border);border-radius:8px;background:var(--surface)}
+.leaflet-popup-content-wrapper{border-radius:8px;box-shadow:var(--shadow);background:var(--surface);color:var(--fg)}
+.leaflet-popup-tip{background:var(--surface)}
+.leaflet-popup-content{font-family:var(--font-text);font-size:13px;margin:14px 16px;text-align:center;min-width:180px}
+.leaflet-popup-content .popup-logo{display:block;width:88px;height:88px;object-fit:contain;margin:0 auto 10px;background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:6px}
+.leaflet-popup-content a{color:var(--accent);display:inline-block;margin-top:4px}
+.leaflet-popup-content strong{display:block;font-size:15px;margin-bottom:2px;font-family:var(--font-display)}
+.community-marker{border-radius:8px;border:2px solid var(--bg);box-shadow:0 2px 6px rgba(0,0,0,.6)}
+.layout{display:grid;grid-template-columns:260px minmax(0,1fr);max-width:1200px;margin:0 auto;gap:32px;padding:0 24px 32px;position:relative;z-index:1}
+.layout>*{min-width:0}
+.sidebar{position:sticky;top:0;align-self:start;padding:24px 0 0}
+.brand{font-family:var(--font-display);font-size:24px;font-weight:600;letter-spacing:-.03em;margin:0;line-height:1.3;color:var(--fg)}
+.tagline{font-family:var(--font-mono);font-size:12px;color:var(--muted);margin:6px 0 16px;line-height:1.3}
+.search-label{display:block;font-family:var(--font-mono);font-size:11px;font-weight:500;text-transform:uppercase;letter-spacing:.06em;margin:0 0 6px;color:var(--muted)}
 .lang-switch{display:inline-flex;border:1px solid var(--border);border-radius:6px;overflow:hidden;margin-bottom:16px}
-.lang-switch button{border:none;background:var(--bg);color:var(--muted);font-size:12px;padding:4px 12px;cursor:pointer;font-family:inherit}
-.lang-switch button.active{background:var(--accent);color:#fff}
-.search{width:100%;padding:8px 11px;border:1px solid var(--border);border-radius:6px;font-size:13px;background:var(--bg);color:var(--fg);margin-bottom:20px}
-.search:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 2px rgba(9,105,218,.15)}
-.toc-title{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);margin:0 0 8px}
-.toc{display:flex;flex-direction:column;gap:2px}
-.toc a{padding:5px 8px;border-radius:6px;color:var(--fg);font-size:13px}
-.toc a:hover{background:var(--surface);text-decoration:none}
-.disclaimer{margin-top:24px;padding-top:16px;border-top:1px solid var(--border);font-size:11px;color:var(--muted);line-height:1.6}
-.content-header{border-bottom:1px solid var(--border);padding-bottom:16px;margin-bottom:24px}
-.content-header h1{font-size:24px;margin:0 0 6px}
-.content-header p{color:var(--muted);margin:0}
-.category{margin-bottom:36px;scroll-margin-top:24px}
+.lang-switch button{border:none;background:var(--surface);color:var(--muted);font-family:var(--font-mono);font-size:11px;padding:4px 12px;cursor:pointer;transition:background .15s ease,color .15s ease}
+.lang-switch button:hover{background:var(--border);color:var(--fg)}
+.lang-switch button.active{background:var(--accent);color:var(--accent-ink);font-weight:500}
+.pref-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.pref-label{font-family:var(--font-mono);font-size:10px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.pref-switch{display:inline-flex;border:1px solid var(--border);border-radius:6px;overflow:hidden}
+.pref-switch button{border:none;background:var(--surface);color:var(--muted);font-family:var(--font-mono);font-size:11px;padding:4px 10px;cursor:pointer;transition:background .15s ease,color .15s ease}
+.pref-switch button:hover{background:var(--border);color:var(--fg)}
+.pref-switch button.active{background:var(--accent);color:var(--accent-ink);font-weight:500}
+#faction-switch button[data-faction="enl"].active{background:#3ad45a;color:#0f0f0f}
+#faction-switch button[data-faction="res"].active{background:#0991fd;color:#ffffff}
+.search{width:100%;padding:9px 12px;border:1px solid var(--border);border-radius:6px;font-size:13px;background:var(--bg);color:var(--fg);margin-bottom:20px;font-family:inherit}
+.search::placeholder{color:var(--muted)}
+.search:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-color:var(--accent)}
+.toc-title{font-family:var(--font-mono);font-size:11px;font-weight:500;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:0 0 8px}
+.toc{display:flex;flex-direction:column}
+.toc a{padding:6px 8px;border-radius:6px;color:var(--fg);font-size:13px;transition:background .15s ease,color .15s ease}
+.toc a:hover{background:var(--surface);color:var(--accent);text-decoration:none}
+.contribute-cta{display:grid;grid-template-columns:28px minmax(0,1fr) 16px;align-items:center;gap:8px;margin-top:22px;padding:12px;border:1px solid var(--accent);border-radius:8px;background:radial-gradient(ellipse at 0% 0%,rgba(var(--accent-rgb),.16),transparent 70%),var(--surface);color:var(--fg);transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease}
+.contribute-cta:hover{transform:translateY(-2px);border-color:var(--sub);box-shadow:var(--shadow);text-decoration:none}
+.contribute-icon{font-size:20px;color:var(--accent);text-align:center;line-height:1}
+.contribute-text{display:flex;flex-direction:column;min-width:0}
+.contribute-text strong{font-family:var(--font-display);font-size:13px;font-weight:600;color:var(--fg)}
+.contribute-text small{font-size:11px;color:var(--muted);line-height:1.4;margin-top:2px;overflow-wrap:anywhere}
+.contribute-arrow{font-size:14px;color:var(--accent)}
+.disclaimer{margin-top:24px;padding-top:16px;border-top:1px solid var(--border);font-size:12px;color:var(--muted);line-height:1.7}
+.disclaimer a{margin-right:14px;white-space:nowrap}
+.content-header{position:sticky;top:0;z-index:10;padding:24px 0 14px;margin-bottom:24px;border-bottom:1px solid var(--border);background:radial-gradient(ellipse 60% 120% at 8% -30%,rgba(var(--accent-rgb),calc(var(--glow-a) * 1.6)),transparent),radial-gradient(ellipse 50% 120% at 92% -30%,rgba(var(--sub-rgb),calc(var(--glow-a) * 1.4)),transparent),var(--header-bg);backdrop-filter:blur(14px);animation:enter .5s ease both}
+@keyframes enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.content-header p{color:var(--muted);margin:0 0 0;font-family:var(--font-mono);font-size:12px;line-height:1.3}
+.category{margin-bottom:0;padding-bottom:36px;scroll-margin-top:80px}
 .category-head{display:flex;align-items:center;gap:10px;margin-bottom:14px}
-.category-head h2{font-size:17px;margin:0;font-weight:600}
-.count{background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:1px 9px;font-size:12px;color:var(--muted)}
-.cards{display:flex;flex-direction:column;gap:12px}
-.card{display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;padding:16px;border:1px solid var(--border);border-radius:10px;background:var(--bg)}
-.card:hover{border-color:var(--accent);text-decoration:none}
-.card-img{width:64px;height:64px;border-radius:8px;object-fit:cover;background:var(--surface)}
+.category-head h2{font-family:var(--font-display);font-size:18px;margin:0;font-weight:600;letter-spacing:-.02em}
+.count{background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:2px 8px;font-size:11px;color:var(--accent);font-family:var(--font-mono)}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.cards>.card:last-child:nth-child(odd){grid-column:1/-1}
+.cards>.card:last-child:nth-child(odd) .card-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:20px;align-items:start}
+.cards>.card:last-child:nth-child(odd) .card-head{grid-column:1/-1}
+.cards>.card:last-child:nth-child(odd) .card-links{grid-column:2;grid-row:2}
+.cards>.card:last-child:nth-child(odd) .card-desc{grid-column:1;grid-row:2}
+.cards>.card:last-child:nth-child(odd) .card-tags{grid-column:1/-1}
+.cards>.card:last-child:nth-child(odd) .card-meta{grid-column:1/-1}
+.card{display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;align-items:start;padding:16px;border:1px solid var(--border);border-radius:8px;background:var(--bg);transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease}
+.card:hover{transform:translateY(-2px);border-color:var(--accent);box-shadow:var(--shadow);text-decoration:none}
+.card:focus-within{border-color:var(--accent);box-shadow:var(--shadow)}
+.card-img{width:40px;height:40px;border-radius:6px;object-fit:cover;background:var(--bg);border:1px solid var(--border)}
 .card-body{min-width:0}
 .card-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:2px}
-.card-head h3{font-size:15px;margin:0}
-.badge-own{background:var(--own-bg);color:var(--own-fg);border-radius:20px;padding:1px 8px;font-size:11px}
-.card-links{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;margin-bottom:6px}
+.card-head h3{font-family:var(--font-display);font-size:15px;margin:0;font-weight:600;letter-spacing:-.01em}
+.card-head h3 a{color:var(--fg)}
+.card-head h3 a:hover{color:var(--accent)}
+.badge-own{background:var(--own-bg);color:var(--own-fg);border-radius:20px;padding:1px 8px;font-family:var(--font-mono);font-size:10px;font-weight:500}
+.card-links{display:flex;gap:12px;flex-wrap:wrap;font-family:var(--font-mono);font-size:11px;margin-bottom:6px}
+.card-links a{transition:color .15s ease;color:var(--blue)}
 .card-desc{font-size:13px;color:var(--muted);margin:0 0 10px}
 .card-tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px}
-.tag{background:var(--tag-bg);color:var(--tag-fg);border-radius:20px;padding:2px 9px;font-size:11px}
-.card-meta{font-size:11px;color:var(--muted)}
+.tag{background:var(--tag-bg);color:var(--tag-fg);border:1px solid transparent;border-radius:20px;padding:2px 8px;font-family:var(--font-mono);font-size:10px;cursor:pointer;line-height:1.4;transition:background .15s ease,color .15s ease,border-color .15s ease,transform .12s ease}
+.tag:hover{border-color:var(--tag-fg)}
+.tag:active{transform:scale(.96)}
+.tag:focus-visible{outline:2px solid var(--tag-fg);outline-offset:2px}
+.tag.active{background:var(--accent);color:var(--accent-ink)}
+.card-meta{font-family:var(--font-mono);font-size:11px;color:var(--muted)}
 .empty{display:none;padding:40px;text-align:center;color:var(--muted)}
 .card.hidden,.category.hidden{display:none}
-@media(max-width:760px){.layout{grid-template-columns:1fr;gap:20px;padding:20px 16px}.sidebar{position:static}.toc{flex-direction:row;flex-wrap:wrap}.card{grid-template-columns:48px minmax(0,1fr);gap:12px}.card-img{width:48px;height:48px}}
+@media(max-width:900px){.cards{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.layout{grid-template-columns:minmax(0,1fr);gap:20px;padding:20px 16px}.sidebar{position:static}.toc{flex-direction:row;flex-wrap:wrap;min-width:0}.toc a{padding:12px 0;overflow-wrap:anywhere;min-height:44px;display:flex;align-items:center}.content-header,.card-body{min-width:0}.card-desc,.content-header p{overflow-wrap:anywhere}.card{grid-template-columns:40px minmax(0,1fr);gap:10px}.card-img{width:40px;height:40px}.lang-switch button{min-height:44px;padding:0 14px}.pref-switch button{min-height:44px;padding:0 14px}.tag{min-height:44px;display:inline-flex;align-items:center;padding:0 12px}.card-links a{min-height:44px;display:inline-flex;align-items:center}.card-head h3 a{min-height:44px;display:inline-flex;align-items:center}.contribute-cta{min-height:44px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
 </style>
 </head>
 <body>
@@ -58,30 +128,61 @@ a:hover{text-decoration:underline}
       <button type="button" data-lang="en">English</button>
       <button type="button" data-lang="zh">中文</button>
     </div>
-    <input id="search" class="search" type="search" data-ph-en="Search 10 projects…" data-ph-zh="搜索 10 个项目…" placeholder="Search 10 projects…" aria-label="Search">
+    <div class="pref-row">
+      <span class="pref-label" data-en="Faction" data-zh="阵营">Faction</span>
+      <div class="pref-switch" id="faction-switch" role="group" aria-label="Faction theme">
+        <button type="button" data-faction="enl" class="active" title="Enlightened">ENL</button>
+        <button type="button" data-faction="res" title="Resistance">RES</button>
+      </div>
+      <span class="pref-label" data-en="Theme" data-zh="主题">Theme</span>
+      <div class="pref-switch" id="theme-switch" role="group" aria-label="Color theme">
+        <button type="button" data-theme="dark" class="active" title="Dark">Dark</button>
+        <button type="button" data-theme="light" title="Light">Light</button>
+      </div>
+    </div>
+    <label class="search-label" for="search" data-en="Search projects" data-zh="搜索项目">Search projects</label>
+    <input id="search" class="search" type="search" data-ph-en="Search 32 projects…" data-ph-zh="搜索 32 个项目…" placeholder="Search 32 projects…" aria-label="Search">
     <p class="toc-title" data-en="Contents" data-zh="目录">Contents</p>
     <nav class="toc">
-        <a href="#community-directories" data-section="community-directories" data-en="Community &amp; Directories" data-zh="社区与导航">Community &amp; Directories</a>
+        <a href="#resources-tutorials" data-section="resources-tutorials" data-en="Resources &amp; Tutorials" data-zh="资料与教程">Resources &amp; Tutorials</a>
+        <a href="#intel" data-section="intel" data-en="Intel" data-zh="Intel">Intel</a>
+        <a href="#personal-data" data-section="personal-data" data-en="Personal Data" data-zh="个人数据">Personal Data</a>
         <a href="#badges-achievements" data-section="badges-achievements" data-en="Badges &amp; Achievements" data-zh="徽章与成就">Badges &amp; Achievements</a>
-        <a href="#missions-banners" data-section="missions-banners" data-en="Missions &amp; Banners" data-zh="任务与拼图">Missions &amp; Banners</a>
-        <a href="#data-visualization" data-section="data-visualization" data-en="Data &amp; Visualization" data-zh="数据与可视化">Data &amp; Visualization</a>
-        <a href="#planning-utilities" data-section="planning-utilities" data-en="Planning &amp; Utilities" data-zh="规划与工具">Planning &amp; Utilities</a>
+        <a href="#mission-banners" data-section="mission-banners" data-en="Mission Banners" data-zh="拼图任务">Mission Banners</a>
+        <a href="#events-mission-day" data-section="events-mission-day" data-en="Events: Mission Day" data-zh="活动：任务日">Events: Mission Day</a>
+        <a href="#events-anomaly" data-section="events-anomaly" data-en="Events: Anomaly" data-zh="活动：异常">Events: Anomaly</a>
+        <a href="#events-shard-event" data-section="events-shard-event" data-en="Events: Shard Event" data-zh="活动：碎片战">Events: Shard Event</a>
+        <a href="#events-first-saturday" data-section="events-first-saturday" data-en="Events: First Saturday" data-zh="活动：首周六">Events: First Saturday</a>
+        <a href="#glyphs" data-section="glyphs" data-en="Glyphs" data-zh="画图">Glyphs</a>
         <a href="#bots-automation" data-section="bots-automation" data-en="Bots &amp; Automation" data-zh="机器人与自动化">Bots &amp; Automation</a>
-        <a href="#collections" data-section="collections" data-en="Collections" data-zh="卡册收藏">Collections</a>
+        <a href="#collections" data-section="collections" data-en="Collections" data-zh="藏品">Collections</a>
     </nav>
+    <a class="contribute-cta" href="https://github.com/cantonres/awesome-ingress-gadget/blob/main/contributing.md" target="_blank" rel="noopener">
+      <span class="contribute-icon" aria-hidden="true">✦</span>
+      <span class="contribute-text">
+        <strong data-en="Contribute a project" data-zh="欢迎提交项目">Contribute a project</strong>
+        <small data-en="Found a gadget we are missing? Add it to the list." data-zh="发现遗漏的小玩意儿？把它加入清单。">Found a gadget we are missing? Add it to the list.</small>
+      </span>
+      <span class="contribute-arrow" aria-hidden="true">↗</span>
+    </a>
     <div class="disclaimer">
-      <span data-en="Fan-made and community-maintained. Not affiliated with Niantic, Inc. Ingress is a registered trademark of Niantic, Inc." data-zh="粉丝自发维护，与 Niantic, Inc. 无官方关联。Ingress 是 Niantic, Inc. 的注册商标。">Fan-made and community-maintained. Not affiliated with Niantic, Inc. Ingress is a registered trademark of Niantic, Inc.</span>
+      <span data-en="Maintained by players with AI (errors possible). Not affiliated with Niantic, Inc. Ingress is a registered trademark of Niantic, Inc." data-zh="玩家通过 AI 维护（可能有错）。与 Niantic, Inc. 无官方关联。Ingress 是 Niantic, Inc. 的注册商标。">Maintained by players with AI (errors possible). Not affiliated with Niantic, Inc. Ingress is a registered trademark of Niantic, Inc.</span>
       <br><br>
+      <a href="CHANGELOG.md" target="_blank" rel="noopener"><span data-en="What’s new" data-zh="更新日志">What’s new</span> ↗</a>
       <a href="https://github.com/cantonres/awesome-ingress-gadget" target="_blank" rel="noopener"><span data-en="Source on GitHub" data-zh="GitHub 仓库">Source on GitHub</span> ↗</a>
     </div>
   </aside>
   <main>
     <div class="content-header">
-      <h1 data-en="Projects" data-zh="项目">Projects</h1>
-      <p data-en="10 curated projects across 7 categories." data-zh="共 10 个项目，7 个分类。">10 curated projects across 7 categories.</p>
+      <div class="view-tabs" role="tablist">
+        <button type="button" class="active" data-view="projects" role="tab" aria-selected="true"><span data-en="Projects" data-zh="项目">Projects</span></button>
+        <button type="button" data-view="communities" role="tab" aria-selected="false"><span data-en="Regional Communities" data-zh="地区社群">Regional Communities</span></button>
+      </div>
+      <p id="view-sub" data-en="32 curated projects across 12 categories." data-zh="共 32 个项目，12 个分类。">32 curated projects across 12 categories.</p>
     </div>
-    <section class="category" id="community-directories">
-  <div class="category-head"><h2 data-en="Community &amp; Directories" data-zh="社区与导航">Community &amp; Directories</h2><span class="count">1</span></div>
+    <div id="projects-view" class="projects-view">
+    <section class="category" id="resources-tutorials">
+  <div class="category-head"><h2 data-en="Resources &amp; Tutorials" data-zh="资料与教程">Resources &amp; Tutorials</h2><span class="count">4</span></div>
   <div class="cards">
 <article class="card" data-search="ingress plus a comprehensive collection of ingress resources, badges, media, and tools. ingress 资源、徽章、媒体与工具的综合性集合。 resources badges media community">
   <img class="card-img" src="assets/ingress-plus.png" alt="Ingress Plus" loading="lazy">
@@ -91,8 +192,121 @@ a:hover{text-decoration:underline}
     </div>
     <div class="card-links"><a href="https://ingress.plus/" target="_blank" rel="noopener"><span data-en="Website" data-zh="网站">Website</span> ↗</a></div>
     <p class="card-desc" data-en="A comprehensive collection of Ingress resources, badges, media, and tools." data-zh="Ingress 资源、徽章、媒体与工具的综合性集合。">A comprehensive collection of Ingress resources, badges, media, and tools.</p>
-    <div class="card-tags"><span class="tag">resources</span><span class="tag">badges</span><span class="tag">media</span><span class="tag">community</span></div>
-    <div class="card-meta"><span data-en="added 2026-11-24" data-zh="收录于 2026-11-24">added 2026-11-24</span></div>
+    <div class="card-tags"><button type="button" class="tag" data-tag="resources" title="Filter by resources">resources</button><button type="button" class="tag" data-tag="badges" title="Filter by badges">badges</button><button type="button" class="tag" data-tag="media" title="Filter by media">media</button><button type="button" class="tag" data-tag="community" title="Filter by community">community</button></div>
+    <div class="card-meta"><span data-en="commit 2026-12-02" data-zh="最新提交 2026-12-02">commit 2026-12-02</span></div>
+  </div>
+</article>
+<article class="card" data-search="ingress wiki an open, community-maintained wiki for ingress agents. 开放、由玩家社区维护的 ingress 维基。 wiki reference community">
+  <img class="card-img" src="assets/ingress-wiki.svg" alt="Ingress Wiki" loading="lazy">
+  <div class="card-body">
+    <div class="card-head">
+      <h3><a href="https://ingress.wiki/" target="_blank" rel="noopener">Ingress Wiki</a></h3>
+    </div>
+    <div class="card-links"><a href="https://ingress.wiki/" target="_blank" rel="noopener"><span data-en="Website" data-zh="网站">Website</span> ↗</a></div>
+    <p class="card-desc" data-en="An open, community-maintained wiki for Ingress agents." data-zh="开放、由玩家社区维护的 Ingress 维基。">An open, community-maintained wiki for Ingress agents.</p>
+    <div class="card-tags"><button type="button" class="tag" data-tag="wiki" title="Filter by wiki">wiki</button><button type="button" class="tag" data-tag="reference" title="Filter by reference">reference</button><button type="button" class="tag" data-tag="community" title="Filter by community">community</button></div>
+  </div>
+</article>
+<article class="card" data-search="ingress wiki (fandom) the ingress community wiki hosted on fandom, covering the game&#39;s lore, mechanics and terms. 托管于 fandom 的 ingress 玩家维基，涵盖游戏背景、机制与术语。 wiki reference fandom">
+  <img class="card-img" src="assets/ingress-fandom.webp" alt="Ingress Wiki (Fandom)" loading="lazy">
+  <div class="card-body">
+    <div class="card-head">
+      <h3><a href="https://ingress.fandom.com/wiki/Main_Page" target="_blank" rel="noopener">Ingress Wiki (Fandom)</a></h3>
+    </div>
+    <div class="card-links"><a href="https://ingress.fandom.com/wiki/Main_Page" target="_blank" rel="noopener"><span data-en="Website" data-zh="网站">Website</span> ↗</a></div>
+    <p class="card-desc" data-en="The Ingress community wiki hosted on Fandom, covering the game&#39;s lore, mechanics and terms." data-zh="托管于 Fandom 的 Ingress 玩家维基，涵盖游戏背景、机制与术语。">The Ingress community wiki hosted on Fandom, covering the game's lore, mechanics and terms.</p>
+    <div class="card-tags"><button type="button" class="tag" data-tag="wiki" title="Filter by wiki">wiki</button><button type="button" class="tag" data-tag="reference" title="Filter by reference">reference</button><button type="button" class="tag" data-tag="fandom" title="Filter by fandom">fandom</button></div>
+  </div>
+</article>
+<article class="card" data-search="ingress index a telegram channel indexing ingress tools, bots, and community resources. 索引 ingress 工具、机器人与社区资源的 telegram 频道。 telegram index community resources">
+  <img class="card-img" src="assets/ingressindex.jpg" alt="Ingress Index" loading="lazy">
+  <div class="card-body">
+    <div class="card-head">
+      <h3><a href="https://t.me/s/ingressindex" target="_blank" rel="noopener">Ingress Index</a></h3>
+    </div>
+    <div class="card-links"><a href="https://t.me/s/ingressindex" target="_blank" rel="noopener"><span data-en="Telegram" data-zh="Telegram">Telegram</span> ↗</a></div>
+    <p class="card-desc" data-en="A Telegram channel indexing Ingress tools, bots, and community resources." data-zh="索引 Ingress 工具、机器人与社区资源的 Telegram 频道。">A Telegram channel indexing Ingress tools, bots, and community resources.</p>
+    <div class="card-tags"><button type="button" class="tag" data-tag="telegram" title="Filter by telegram">telegram</button><button type="button" class="tag" data-tag="index" title="Filter by index">index</button><button type="button" class="tag" data-tag="community" title="Filter by community">community</button><button type="button" class="tag" data-tag="resources" title="Filter by resources">resources</button></div>
+  </div>
+</article>
+  </div>
+</section>
+<section class="category" id="intel">
+  <div class="category-head"><h2 data-en="Intel" data-zh="Intel">Intel</h2><span class="count">1</span></div>
+  <div class="cards">
+<article class="card" data-search="iitc (community edition) ingress intel total conversion — a browser add-on that extends the ingress intel map with new features, maintained by the community. ingress intel total conversion——扩展 ingress 情报地图的浏览器插件，由社区维护。 iitc browser intel-map plugin">
+  <img class="card-img" src="assets/iitc.png" alt="IITC (Community Edition)" loading="lazy">
+  <div class="card-body">
+    <div class="card-head">
+      <h3><a href="https://iitc.app/" target="_blank" rel="noopener">IITC (Community Edition)</a></h3>
+    </div>
+    <div class="card-links"><a href="https://iitc.app/" target="_blank" rel="noopener"><span data-en="Website" data-zh="网站">Website</span> ↗</a><a href="https://github.com/IITC-CE/ingress-intel-total-conversion" target="_blank" rel="noopener"><span data-en="GitHub" data-zh="GitHub">GitHub</span> ↗</a></div>
+    <p class="card-desc" data-en="Ingress Intel Total Conversion — a browser add-on that extends the Ingress intel map with new features, maintained by the community." data-zh="Ingress Intel Total Conversion——扩展 Ingress 情报地图的浏览器插件，由社区维护。">Ingress Intel Total Conversion — a browser add-on that extends the Ingress intel map with new features, maintained by the community.</p>
+    <div class="card-tags"><button type="button" class="tag" data-tag="iitc" title="Filter by iitc">iitc</button><button type="button" class="tag" data-tag="browser" title="Filter by browser">browser</button><button type="button" class="tag" data-tag="intel-map" title="Filter by intel-map">intel-map</button><button type="button" class="tag" data-tag="plugin" title="Filter by plugin">plugin</button></div>
+    <div class="card-meta"><span data-en="commit 2026-12-09" data-zh="最新提交 2026-12-09">commit 2026-12-09</span></div>
+  </div>
+</article>
+  </div>
+</section>
+<section class="category" id="personal-data">
+  <div class="category-head"><h2 data-en="Personal Data" data-zh="个人数据">Personal Data</h2><span class="count">5</span></div>
+  <div class="cards">
+<article class="card" data-search="agentrank an unofficial community leaderboard for competitive ingress agents, with stats upload and global rankings. 非官方 ingress 特工竞技排行榜，支持上传数据、全球排名与城市/阵营对比。 ranking leaderboard stats">
+  <img class="card-img" src="assets/agentrank.png" alt="AgentRank" loading="lazy">
+  <div class="card-body">
+    <div class="card-head">
+      <h3><a href="https://agentrank.cradlelabs.com/" target="_blank" rel="noopener">AgentRank</a></h3>
+    </div>
+    <div class="card-links"><a href="https://agentrank.cradlelabs.com/" target="_blank" rel="noopener"><span data-en="Website" data-zh="网站">Website</span> ↗</a></div>
+    <p class="card-desc" data-en="An unofficial community leaderboard for competitive Ingress agents, with stats upload and global rankings." data-zh="非官方 Ingress 特工竞技排行榜，支持上传数据、全球排名与城市/阵营对比。">An unofficial community leaderboard for competitive Ingress agents, with stats upload and global rankings.</p>
+    <div class="card-tags"><button type="button" class="tag" data-tag="ranking" title="Filter by ranking">ranking</button><button type="button" class="tag" data-tag="leaderboard" title="Filter by leaderboard">leaderboard</button><button type="button" class="tag" data-tag="stats" title="Filter by stats">stats</button></div>
+  </div>
+</article>
+<article class="card" data-search="ingress agent ranking a public, live ranking of ingress agents, comparing stats exports across construction, destruction, exploration, hacking, and links and fields. 公开的 ingress 特工数据实时排行，按建造、摧毁、探索、入侵、连线与控制区域五个维度对比 ap 等统计指标。 ranking statistics comparison agent-stats">
+  <img class="card-img" src="assets/ingress-ranking.png" alt="Ingress Agent Ranking" loading="lazy">
+  <div class="card-body">
+    <div class="card-head">
+      <h3><a href="https://www.luizcasara.com/ingress/ranking" target="_blank" rel="noopener">Ingress Agent Ranking</a></h3>
+    </div>
+    <div class="card-links"><a href="https://www.luizcasara.com/ingress/ranking" target="_blank" rel="noopener"><span data-en="Website" data-zh="网站">Website</span> ↗</a></div>
+    <p class="card-desc" data-en="A public, live ranking of Ingress agents, comparing stats exports across construction, destruction, exploration, hacking, and links and fields." data-zh="公开的 Ingress 特工数据实时排行，按建造、摧毁、探索、入侵、连线与控制区域五个维度对比 AP 等统计指标。">A public, live ranking of Ingress agents, comparing stats exports across construction, destruction, exploration, hacking, and links and fields.</p>
+    <div class="card-tags"><button type="button" class="tag" data-tag="ranking" title="Filter by ranking">ranking</button><button type="button" class="tag" data-tag="statistics" title="Filter by statistics">statistics</button><button type="button" class="tag" data-tag="comparison" title="Filter by comparison">comparison</button><button type="button" class="tag" data-tag="agent-stats" title="Filter by agent-stats">agent-stats</button></div>
+  </div>
+</article>
+<article class="card" data-search="agent stats a tool that gives ingress agents an overview of their in-game statistics and progress. 为 ingress 特工提供游戏统计与成长概览的工具。 stats profile progress">
+  <img class="card-img" src="assets/agent-stats.png" alt="Agent Stats" loading="lazy">
+  <div class="card-body">
+    <div class="card-head">
+      <h3><a href="https://www.agent-stats.com/" target="_blank" rel="noopener">Agent Stats</a></h3>
+    </div>
+    <div class="card-links"><a href="https://www.agent-stats.com/" target="_blank" rel="noopener"><span data-en="Website" data-zh="网站">Website</span> ↗</a></div>
+    <p class="card-desc" data-en="A tool that gives Ingress agents an overview of their in-game statistics and progress." data-zh="为 Ingress 特工提供游戏统计与成长概览的工具。">A tool that gives Ingress agents an overview of their in-game statistics and progress.</p>
+    <div class="card-tags"><button type="button" class="tag" data-tag="stats" title="Filter by stats">stats</button><button type="button" class="tag" data-tag="profile" title="Filter by profile">profile</button><button type="button" class="tag" data-tag="progress" title="Filter by progress">progress</button></div>
+  </div>
+</article>
+<article class="card" data-search="ingress gdpr personal data visualizer an interactive, local-first visualization of personal ingress gdpr exports with maps, heatmaps, and dashboards. 交互式、本地优先的个人 ingress gdpr 数据可视化工具，含地图、热力图与仪表盘。 data visualization privacy local-first">
+  <img class="card-img" src="assets/gdpr-visualizer.svg" alt="Ingress GDPR Personal Data Visualizer" loading="lazy">
+  <div class="card-body">
+    <div class="card-head">
+      <h3><a href="https://github.com/cantonres/ingress-gdpr-personal-data-visualizer" target="_blank" rel="noopener">Ingress GDPR Personal Data Visualizer</a></h3>
+      <span class="badge-own" data-en="Maintained by cantonres" data-zh="由 cantonres 维护">by cantonres</span>
+    </div>
+    <div class="card-links"><a href="https://github.com/cantonres/ingress-gdpr-personal-data-visualizer" target="_blank" rel="noopener"><span data-en="GitHub" data-zh="GitHub">GitHub</span> ↗</a></div>
+    <p class="card-desc" data-en="An interactive, local-first visualization of personal Ingress GDPR exports with maps, heatmaps, and dashboards." data-zh="交互式、本地优先的个人 Ingress GDPR 数据可视化工具，含地图、热力图与仪表盘。">An interactive, local-first visualization of personal Ingress GDPR exports with maps, heatmaps, and dashboards.</p>
+    <div class="card-tags"><button type="button" class="tag" data-tag="data" title="Filter by data">data</button><button type="button" class="tag" data-tag="visualization" title="Filter by visualization">visualization</button><button type="button" class="tag" data-tag="privacy" title="Filter by privacy">privacy</button><button type="button" class="tag" data-tag="local-first" title="Filter by local-first">local-first</button></div>
+    <div class="card-meta"><span data-en="commit 2026-11-15" data-zh="最新提交 2026-11-15">commit 2026-11-15</span></div>
+  </div>
+</article>
+<article class="card" data-search="ingress ap round a planner that calculates which in-game actions hit an exact ap target for a farm session. 规划工具，计算要达成指定 ap 目标需要执行哪些游戏操作。 ap planner calculator">
+  <img class="card-img" src="assets/ap-round.svg" alt="Ingress AP Round" loading="lazy">
+  <div class="card-body">
+    <div class="card-head">
+      <h3><a href="https://nigh.github.io/ingress-ap-round/" target="_blank" rel="noopener">Ingress AP Round</a></h3>
+    </div>
+    <div class="card-links"><a href="https://nigh.github.io/ingress-ap-round/" target="_blank" rel="noopener"><span data-en="Website" data-zh="网站">Website</span> ↗</a><a href="https://github.com/Nigh/ingress-ap-round" target="_blank" rel="noopener"><span data-en="GitHub" data-zh="GitHub">GitHub</span> ↗</a></div>
+    <p class="card-desc" data-en="A planner that calculates which in-game actions hit an exact AP target for a farm session." data-zh="规划工具，计算要达成指定 AP 目标需要执行哪些游戏操作。">A planner that calculates which in-game actions hit an exact AP target for a farm session.</p>
+    <div class="card-tags"><button type="button" class="tag" data-tag="ap" title="Filter by ap">ap</button><button type="button" class="tag" data-tag="planner" title="Filter by planner">planner</button><button type="button" class="tag" data-tag="calculator" title="Filter by calculator">calculator</button></div>
+    <div class="card-meta"><span data-en="commit 2026-08-07" data-zh="最新提交 2026-08-07">commit 2026-08-07</span></div>
   </div>
 </article>
   </div>
@@ -108,8 +322,7 @@ a:hover{text-decoration:underline}
     </div>
     <div class="card-links"><a href="https://badge.vtx.space/" target="_blank" rel="noopener"><span data-en="Website" data-zh="网站">Website</span> ↗</a></div>
     <p class="card-desc" data-en="An Ingress badge and medal layout simulator with profile planning and screenshot import." data-zh="Ingress 徽章与奖牌布局模拟器，支持档案规划与截图导入。">An Ingress badge and medal layout simulator with profile planning and screenshot import.</p>
-    <div class="card-tags"><span class="tag">badges</span><span class="tag">simulator</span><span class="tag">profile</span></div>
-    <div class="card-meta"><span data-en="added 2026-11-24" data-zh="收录于 2026-11-24">added 2026-11-24</span></div>
+    <div class="card-tags"><button type="button" class="tag" data-tag="badges" title="Filter by badges">badges</button><button type="button" class="tag" data-tag="simulator" title="Filter by simulator">simulator</button><button type="button" class="tag" data-tag="profile" title="Filter by profile">profile</button></div>
   </div>
 </article>
 <article class="card" data-search="ingress plus badges a curated catalog of ingress badges compiled for the player community. 为玩家社区整理的 ingress 徽章目录。 badges catalog">
@@ -120,14 +333,13 @@ a:hover{text-decoration:underline}
     </div>
     <div class="card-links"><a href="https://ingress.plus/badges" target="_blank" rel="noopener"><span data-en="Catalog" data-zh="目录">Catalog</span> ↗</a></div>
     <p class="card-desc" data-en="A curated catalog of Ingress badges compiled for the player community." data-zh="为玩家社区整理的 Ingress 徽章目录。">A curated catalog of Ingress badges compiled for the player community.</p>
-    <div class="card-tags"><span class="tag">badges</span><span class="tag">catalog</span></div>
-    <div class="card-meta"><span data-en="added 2026-11-24" data-zh="收录于 2026-11-24">added 2026-11-24</span></div>
+    <div class="card-tags"><button type="button" class="tag" data-tag="badges" title="Filter by badges">badges</button><button type="button" class="tag" data-tag="catalog" title="Filter by catalog">catalog</button></div>
   </div>
 </article>
   </div>
 </section>
-<section class="category" id="missions-banners">
-  <div class="category-head"><h2 data-en="Missions &amp; Banners" data-zh="任务与拼图">Missions &amp; Banners</h2><span class="count">3</span></div>
+<section class="category" id="mission-banners">
+  <div class="category-head"><h2 data-en="Mission Banners" data-zh="拼图任务">Mission Banners</h2><span class="count">5</span></div>
   <div class="cards">
 <article class="card" data-search="bannergress a community platform for browsing, mapping, and tracking ingress banner missions. 用于浏览、地图标注与追踪 ingress 拼图任务的社区平台。 missions banners mapping">
   <img class="card-img" src="assets/bannergress.png" alt="Bannergress" loading="lazy">
@@ -137,8 +349,8 @@ a:hover{text-decoration:underline}
     </div>
     <div class="card-links"><a href="https://bannergress.com/" target="_blank" rel="noopener"><span data-en="Website" data-zh="网站">Website</span> ↗</a></div>
     <p class="card-desc" data-en="A community platform for browsing, mapping, and tracking Ingress banner missions." data-zh="用于浏览、地图标注与追踪 Ingress 拼图任务的社区平台。">A community platform for browsing, mapping, and tracking Ingress banner missions.</p>
-    <div class="card-tags"><span class="tag">missions</span><span class="tag">banners</span><span class="tag">mapping</span></div>
-    <div class="card-meta"><span data-en="added 2026-11-24" data-zh="收录于 2026-11-24">added 2026-11-24</span></div>
+    <div class="card-tags"><button type="button" class="tag" data-tag="missions" title="Filter by missions">missions</button><button type="button" class="tag" data-tag="banners" title="Filter by banners">banners</button><button type="button" class="tag" data-tag="mapping" title="Filter by mapping">mapping</button></div>
+    <div class="card-meta"><span data-en="commit 2026-11-10" data-zh="最新提交 2026-11-10">commit 2026-11-10</span></div>
   </div>
 </article>
 <article class="card" data-search="ingress banner atlas a searchable, filterable map and statistics view of ingress banner missions. 可检索、可筛选的 ingress 拼图任务地图与统计视图。 banners missions map statistics">
@@ -150,10 +362,49 @@ a:hover{text-decoration:underline}
     </div>
     <div class="card-links"><a href="https://github.com/cantonres/ingress-banner-atlas" target="_blank" rel="noopener"><span data-en="GitHub" data-zh="GitHub">GitHub</span> ↗</a></div>
     <p class="card-desc" data-en="A searchable, filterable map and statistics view of Ingress banner missions." data-zh="可检索、可筛选的 Ingress 拼图任务地图与统计视图。">A searchable, filterable map and statistics view of Ingress banner missions.</p>
-    <div class="card-tags"><span class="tag">banners</span><span class="tag">missions</span><span class="tag">map</span><span class="tag">statistics</span></div>
-    <div class="card-meta"><span data-en="added 2026-11-24" data-zh="收录于 2026-11-24">added 2026-11-24</span></div>
+    <div class="card-tags"><button type="button" class="tag" data-tag="banners" title="Filter by banners">banners</button><button type="button" class="tag" data-tag="missions" title="Filter by missions">missions</button><button type="button" class="tag" data-tag="map" title="Filter by map">map</button><button type="button" class="tag" data-tag="statistics" title="Filter by statistics">statistics</button></div>
+    <div class="card-meta"><span data-en="commit 2026-11-12" data-zh="最新提交 2026-11-12">commit 2026-11-12</span></div>
   </div>
 </article>
+<article class="card" data-search="openbanners an open-source front-end for finding ingress mission banners by place, planning mission days, and walking them with the openbanners overlay. 开源前端，可按地点查找 ingress 拼图、规划 mission day，并用 openbanners overlay 实地走访。 banners missions map open-source">
+  <img class="card-img" src="assets/openbanners.svg" alt="OpenBanners" loading="lazy">
+  <div class="card-body">
+    <div class="card-head">
+      <h3><a href="https://www.openbanners.org/" target="_blank" rel="noopener">OpenBanners</a></h3>
+    </div>
+    <div class="card-links"><a href="https://www.openbanners.org/" target="_blank" rel="noopener"><span data-en="Website" data-zh="网站">Website</span> ↗</a><a href="https://github.com/Gamer1120/OpenBanners" target="_blank" rel="noopener"><span data-en="GitHub" data-zh="GitHub">GitHub</span> ↗</a></div>
+    <p class="card-desc" data-en="An open-source front-end for finding Ingress mission banners by place, planning Mission Days, and walking them with the OpenBanners Overlay." data-zh="开源前端，可按地点查找 Ingress 拼图、规划 Mission Day，并用 OpenBanners Overlay 实地走访。">An open-source front-end for finding Ingress mission banners by place, planning Mission Days, and walking them with the OpenBanners Overlay.</p>
+    <div class="card-tags"><button type="button" class="tag" data-tag="banners" title="Filter by banners">banners</button><button type="button" class="tag" data-tag="missions" title="Filter by missions">missions</button><button type="button" class="tag" data-tag="map" title="Filter by map">map</button><button type="button" class="tag" data-tag="open-source" title="Filter by open-source">open-source</button></div>
+    <div class="card-meta"><span data-en="commit 2026-12-09" data-zh="最新提交 2026-12-09">commit 2026-12-09</span></div>
+  </div>
+</article>
+<article class="card" data-search="mission banner cropper a modified mission banner cropper with correct ingress prime badge spacing and extra functions. 改进版任务拼图裁切工具，修正 ingress prime 徽章间距并增加额外功能。 banners cropper tool">
+  <img class="card-img" src="assets/bannercropper.png" alt="Mission Banner Cropper" loading="lazy">
+  <div class="card-body">
+    <div class="card-head">
+      <h3><a href="https://softspot.nl/ingress/bannercropper/" target="_blank" rel="noopener">Mission Banner Cropper</a></h3>
+    </div>
+    <div class="card-links"><a href="https://softspot.nl/ingress/bannercropper/" target="_blank" rel="noopener"><span data-en="Website" data-zh="网站">Website</span> ↗</a><a href="https://mekmek.nl/bannercropper/" target="_blank" rel="noopener"><span data-en="Mirror" data-zh="镜像">Mirror</span> ↗</a></div>
+    <p class="card-desc" data-en="A modified mission banner cropper with correct Ingress Prime badge spacing and extra functions." data-zh="改进版任务拼图裁切工具，修正 Ingress Prime 徽章间距并增加额外功能。">A modified mission banner cropper with correct Ingress Prime badge spacing and extra functions.</p>
+    <div class="card-tags"><button type="button" class="tag" data-tag="banners" title="Filter by banners">banners</button><button type="button" class="tag" data-tag="cropper" title="Filter by cropper">cropper</button><button type="button" class="tag" data-tag="tool" title="Filter by tool">tool</button></div>
+  </div>
+</article>
+<article class="card" data-search="ultimate mission maker an iitc plugin for designing ingress mission banners and exporting json that the niantic mat can import to fill in missions, avoiding the flaws of mat&#39;s own map. iitc 插件，用于设计 ingress 任务拼图并导出 json，可导入 niantic mat 自动填充任务，避开 mat 自带地图的缺陷。 missions banners iitc plugin design">
+  <img class="card-img" src="assets/umm.jpg" alt="Ultimate Mission Maker" loading="lazy">
+  <div class="card-body">
+    <div class="card-head">
+      <h3><a href="https://umm.vashiru.tech/" target="_blank" rel="noopener">Ultimate Mission Maker</a></h3>
+    </div>
+    <div class="card-links"><a href="https://umm.vashiru.tech/" target="_blank" rel="noopener"><span data-en="Website" data-zh="网站">Website</span> ↗</a></div>
+    <p class="card-desc" data-en="An IITC plugin for designing Ingress mission banners and exporting JSON that the Niantic MAT can import to fill in missions, avoiding the flaws of MAT&#39;s own map." data-zh="IITC 插件，用于设计 Ingress 任务拼图并导出 JSON，可导入 Niantic MAT 自动填充任务，避开 MAT 自带地图的缺陷。">An IITC plugin for designing Ingress mission banners and exporting JSON that the Niantic MAT can import to fill in missions, avoiding the flaws of MAT's own map.</p>
+    <div class="card-tags"><button type="button" class="tag" data-tag="missions" title="Filter by missions">missions</button><button type="button" class="tag" data-tag="banners" title="Filter by banners">banners</button><button type="button" class="tag" data-tag="iitc" title="Filter by iitc">iitc</button><button type="button" class="tag" data-tag="plugin" title="Filter by plugin">plugin</button><button type="button" class="tag" data-tag="design" title="Filter by design">design</button></div>
+  </div>
+</article>
+  </div>
+</section>
+<section class="category" id="events-mission-day">
+  <div class="category-head"><h2 data-en="Events: Mission Day" data-zh="活动：任务日">Events: Mission Day</h2><span class="count">4</span></div>
+  <div class="cards">
 <article class="card" data-search="md atlas an explorer for ingress mission days with a map, archive, and calendar views. ingress mission day 探索工具，提供地图、档案与日历视图。 missions mission-days map calendar">
   <img class="card-img" src="assets/md-atlas.svg" alt="MD Atlas" loading="lazy">
   <div class="card-body">
@@ -162,32 +413,48 @@ a:hover{text-decoration:underline}
     </div>
     <div class="card-links"><a href="https://md-atlas.reiinoki.dpdns.org/" target="_blank" rel="noopener"><span data-en="Website" data-zh="网站">Website</span> ↗</a></div>
     <p class="card-desc" data-en="An explorer for Ingress Mission Days with a map, archive, and calendar views." data-zh="Ingress Mission Day 探索工具，提供地图、档案与日历视图。">An explorer for Ingress Mission Days with a map, archive, and calendar views.</p>
-    <div class="card-tags"><span class="tag">missions</span><span class="tag">mission-days</span><span class="tag">map</span><span class="tag">calendar</span></div>
-    <div class="card-meta"><span data-en="added 2026-11-24" data-zh="收录于 2026-11-24">added 2026-11-24</span></div>
+    <div class="card-tags"><button type="button" class="tag" data-tag="missions" title="Filter by missions">missions</button><button type="button" class="tag" data-tag="mission-days" title="Filter by mission-days">mission-days</button><button type="button" class="tag" data-tag="map" title="Filter by map">map</button><button type="button" class="tag" data-tag="calendar" title="Filter by calendar">calendar</button></div>
+    <div class="card-meta"><span data-en="commit 2026-12-07" data-zh="最新提交 2026-12-07">commit 2026-12-07</span></div>
   </div>
 </article>
-  </div>
-</section>
-<section class="category" id="data-visualization">
-  <div class="category-head"><h2 data-en="Data &amp; Visualization" data-zh="数据与可视化">Data &amp; Visualization</h2><span class="count">1</span></div>
-  <div class="cards">
-<article class="card" data-search="ingress gdpr personal data visualizer an interactive, local-first visualization of personal ingress gdpr exports with maps, heatmaps, and dashboards. 交互式、本地优先的个人 ingress gdpr 数据可视化工具，含地图、热力图与仪表盘。 data visualization privacy local-first">
-  <img class="card-img" src="assets/gdpr-visualizer.svg" alt="Ingress GDPR Personal Data Visualizer" loading="lazy">
+<article class="card" data-search="mission day sites a directory of past and upcoming mission day events by region, quarter and type. 按地区、季度与类型整理的历史及即将举办的 mission day 活动目录。 mission-day events directory">
+  <img class="card-img" src="assets/missionday-site.png" alt="Mission Day Sites" loading="lazy">
   <div class="card-body">
     <div class="card-head">
-      <h3><a href="https://github.com/cantonres/ingress-gdpr-personal-data-visualizer" target="_blank" rel="noopener">Ingress GDPR Personal Data Visualizer</a></h3>
-      <span class="badge-own" data-en="Maintained by cantonres" data-zh="由 cantonres 维护">by cantonres</span>
+      <h3><a href="https://missionday.site/" target="_blank" rel="noopener">Mission Day Sites</a></h3>
     </div>
-    <div class="card-links"><a href="https://github.com/cantonres/ingress-gdpr-personal-data-visualizer" target="_blank" rel="noopener"><span data-en="GitHub" data-zh="GitHub">GitHub</span> ↗</a></div>
-    <p class="card-desc" data-en="An interactive, local-first visualization of personal Ingress GDPR exports with maps, heatmaps, and dashboards." data-zh="交互式、本地优先的个人 Ingress GDPR 数据可视化工具，含地图、热力图与仪表盘。">An interactive, local-first visualization of personal Ingress GDPR exports with maps, heatmaps, and dashboards.</p>
-    <div class="card-tags"><span class="tag">data</span><span class="tag">visualization</span><span class="tag">privacy</span><span class="tag">local-first</span></div>
-    <div class="card-meta"><span data-en="added 2026-11-24" data-zh="收录于 2026-11-24">added 2026-11-24</span></div>
+    <div class="card-links"><a href="https://missionday.site/" target="_blank" rel="noopener"><span data-en="Website" data-zh="网站">Website</span> ↗</a></div>
+    <p class="card-desc" data-en="A directory of past and upcoming Mission Day events by region, quarter and type." data-zh="按地区、季度与类型整理的历史及即将举办的 Mission Day 活动目录。">A directory of past and upcoming Mission Day events by region, quarter and type.</p>
+    <div class="card-tags"><button type="button" class="tag" data-tag="mission-day" title="Filter by mission-day">mission-day</button><button type="button" class="tag" data-tag="events" title="Filter by events">events</button><button type="button" class="tag" data-tag="directory" title="Filter by directory">directory</button></div>
+  </div>
+</article>
+<article class="card" data-search="guangzhou mission day 2026 guide for guangzhou mission day 2026: 24 missions, interactive map, food and transit info. 广州 mission day 2026 指南：24 个任务、交互地图、美食与交通指引。 mission-day guangzhou guide">
+  <img class="card-img" src="assets/gzmd.png" alt="Guangzhou Mission Day 2026" loading="lazy">
+  <div class="card-body">
+    <div class="card-head">
+      <h3><a href="https://gzmd.boki.one/" target="_blank" rel="noopener">Guangzhou Mission Day 2026</a></h3>
+    </div>
+    <div class="card-links"><a href="https://gzmd.boki.one/" target="_blank" rel="noopener"><span data-en="Website" data-zh="网站">Website</span> ↗</a></div>
+    <p class="card-desc" data-en="Guide for Guangzhou Mission Day 2026: 24 missions, interactive map, food and transit info." data-zh="广州 Mission Day 2026 指南：24 个任务、交互地图、美食与交通指引。">Guide for Guangzhou Mission Day 2026: 24 missions, interactive map, food and transit info.</p>
+    <div class="card-tags"><button type="button" class="tag" data-tag="mission-day" title="Filter by mission-day">mission-day</button><button type="button" class="tag" data-tag="guangzhou" title="Filter by guangzhou">guangzhou</button><button type="button" class="tag" data-tag="guide" title="Filter by guide">guide</button></div>
+  </div>
+</article>
+<article class="card" data-search="mdtrace a static dashboard tracking ingress mission day completions, ratings, pace, map and weather, refreshed every five minutes from ingress intel. 静态面板，每 5 分钟从 ingress intel 采集 mission day 任务完成数、评分、节奏、地图与天气数据。 mission-day tracking dashboard data">
+  <img class="card-img" src="assets/mdtrace.png" alt="MDTrace" loading="lazy">
+  <div class="card-body">
+    <div class="card-head">
+      <h3><a href="https://szres.github.io/MDtrace-Data/" target="_blank" rel="noopener">MDTrace</a></h3>
+    </div>
+    <div class="card-links"><a href="https://szres.github.io/MDtrace-Data/" target="_blank" rel="noopener"><span data-en="Website" data-zh="网站">Website</span> ↗</a><a href="https://github.com/szres/MDtrace-Data" target="_blank" rel="noopener"><span data-en="GitHub" data-zh="GitHub">GitHub</span> ↗</a></div>
+    <p class="card-desc" data-en="A static dashboard tracking Ingress Mission Day completions, ratings, pace, map and weather, refreshed every five minutes from Ingress Intel." data-zh="静态面板，每 5 分钟从 Ingress Intel 采集 Mission Day 任务完成数、评分、节奏、地图与天气数据。">A static dashboard tracking Ingress Mission Day completions, ratings, pace, map and weather, refreshed every five minutes from Ingress Intel.</p>
+    <div class="card-tags"><button type="button" class="tag" data-tag="mission-day" title="Filter by mission-day">mission-day</button><button type="button" class="tag" data-tag="tracking" title="Filter by tracking">tracking</button><button type="button" class="tag" data-tag="dashboard" title="Filter by dashboard">dashboard</button><button type="button" class="tag" data-tag="data" title="Filter by data">data</button></div>
+    <div class="card-meta"><span data-en="commit 2026-12-07" data-zh="最新提交 2026-12-07">commit 2026-12-07</span></div>
   </div>
 </article>
   </div>
 </section>
-<section class="category" id="planning-utilities">
-  <div class="category-head"><h2 data-en="Planning &amp; Utilities" data-zh="规划与工具">Planning &amp; Utilities</h2><span class="count">1</span></div>
+<section class="category" id="events-anomaly">
+  <div class="category-head"><h2 data-en="Events: Anomaly" data-zh="活动：异常">Events: Anomaly</h2><span class="count">2</span></div>
   <div class="cards">
 <article class="card" data-search="agentskit a planner for ingress seasons with progress tracking, token estimation, and medal tier forecasts. ingress 赛季规划工具，支持进度跟踪、令牌估算与奖牌等级预测。 planning season tokens medals">
   <img class="card-img" src="assets/agentskit.jpg" alt="AgentsKit" loading="lazy">
@@ -197,8 +464,103 @@ a:hover{text-decoration:underline}
     </div>
     <div class="card-links"><a href="https://agentskit.org/" target="_blank" rel="noopener"><span data-en="Website" data-zh="网站">Website</span> ↗</a></div>
     <p class="card-desc" data-en="A planner for Ingress seasons with progress tracking, token estimation, and medal tier forecasts." data-zh="Ingress 赛季规划工具，支持进度跟踪、令牌估算与奖牌等级预测。">A planner for Ingress seasons with progress tracking, token estimation, and medal tier forecasts.</p>
-    <div class="card-tags"><span class="tag">planning</span><span class="tag">season</span><span class="tag">tokens</span><span class="tag">medals</span></div>
-    <div class="card-meta"><span data-en="added 2026-11-24" data-zh="收录于 2026-11-24">added 2026-11-24</span></div>
+    <div class="card-tags"><button type="button" class="tag" data-tag="planning" title="Filter by planning">planning</button><button type="button" class="tag" data-tag="season" title="Filter by season">season</button><button type="button" class="tag" data-tag="tokens" title="Filter by tokens">tokens</button><button type="button" class="tag" data-tag="medals" title="Filter by medals">medals</button></div>
+  </div>
+</article>
+<article class="card" data-search="ingress anomaly stats an archive of ingress anomalies, with a companion timeline page. ingress 异常活动档案库。 anomaly archive stats timeline">
+  <img class="card-img" src="assets/anomaly-stats.avif" alt="Ingress Anomaly Stats" loading="lazy">
+  <div class="card-body">
+    <div class="card-head">
+      <h3><a href="https://linktr.ee/ingressanomalystats" target="_blank" rel="noopener">Ingress Anomaly Stats</a></h3>
+    </div>
+    <div class="card-links"><a href="https://linktr.ee/ingressanomalystats" target="_blank" rel="noopener"><span data-en="Linktree" data-zh="Linktree">Linktree</span> ↗</a><a href="https://ingress-timeline.pages.dev/" target="_blank" rel="noopener"><span data-en="Timeline" data-zh="时间线">Timeline</span> ↗</a></div>
+    <p class="card-desc" data-en="An archive of Ingress anomalies, with a companion timeline page." data-zh="Ingress 异常活动档案库。">An archive of Ingress anomalies, with a companion timeline page.</p>
+    <div class="card-tags"><button type="button" class="tag" data-tag="anomaly" title="Filter by anomaly">anomaly</button><button type="button" class="tag" data-tag="archive" title="Filter by archive">archive</button><button type="button" class="tag" data-tag="stats" title="Filter by stats">stats</button><button type="button" class="tag" data-tag="timeline" title="Filter by timeline">timeline</button></div>
+  </div>
+</article>
+  </div>
+</section>
+<section class="category" id="events-shard-event">
+  <div class="category-head"><h2 data-en="Events: Shard Event" data-zh="活动：碎片战">Events: Shard Event</h2><span class="count">2</span></div>
+  <div class="cards">
+<article class="card" data-search="ingress shards map an interactive leaflet map of ingress shard events, tracking shard movements, links, scores, and site statistics across seasons. 交互式碎片事件地图，追踪各赛季碎片的移动、连线、得分与站点统计。 shards map events statistics">
+  <img class="card-img" src="assets/ingress-shards.png" alt="Ingress Shards Map" loading="lazy">
+  <div class="card-body">
+    <div class="card-head">
+      <h3><a href="https://ingress-shards.github.io/" target="_blank" rel="noopener">Ingress Shards Map</a></h3>
+    </div>
+    <div class="card-links"><a href="https://ingress-shards.github.io/" target="_blank" rel="noopener"><span data-en="Website" data-zh="网站">Website</span> ↗</a><a href="https://github.com/ingress-shards/ingress-shards.github.io" target="_blank" rel="noopener"><span data-en="GitHub" data-zh="GitHub">GitHub</span> ↗</a></div>
+    <p class="card-desc" data-en="An interactive Leaflet map of Ingress shard events, tracking shard movements, links, scores, and site statistics across seasons." data-zh="交互式碎片事件地图，追踪各赛季碎片的移动、连线、得分与站点统计。">An interactive Leaflet map of Ingress shard events, tracking shard movements, links, scores, and site statistics across seasons.</p>
+    <div class="card-tags"><button type="button" class="tag" data-tag="shards" title="Filter by shards">shards</button><button type="button" class="tag" data-tag="map" title="Filter by map">map</button><button type="button" class="tag" data-tag="events" title="Filter by events">events</button><button type="button" class="tag" data-tag="statistics" title="Filter by statistics">statistics</button></div>
+    <div class="card-meta"><span data-en="commit 2026-12-07" data-zh="最新提交 2026-12-07">commit 2026-12-07</span></div>
+  </div>
+</article>
+<article class="card" data-search="ingress shards map (i18n) a forked and internationalized build of the shards map, with translated interface and community-driven improvements. 碎片地图的 fork 改进版，提供多语言界面与社区增量改进。 shards map i18n fork">
+  <img class="card-img" src="assets/ingress-shards-i18n.png" alt="Ingress Shards Map (i18n)" loading="lazy">
+  <div class="card-body">
+    <div class="card-head">
+      <h3><a href="https://shards.ingress.observer/" target="_blank" rel="noopener">Ingress Shards Map (i18n)</a></h3>
+    </div>
+    <div class="card-links"><a href="https://shards.ingress.observer/" target="_blank" rel="noopener"><span data-en="Website" data-zh="网站">Website</span> ↗</a><a href="https://github.com/g0ddag/ingress-shards-i18n" target="_blank" rel="noopener"><span data-en="GitHub" data-zh="GitHub">GitHub</span> ↗</a></div>
+    <p class="card-desc" data-en="A forked and internationalized build of the Shards Map, with translated interface and community-driven improvements." data-zh="碎片地图的 fork 改进版，提供多语言界面与社区增量改进。">A forked and internationalized build of the Shards Map, with translated interface and community-driven improvements.</p>
+    <div class="card-tags"><button type="button" class="tag" data-tag="shards" title="Filter by shards">shards</button><button type="button" class="tag" data-tag="map" title="Filter by map">map</button><button type="button" class="tag" data-tag="i18n" title="Filter by i18n">i18n</button><button type="button" class="tag" data-tag="fork" title="Filter by fork">fork</button></div>
+    <div class="card-meta"><span data-en="commit 2026-12-10" data-zh="最新提交 2026-12-10">commit 2026-12-10</span></div>
+  </div>
+</article>
+  </div>
+</section>
+<section class="category" id="events-first-saturday">
+  <div class="category-head"><h2 data-en="Events: First Saturday" data-zh="活动：首周六">Events: First Saturday</h2><span class="count">1</span></div>
+  <div class="cards">
+<article class="card" data-search="ingressfs global resonator&#39;s coverage of ingress first saturday (fs) events. global resonator 的 ingress first saturday（fs）活动资讯站。 events first-saturday community">
+  <img class="card-img" src="assets/globalresonator.png" alt="IngressFS" loading="lazy">
+  <div class="card-body">
+    <div class="card-head">
+      <h3><a href="https://globalresonator.com/ifs/" target="_blank" rel="noopener">IngressFS</a></h3>
+    </div>
+    <div class="card-links"><a href="https://globalresonator.com/ifs/" target="_blank" rel="noopener"><span data-en="Website" data-zh="网站">Website</span> ↗</a></div>
+    <p class="card-desc" data-en="Global Resonator&#39;s coverage of Ingress First Saturday (FS) events." data-zh="Global Resonator 的 Ingress First Saturday（FS）活动资讯站。">Global Resonator's coverage of Ingress First Saturday (FS) events.</p>
+    <div class="card-tags"><button type="button" class="tag" data-tag="events" title="Filter by events">events</button><button type="button" class="tag" data-tag="first-saturday" title="Filter by first-saturday">first-saturday</button><button type="button" class="tag" data-tag="community" title="Filter by community">community</button></div>
+  </div>
+</article>
+  </div>
+</section>
+<section class="category" id="glyphs">
+  <div class="category-head"><h2 data-en="Glyphs" data-zh="画图">Glyphs</h2><span class="count">3</span></div>
+  <div class="cards">
+<article class="card" data-search="ingress glyph tools a javascript library and tools for ingress glyph, including an input pad and glyph code generation. ingress 图纹（glyph）的 javascript 库与工具，提供输入板与图纹码生成。 glyph tool library input">
+  <img class="card-img" src="assets/glyph-tools.png" alt="Ingress Glyph Tools" loading="lazy">
+  <div class="card-body">
+    <div class="card-head">
+      <h3><a href="https://gm9.github.io/ingress-glyph-tools/" target="_blank" rel="noopener">Ingress Glyph Tools</a></h3>
+    </div>
+    <div class="card-links"><a href="https://gm9.github.io/ingress-glyph-tools/" target="_blank" rel="noopener"><span data-en="Website" data-zh="网站">Website</span> ↗</a><a href="https://github.com/gm9/ingress-glyph-tools" target="_blank" rel="noopener"><span data-en="GitHub" data-zh="GitHub">GitHub</span> ↗</a></div>
+    <p class="card-desc" data-en="A JavaScript library and tools for Ingress Glyph, including an input pad and glyph code generation." data-zh="Ingress 图纹（Glyph）的 JavaScript 库与工具，提供输入板与图纹码生成。">A JavaScript library and tools for Ingress Glyph, including an input pad and glyph code generation.</p>
+    <div class="card-tags"><button type="button" class="tag" data-tag="glyph" title="Filter by glyph">glyph</button><button type="button" class="tag" data-tag="tool" title="Filter by tool">tool</button><button type="button" class="tag" data-tag="library" title="Filter by library">library</button><button type="button" class="tag" data-tag="input" title="Filter by input">input</button></div>
+    <div class="card-meta"><span data-en="commit 2021-06-26" data-zh="最新提交 2021-06-26">commit 2021-06-26</span></div>
+  </div>
+</article>
+<article class="card" data-search="the glyphtionary a comprehensive list of ingress glyphs, updated from in-game reveals and official media. 全面的 ingress 图纹（glyph）列表，持续收录游戏内外公布的图纹。 glyph reference dictionary">
+  <img class="card-img" src="assets/glyphtionary.ico" alt="The Glyphtionary" loading="lazy">
+  <div class="card-body">
+    <div class="card-head">
+      <h3><a href="http://glyphtionary.com/" target="_blank" rel="noopener">The Glyphtionary</a></h3>
+    </div>
+    <div class="card-links"><a href="http://glyphtionary.com/" target="_blank" rel="noopener"><span data-en="Website" data-zh="网站">Website</span> ↗</a></div>
+    <p class="card-desc" data-en="A comprehensive list of Ingress glyphs, updated from in-game reveals and official media." data-zh="全面的 Ingress 图纹（Glyph）列表，持续收录游戏内外公布的图纹。">A comprehensive list of Ingress glyphs, updated from in-game reveals and official media.</p>
+    <div class="card-tags"><button type="button" class="tag" data-tag="glyph" title="Filter by glyph">glyph</button><button type="button" class="tag" data-tag="reference" title="Filter by reference">reference</button><button type="button" class="tag" data-tag="dictionary" title="Filter by dictionary">dictionary</button></div>
+  </div>
+</article>
+<article class="card" data-search="dynamic glyph an ios tool that reads item panels after each ingress hack, counts gear received, and keeps hack statistics. ios 工具，在每次入侵后读取物品面板、统计获得的物资并保留入侵记录。 glyph ios statistics tool">
+  <img class="card-img" src="assets/dynamic-glyph.png" alt="Dynamic Glyph" loading="lazy">
+  <div class="card-body">
+    <div class="card-head">
+      <h3><a href="https://glyph.szres.org/" target="_blank" rel="noopener">Dynamic Glyph</a></h3>
+    </div>
+    <div class="card-links"><a href="https://glyph.szres.org/" target="_blank" rel="noopener"><span data-en="Website" data-zh="网站">Website</span> ↗</a><a href="https://github.com/ChestnutLUO/Dynamic-Glyph" target="_blank" rel="noopener"><span data-en="GitHub" data-zh="GitHub">GitHub</span> ↗</a></div>
+    <p class="card-desc" data-en="An iOS tool that reads item panels after each Ingress hack, counts gear received, and keeps hack statistics." data-zh="iOS 工具，在每次入侵后读取物品面板、统计获得的物资并保留入侵记录。">An iOS tool that reads item panels after each Ingress hack, counts gear received, and keeps hack statistics.</p>
+    <div class="card-tags"><button type="button" class="tag" data-tag="glyph" title="Filter by glyph">glyph</button><button type="button" class="tag" data-tag="ios" title="Filter by ios">ios</button><button type="button" class="tag" data-tag="statistics" title="Filter by statistics">statistics</button><button type="button" class="tag" data-tag="tool" title="Filter by tool">tool</button></div>
+    <div class="card-meta"><span data-en="commit 2026-11-16" data-zh="最新提交 2026-11-16">commit 2026-11-16</span></div>
   </div>
 </article>
   </div>
@@ -214,14 +576,14 @@ a:hover{text-decoration:underline}
     </div>
     <div class="card-links"><a href="https://github.com/g0ddag/xm-gatekeeper" target="_blank" rel="noopener"><span data-en="GitHub" data-zh="GitHub">GitHub</span> ↗</a><a href="https://t.me/XMGatekeeperBot" target="_blank" rel="noopener"><span data-en="Telegram" data-zh="Telegram">Telegram</span> ↗</a></div>
     <p class="card-desc" data-en="A Telegram group entry verifier using a Mini App and image question to block spam bots." data-zh="基于小程序与图片问答的 Telegram 入群验证工具，用于拦截垃圾机器人。">A Telegram group entry verifier using a Mini App and image question to block spam bots.</p>
-    <div class="card-tags"><span class="tag">telegram</span><span class="tag">bot</span><span class="tag">verification</span></div>
-    <div class="card-meta"><span data-en="added 2026-11-24" data-zh="收录于 2026-11-24">added 2026-11-24</span></div>
+    <div class="card-tags"><button type="button" class="tag" data-tag="telegram" title="Filter by telegram">telegram</button><button type="button" class="tag" data-tag="bot" title="Filter by bot">bot</button><button type="button" class="tag" data-tag="verification" title="Filter by verification">verification</button></div>
+    <div class="card-meta"><span data-en="commit 2026-12-09" data-zh="最新提交 2026-12-09">commit 2026-12-09</span></div>
   </div>
 </article>
   </div>
 </section>
 <section class="category" id="collections">
-  <div class="category-head"><h2 data-en="Collections" data-zh="卡册收藏">Collections</h2><span class="count">1</span></div>
+  <div class="category-head"><h2 data-en="Collections" data-zh="藏品">Collections</h2><span class="count">2</span></div>
   <div class="cards">
 <article class="card" data-search="canton cards an archive of official and player cards, designed to be forked and adapted to other regions. 官方卡与玩家卡的档案库，可被其他地区玩家 fork 后改为本地版本。 cards collection forkable">
   <img class="card-img" src="assets/canton-cards.png" alt="Canton Cards" loading="lazy">
@@ -232,13 +594,28 @@ a:hover{text-decoration:underline}
     </div>
     <div class="card-links"><a href="https://cantonres.com/canton-ingress-cards/" target="_blank" rel="noopener"><span data-en="Website" data-zh="网站">Website</span> ↗</a></div>
     <p class="card-desc" data-en="An archive of official and player cards, designed to be forked and adapted to other regions." data-zh="官方卡与玩家卡的档案库，可被其他地区玩家 fork 后改为本地版本。">An archive of official and player cards, designed to be forked and adapted to other regions.</p>
-    <div class="card-tags"><span class="tag">cards</span><span class="tag">collection</span><span class="tag">forkable</span></div>
-    <div class="card-meta"><span data-en="added 2026-11-24" data-zh="收录于 2026-11-24">added 2026-11-24</span></div>
+    <div class="card-tags"><button type="button" class="tag" data-tag="cards" title="Filter by cards">cards</button><button type="button" class="tag" data-tag="collection" title="Filter by collection">collection</button><button type="button" class="tag" data-tag="forkable" title="Filter by forkable">forkable</button></div>
+    <div class="card-meta"><span data-en="commit 2026-12-04" data-zh="最新提交 2026-12-04">commit 2026-12-04</span></div>
+  </div>
+</article>
+<article class="card" data-search="ingress swag a database of ingress physical merchandise and collectible cards. ingress 实体周边与收藏卡数据库。 swag cards merchandise">
+  <img class="card-img" src="assets/ingress-swag.png" alt="Ingress Swag" loading="lazy">
+  <div class="card-body">
+    <div class="card-head">
+      <h3><a href="https://www.ingress-swag.com/" target="_blank" rel="noopener">Ingress Swag</a></h3>
+    </div>
+    <div class="card-links"><a href="https://www.ingress-swag.com/" target="_blank" rel="noopener"><span data-en="Website" data-zh="网站">Website</span> ↗</a></div>
+    <p class="card-desc" data-en="A database of Ingress physical merchandise and collectible cards." data-zh="Ingress 实体周边与收藏卡数据库。">A database of Ingress physical merchandise and collectible cards.</p>
+    <div class="card-tags"><button type="button" class="tag" data-tag="swag" title="Filter by swag">swag</button><button type="button" class="tag" data-tag="cards" title="Filter by cards">cards</button><button type="button" class="tag" data-tag="merchandise" title="Filter by merchandise">merchandise</button></div>
   </div>
 </article>
   </div>
 </section>
     <div class="empty" id="empty" data-en="No projects match your search." data-zh="没有匹配的项目。">No projects match your search.</div>
+    </div>
+    <div id="communities-view" class="map-view">
+      <div id="map"></div>
+    </div>
   </main>
 </div>
 <script>
@@ -307,13 +684,40 @@ a:hover{text-decoration:underline}
   });
 
   document.querySelectorAll('.toc a').forEach(function(link){
-    link.addEventListener('click', function(){
+    link.addEventListener('click', function(e){
+      e.preventDefault();
       var section = link.getAttribute('data-section');
-      writeHash(parseHash().lang || 'en', section);
+      var currentLang = document.documentElement.lang === 'zh-CN' ? 'zh' : 'en';
+      writeHash(currentLang, section);
+      var target = document.getElementById(section);
+      if(target) target.scrollIntoView({behavior:'smooth', block:'start'});
     });
   });
 
-  input.addEventListener('input', filter);
+  input.addEventListener('input', function(){
+    syncTags();
+    filter();
+  });
+
+  function syncTags(){
+    var terms = input.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    document.querySelectorAll('.tag').forEach(function(tag){
+      tag.classList.toggle('active', terms.indexOf(tag.getAttribute('data-tag').toLowerCase()) !== -1);
+    });
+  }
+
+  document.querySelectorAll('.tag').forEach(function(tag){
+    tag.addEventListener('click', function(){
+      var value = tag.getAttribute('data-tag');
+      var terms = input.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+      var idx = terms.indexOf(value.toLowerCase());
+      if(idx !== -1) terms.splice(idx, 1);
+      else terms.push(value.toLowerCase());
+      input.value = terms.join(' ');
+      syncTags();
+      filter();
+    });
+  });
 
   window.addEventListener('hashchange', function(){
     var params = parseHash();
@@ -325,6 +729,107 @@ a:hover{text-decoration:underline}
   });
 
   setLang(parseHash().lang || 'en', true);
+
+  // ---- View switching: projects <-> regional communities map ----
+  var viewTabs = Array.prototype.slice.call(document.querySelectorAll('.view-tabs button'));
+  var projectsView = document.getElementById('projects-view');
+  var communitiesView = document.getElementById('communities-view');
+  var viewSub = document.getElementById('view-sub');
+  var mapReady = false;
+  var map = null;
+  var communityMarker = null;
+
+  function popupHtml(){
+    var zh = document.documentElement.lang === 'zh-CN';
+    var name = zh ? '泛广州抵抗军' : 'Canton Resistance';
+    var visit = zh ? '访问网站' : 'Visit website';
+    return '<img class="popup-logo" src="assets/guangzhou-resistance.png" alt="' + name + ' logo">' +
+      '<strong>' + name + '</strong>' +
+      '<a href="https://cantonres.com/" target="_blank" rel="noopener">' + visit + ' ↗</a>';
+  }
+
+  function initMap(){
+    if(mapReady) return;
+    mapReady = true;
+    map = L.map('map', {
+      center: [25, 10],
+      zoom: 2,
+      minZoom: 2,
+      worldCopyJump: true,
+      scrollWheelZoom: false
+    });
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      maxZoom: 19,
+      referrerPolicy: 'origin-when-cross-origin',
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors'
+    }).addTo(map);
+    var icon = L.icon({
+      iconUrl: 'assets/guangzhou-resistance.png',
+      iconSize: [44, 44],
+      iconAnchor: [22, 22],
+      popupAnchor: [0, -24],
+      className: 'community-marker'
+    });
+    communityMarker = L.marker([23.1291, 113.3236], { icon: icon, title: 'Canton Resistance' }).addTo(map);
+    communityMarker.bindPopup(popupHtml);
+    map.invalidateSize();
+  }
+
+  function setView(view){
+    var isCommunities = view === 'communities';
+    viewTabs.forEach(function(b){
+      var on = b.getAttribute('data-view') === view;
+      b.classList.toggle('active', on);
+      b.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+    projectsView.style.display = isCommunities ? 'none' : '';
+    communitiesView.classList.toggle('active', isCommunities);
+    if(isCommunities){
+      viewSub.textContent = document.documentElement.lang === 'zh-CN' ? '地图上的 Ingress 玩家社群。' : 'Ingress player communities on the map.';
+      initMap();
+      map.invalidateSize();
+    } else {
+      viewSub.textContent = document.documentElement.lang === 'zh-CN'
+        ? '共 ' + 32 + ' 个项目，' + 12 + ' 个分类。'
+        : 32 + ' curated projects across ' + 12 + ' categories.';
+    }
+  }
+
+  viewTabs.forEach(function(b){
+    b.addEventListener('click', function(){ setView(b.getAttribute('data-view')); });
+  });
+
+  // Keep view labels in sync when language changes
+  var originalSetLang = setLang;
+  setLang = function(lang, updateHash){
+    originalSetLang(lang, updateHash);
+    var isCommunities = communitiesView.classList.contains('active');
+    viewSub.textContent = isCommunities
+      ? (lang === 'zh' ? '地图上的 Ingress 玩家社群。' : 'Ingress player communities on the map.')
+      : (lang === 'zh' ? '共 ' + 32 + ' 个项目，' + 12 + ' 个分类。' : 32 + ' curated projects across ' + 12 + ' categories.');
+    if(isCommunities && communityMarker){
+      var isOpen = communityMarker.isPopupOpen();
+      communityMarker.setPopupContent(popupHtml());
+      if(isOpen) communityMarker.openPopup();
+    }
+  };
+
+  // Faction (ENL/RES) and theme (dark/light) switching, persisted
+  var factionBtns = Array.prototype.slice.call(document.querySelectorAll('#faction-switch button'));
+  var themeBtns = Array.prototype.slice.call(document.querySelectorAll('#theme-switch button'));
+  function applyPrefs(faction, theme){
+    document.documentElement.setAttribute('data-faction', faction);
+    document.documentElement.setAttribute('data-theme', theme);
+    factionBtns.forEach(function(b){ b.classList.toggle('active', b.getAttribute('data-faction') === faction); });
+    themeBtns.forEach(function(b){ b.classList.toggle('active', b.getAttribute('data-theme') === theme); });
+    try { localStorage.setItem('iag-prefs', JSON.stringify({ faction: faction, theme: theme })); } catch(e) {}
+  }
+  factionBtns.forEach(function(b){ b.addEventListener('click', function(){ applyPrefs(b.getAttribute('data-faction'), document.documentElement.getAttribute('data-theme') || 'dark'); }); });
+  themeBtns.forEach(function(b){ b.addEventListener('click', function(){ applyPrefs(document.documentElement.getAttribute('data-faction') || 'enl', b.getAttribute('data-theme')); }); });
+  try {
+    var saved = JSON.parse(localStorage.getItem('iag-prefs') || '{}');
+    applyPrefs(saved.faction || 'enl', saved.theme || 'dark');
+  } catch(e) {}
 })();
 </script>
 </body>

@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "name": "Regional Communities",
+    "name_zh": "地区社群"
+  },
+  "communities": [
+    {
+      "id": "canton-resistance",
+      "name": "Canton Resistance",
+      "name_zh": "泛广州抵抗军",
+      "website": "https://cantonres.com/",
+      "logo": "assets/canton-resistance.png",
+      "position": { "lat": 23.125178, "lng": 113.361147 },
+      "region": "Guangzhou, China",
+      "region_zh": "中国广州",
+      "description": "The Ingress Resistance community covering the Guangzhou (Canton) area.",
+      "description_zh": "覆盖广州（Canton）地区的 Ingress 抵抗军社群。"
+    }
+  ]
+}

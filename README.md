@@ -2,25 +2,30 @@
 
 A curated collection of gadgets, tools, and resources for the Ingress community.
 
-[English](README.md) | [中文](README_zh.md)
+[English](README.md) | [中文](README_zh.md) | [Changelog](CHANGELOG.md)
 
 > This file is generated from `data/projects.json` by `scripts/build.mjs`. Do not edit it directly. See [contributing.md](contributing.md) to add a project.
 
 ## Contents
 
-- [Community & Directories](#community-directories)
-- [Badges & Achievements](#badges-achievements)
-- [Missions & Banners](#missions-banners)
-- [Data & Visualization](#data-visualization)
-- [Planning & Utilities](#planning-utilities)
-- [Bots & Automation](#bots-automation)
+- [Resources & Tutorials](#resources--tutorials)
+- [Intel](#intel)
+- [Personal Data](#personal-data)
+- [Badges & Achievements](#badges--achievements)
+- [Mission Banners](#mission-banners)
+- [Events: Mission Day](#events-mission-day)
+- [Events: Anomaly](#events-anomaly)
+- [Events: Shard Event](#events-shard-event)
+- [Events: First Saturday](#events-first-saturday)
+- [Glyphs](#glyphs)
+- [Bots & Automation](#bots--automation)
 - [Collections](#collections)
 
 ---
 
-## Community & Directories
+## Resources & Tutorials
 
-_1 project_
+_4 projects_
 
 ### [Ingress Plus](https://ingress.plus/)
 
@@ -32,7 +37,117 @@ A comprehensive collection of Ingress resources, badges, media, and tools.
 
 **Links:** [Website](https://ingress.plus/)
 
-<sub>added 2026-11-24</sub>
+<sub>commit 2026-12-02</sub>
+
+### [Ingress Wiki](https://ingress.wiki/)
+
+![Ingress Wiki](assets/ingress-wiki.svg)
+
+An open, community-maintained wiki for Ingress agents.
+
+**Tags:** `wiki` · `reference` · `community`
+
+**Links:** [Website](https://ingress.wiki/)
+
+
+### [Ingress Wiki (Fandom)](https://ingress.fandom.com/wiki/Main_Page)
+
+![Ingress Wiki (Fandom)](assets/ingress-fandom.webp)
+
+The Ingress community wiki hosted on Fandom, covering the game's lore, mechanics and terms.
+
+**Tags:** `wiki` · `reference` · `fandom`
+
+**Links:** [Website](https://ingress.fandom.com/wiki/Main_Page)
+
+
+### [Ingress Index](https://t.me/s/ingressindex)
+
+![Ingress Index](assets/ingressindex.jpg)
+
+A Telegram channel indexing Ingress tools, bots, and community resources.
+
+**Tags:** `telegram` · `index` · `community` · `resources`
+
+**Links:** [Telegram](https://t.me/s/ingressindex)
+
+
+## Intel
+
+_1 project_
+
+### [IITC (Community Edition)](https://iitc.app/)
+
+![IITC (Community Edition)](assets/iitc.png)
+
+Ingress Intel Total Conversion — a browser add-on that extends the Ingress intel map with new features, maintained by the community.
+
+**Tags:** `iitc` · `browser` · `intel-map` · `plugin`
+
+**Links:** [Website](https://iitc.app/) · [GitHub](https://github.com/IITC-CE/ingress-intel-total-conversion)
+
+<sub>commit 2026-12-09</sub>
+
+## Personal Data
+
+_5 projects_
+
+### [AgentRank](https://agentrank.cradlelabs.com/)
+
+![AgentRank](assets/agentrank.png)
+
+An unofficial community leaderboard for competitive Ingress agents, with stats upload and global rankings.
+
+**Tags:** `ranking` · `leaderboard` · `stats`
+
+**Links:** [Website](https://agentrank.cradlelabs.com/)
+
+
+### [Ingress Agent Ranking](https://www.luizcasara.com/ingress/ranking)
+
+![Ingress Agent Ranking](assets/ingress-ranking.png)
+
+A public, live ranking of Ingress agents, comparing stats exports across construction, destruction, exploration, hacking, and links and fields.
+
+**Tags:** `ranking` · `statistics` · `comparison` · `agent-stats`
+
+**Links:** [Website](https://www.luizcasara.com/ingress/ranking)
+
+
+### [Agent Stats](https://www.agent-stats.com/)
+
+![Agent Stats](assets/agent-stats.png)
+
+A tool that gives Ingress agents an overview of their in-game statistics and progress.
+
+**Tags:** `stats` · `profile` · `progress`
+
+**Links:** [Website](https://www.agent-stats.com/)
+
+
+### [Ingress GDPR Personal Data Visualizer](https://github.com/cantonres/ingress-gdpr-personal-data-visualizer) *(maintained by [cantonres](https://github.com/cantonres))*
+
+![Ingress GDPR Personal Data Visualizer](assets/gdpr-visualizer.svg)
+
+An interactive, local-first visualization of personal Ingress GDPR exports with maps, heatmaps, and dashboards.
+
+**Tags:** `data` · `visualization` · `privacy` · `local-first`
+
+**Links:** [GitHub](https://github.com/cantonres/ingress-gdpr-personal-data-visualizer)
+
+<sub>commit 2026-11-15</sub>
+
+### [Ingress AP Round](https://nigh.github.io/ingress-ap-round/)
+
+![Ingress AP Round](assets/ap-round.svg)
+
+A planner that calculates which in-game actions hit an exact AP target for a farm session.
+
+**Tags:** `ap` · `planner` · `calculator`
+
+**Links:** [Website](https://nigh.github.io/ingress-ap-round/) · [GitHub](https://github.com/Nigh/ingress-ap-round)
+
+<sub>commit 2026-08-07</sub>
 
 ## Badges & Achievements
 
@@ -48,7 +163,6 @@ An Ingress badge and medal layout simulator with profile planning and screenshot
 
 **Links:** [Website](https://badge.vtx.space/)
 
-<sub>added 2026-11-24</sub>
 
 ### [Ingress Plus Badges](https://ingress.plus/badges)
 
@@ -60,11 +174,10 @@ A curated catalog of Ingress badges compiled for the player community.
 
 **Links:** [Catalog](https://ingress.plus/badges)
 
-<sub>added 2026-11-24</sub>
 
-## Missions & Banners
+## Mission Banners
 
-_3 projects_
+_5 projects_
 
 ### [Bannergress](https://bannergress.com/)
 
@@ -76,7 +189,7 @@ A community platform for browsing, mapping, and tracking Ingress banner missions
 
 **Links:** [Website](https://bannergress.com/)
 
-<sub>added 2026-11-24</sub>
+<sub>commit 2026-11-10</sub>
 
 ### [Ingress Banner Atlas](https://github.com/cantonres/ingress-banner-atlas) *(maintained by [cantonres](https://github.com/cantonres))*
 
@@ -88,7 +201,45 @@ A searchable, filterable map and statistics view of Ingress banner missions.
 
 **Links:** [GitHub](https://github.com/cantonres/ingress-banner-atlas)
 
-<sub>added 2026-11-24</sub>
+<sub>commit 2026-11-12</sub>
+
+### [OpenBanners](https://www.openbanners.org/)
+
+![OpenBanners](assets/openbanners.svg)
+
+An open-source front-end for finding Ingress mission banners by place, planning Mission Days, and walking them with the OpenBanners Overlay.
+
+**Tags:** `banners` · `missions` · `map` · `open-source`
+
+**Links:** [Website](https://www.openbanners.org/) · [GitHub](https://github.com/Gamer1120/OpenBanners)
+
+<sub>commit 2026-12-09</sub>
+
+### [Mission Banner Cropper](https://softspot.nl/ingress/bannercropper/)
+
+![Mission Banner Cropper](assets/bannercropper.png)
+
+A modified mission banner cropper with correct Ingress Prime badge spacing and extra functions.
+
+**Tags:** `banners` · `cropper` · `tool`
+
+**Links:** [Website](https://softspot.nl/ingress/bannercropper/) · [Mirror](https://mekmek.nl/bannercropper/)
+
+
+### [Ultimate Mission Maker](https://umm.vashiru.tech/)
+
+![Ultimate Mission Maker](assets/umm.jpg)
+
+An IITC plugin for designing Ingress mission banners and exporting JSON that the Niantic MAT can import to fill in missions, avoiding the flaws of MAT's own map.
+
+**Tags:** `missions` · `banners` · `iitc` · `plugin` · `design`
+
+**Links:** [Website](https://umm.vashiru.tech/)
+
+
+## Events: Mission Day
+
+_4 projects_
 
 ### [MD Atlas](https://md-atlas.reiinoki.dpdns.org/)
 
@@ -100,27 +251,45 @@ An explorer for Ingress Mission Days with a map, archive, and calendar views.
 
 **Links:** [Website](https://md-atlas.reiinoki.dpdns.org/)
 
-<sub>added 2026-11-24</sub>
+<sub>commit 2026-12-07</sub>
 
-## Data & Visualization
+### [Mission Day Sites](https://missionday.site/)
 
-_1 project_
+![Mission Day Sites](assets/missionday-site.png)
 
-### [Ingress GDPR Personal Data Visualizer](https://github.com/cantonres/ingress-gdpr-personal-data-visualizer) *(maintained by [cantonres](https://github.com/cantonres))*
+A directory of past and upcoming Mission Day events by region, quarter and type.
 
-![Ingress GDPR Personal Data Visualizer](assets/gdpr-visualizer.svg)
+**Tags:** `mission-day` · `events` · `directory`
 
-An interactive, local-first visualization of personal Ingress GDPR exports with maps, heatmaps, and dashboards.
+**Links:** [Website](https://missionday.site/)
 
-**Tags:** `data` · `visualization` · `privacy` · `local-first`
 
-**Links:** [GitHub](https://github.com/cantonres/ingress-gdpr-personal-data-visualizer)
+### [Guangzhou Mission Day 2026](https://gzmd.boki.one/)
 
-<sub>added 2026-11-24</sub>
+![Guangzhou Mission Day 2026](assets/gzmd.png)
 
-## Planning & Utilities
+Guide for Guangzhou Mission Day 2026: 24 missions, interactive map, food and transit info.
 
-_1 project_
+**Tags:** `mission-day` · `guangzhou` · `guide`
+
+**Links:** [Website](https://gzmd.boki.one/)
+
+
+### [MDTrace](https://szres.github.io/MDtrace-Data/)
+
+![MDTrace](assets/mdtrace.png)
+
+A static dashboard tracking Ingress Mission Day completions, ratings, pace, map and weather, refreshed every five minutes from Ingress Intel.
+
+**Tags:** `mission-day` · `tracking` · `dashboard` · `data`
+
+**Links:** [Website](https://szres.github.io/MDtrace-Data/) · [GitHub](https://github.com/szres/MDtrace-Data)
+
+<sub>commit 2026-12-07</sub>
+
+## Events: Anomaly
+
+_2 projects_
 
 ### [AgentsKit](https://agentskit.org/)
 
@@ -132,7 +301,99 @@ A planner for Ingress seasons with progress tracking, token estimation, and meda
 
 **Links:** [Website](https://agentskit.org/)
 
-<sub>added 2026-11-24</sub>
+
+### [Ingress Anomaly Stats](https://linktr.ee/ingressanomalystats)
+
+![Ingress Anomaly Stats](assets/anomaly-stats.avif)
+
+An archive of Ingress anomalies, with a companion timeline page.
+
+**Tags:** `anomaly` · `archive` · `stats` · `timeline`
+
+**Links:** [Linktree](https://linktr.ee/ingressanomalystats) · [Timeline](https://ingress-timeline.pages.dev/)
+
+
+## Events: Shard Event
+
+_2 projects_
+
+### [Ingress Shards Map](https://ingress-shards.github.io/)
+
+![Ingress Shards Map](assets/ingress-shards.png)
+
+An interactive Leaflet map of Ingress shard events, tracking shard movements, links, scores, and site statistics across seasons.
+
+**Tags:** `shards` · `map` · `events` · `statistics`
+
+**Links:** [Website](https://ingress-shards.github.io/) · [GitHub](https://github.com/ingress-shards/ingress-shards.github.io)
+
+<sub>commit 2026-12-07</sub>
+
+### [Ingress Shards Map (i18n)](https://shards.ingress.observer/)
+
+![Ingress Shards Map (i18n)](assets/ingress-shards-i18n.png)
+
+A forked and internationalized build of the Shards Map, with translated interface and community-driven improvements.
+
+**Tags:** `shards` · `map` · `i18n` · `fork`
+
+**Links:** [Website](https://shards.ingress.observer/) · [GitHub](https://github.com/g0ddag/ingress-shards-i18n)
+
+<sub>commit 2026-12-10</sub>
+
+## Events: First Saturday
+
+_1 project_
+
+### [IngressFS](https://globalresonator.com/ifs/)
+
+![IngressFS](assets/globalresonator.png)
+
+Global Resonator's coverage of Ingress First Saturday (FS) events.
+
+**Tags:** `events` · `first-saturday` · `community`
+
+**Links:** [Website](https://globalresonator.com/ifs/)
+
+
+## Glyphs
+
+_3 projects_
+
+### [Ingress Glyph Tools](https://gm9.github.io/ingress-glyph-tools/)
+
+![Ingress Glyph Tools](assets/glyph-tools.png)
+
+A JavaScript library and tools for Ingress Glyph, including an input pad and glyph code generation.
+
+**Tags:** `glyph` · `tool` · `library` · `input`
+
+**Links:** [Website](https://gm9.github.io/ingress-glyph-tools/) · [GitHub](https://github.com/gm9/ingress-glyph-tools)
+
+<sub>commit 2021-06-26</sub>
+
+### [The Glyphtionary](http://glyphtionary.com/)
+
+![The Glyphtionary](assets/glyphtionary.ico)
+
+A comprehensive list of Ingress glyphs, updated from in-game reveals and official media.
+
+**Tags:** `glyph` · `reference` · `dictionary`
+
+**Links:** [Website](http://glyphtionary.com/)
+
+
+### [Dynamic Glyph](https://glyph.szres.org/)
+
+![Dynamic Glyph](assets/dynamic-glyph.png)
+
+An iOS tool that reads item panels after each Ingress hack, counts gear received, and keeps hack statistics.
+
+**Tags:** `glyph` · `ios` · `statistics` · `tool`
+
+**Links:** [Website](https://glyph.szres.org/) · [GitHub](https://github.com/ChestnutLUO/Dynamic-Glyph)
+
+<sub>commit 2026-11-16</sub>
 
 ## Bots & Automation
 
@@ -148,11 +409,11 @@ A Telegram group entry verifier using a Mini App and image question to block spa
 
 **Links:** [GitHub](https://github.com/g0ddag/xm-gatekeeper) · [Telegram](https://t.me/XMGatekeeperBot)
 
-<sub>added 2026-11-24</sub>
+<sub>commit 2026-12-09</sub>
 
 ## Collections
 
-_1 project_
+_2 projects_
 
 ### [Canton Cards](https://cantonres.com/canton-ingress-cards/) *(maintained by [cantonres](https://github.com/cantonres))*
 
@@ -164,7 +425,18 @@ An archive of official and player cards, designed to be forked and adapted to ot
 
 **Links:** [Website](https://cantonres.com/canton-ingress-cards/)
 
-<sub>added 2026-11-24</sub>
+<sub>commit 2026-12-04</sub>
+
+### [Ingress Swag](https://www.ingress-swag.com/)
+
+![Ingress Swag](assets/ingress-swag.png)
+
+A database of Ingress physical merchandise and collectible cards.
+
+**Tags:** `swag` · `cards` · `merchandise`
+
+**Links:** [Website](https://www.ingress-swag.com/)
+
 
 ## License
 
