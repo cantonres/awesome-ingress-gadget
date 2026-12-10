@@ -103,7 +103,7 @@ Ingress Intel Total Conversion——扩展 Ingress 情报地图的浏览器插�
 
 **链接:** [网站](https://iitc.app/) · [GitHub](https://github.com/IITC-CE/ingress-intel-total-conversion)
 
-<sub>最新提交 2026-12-09</sub>
+<sub>最新提交 2026-12-10</sub>
 
 ### [Softspot Ingress](https://softspot.nl/ingress/)
 
