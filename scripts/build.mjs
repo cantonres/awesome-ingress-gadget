@@ -16,6 +16,12 @@ const data = loaded.projects;
 const categories = data.categories;
 const communities = loaded.communities.communities;
 
+// Optional contributors file: GitHub PR authors and people who contributed by contacting the maintainer.
+const contributorsPath = path.join(root, 'data', 'contributors.json');
+const contributors = fs.existsSync(contributorsPath)
+    ? JSON.parse(fs.readFileSync(contributorsPath, 'utf8'))
+    : { pullRequests: [], submissions: [] };
+
 function escapeHtml(value) {
   return String(value)
     .replaceAll('&', '&amp;')
@@ -199,6 +205,10 @@ const T = {
     generated: 'This file is generated from `data/projects.json` by `scripts/build.mjs`. Do not edit it directly. See [contributing.md](contributing.md) to add a project.',
     contents: 'Contents',
     changelog: 'Changelog',
+    contributors: 'Contributors',
+    contributorsIntro: 'Thanks to everyone who helped improve this list. PR authors are shown with their GitHub avatar; others contributed entries or assets by contacting the maintainer.',
+    contributedByPr: 'Pull requests',
+    contributedDirectly: 'Contributed by contact',
     project: 'project',
     projects: 'projects',
     maintained: 'maintained by',
@@ -216,6 +226,10 @@ const T = {
     generated: '本文件由 `scripts/build.mjs` 从 `data/projects.json` 生成，请勿直接编辑。添加项目请参阅 [contributing.md](contributing.md)。',
     contents: '目录',
     changelog: '更新日志',
+    contributors: '贡献者',
+    contributorsIntro: '感谢所有帮助改进这份清单的人。提交 PR 的贡献者展示其 GitHub 头像；其他通过联系维护者贡献条目或图标的朋友也列在下方。',
+    contributedByPr: '提交 PR',
+    contributedDirectly: '联系投稿',
     project: '个项目',
     projects: '个项目',
     maintained: '维护者',
@@ -233,8 +247,8 @@ const T = {
 function renderEntryMarkdown(item, lang) {
   const t = T[lang];
   const lines = [];
-  const badges = item.maintainedBy ? ` *(${t.maintained} [${item.maintainedBy}](https://github.com/${item.maintainedBy}))*` : '';
-  lines.push(`### [${item.name}](${safeUrl(item.url)})${badges}`);
+  const badges = item.maintainedBy ? `(${t.maintained} [${item.maintainedBy}](https://github.com/${item.maintainedBy}))` : '';
+  lines.push(`### [${item.name}](${safeUrl(item.url)})${badges ? ` *${badges}*` : ''}`);
   lines.push('');
   lines.push(itemDescription(item, lang));
   lines.push('');
@@ -270,6 +284,7 @@ function buildReadme(lang) {
   for (const category of categories) {
     lines.push(`- [${catTitle(category, lang)}](#${mdAnchor(catTitle(category, lang))})`);
   }
+  lines.push(`- [${t.contributors}](#${mdAnchor(t.contributors)})`);
   lines.push('');
   lines.push('---');
   lines.push('');
@@ -282,6 +297,27 @@ function buildReadme(lang) {
     for (const item of category.items) {
       lines.push(renderEntryMarkdown(item, lang));
     }
+  }
+  lines.push(`## ${t.contributors}`);
+  lines.push('');
+  lines.push(t.contributorsIntro);
+  lines.push('');
+  if (contributors.pullRequests?.length) {
+    lines.push(`**${t.contributedByPr}**`);
+    lines.push('');
+    // GitHub contribution graph via contrib.rocks — avatar wall, no per-person description.
+    lines.push('<a href="https://github.com/cantonres/awesome-ingress-gadget/graphs/contributors">');
+    lines.push('<img src="https://contrib.rocks/image?repo=cantonres/awesome-ingress-gadget" />');
+    lines.push('</a>');
+    lines.push('');
+  }
+  if (contributors.submissions?.length) {
+    lines.push(`**${t.contributedDirectly}**`);
+    lines.push('');
+    lines.push(contributors.submissions.map((c) =>
+      `- <img src="https://github.com/${c.login}.png?size=48" width="32" height="32" alt="@${c.login}"> [@${c.login}](https://github.com/${c.login})`
+    ).join('\n'));
+    lines.push('');
   }
   lines.push(`## ${t.changelog}`);
   lines.push('');
@@ -733,7 +769,7 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
       zoom: 2,
       minZoom: 2,
       worldCopyJump: true,
-      scrollWheelZoom: false
+      scrollWheelZoom: true
     });
     L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
       maxZoom: 19,

@@ -20,6 +20,9 @@ A curated collection of gadgets, tools, and resources for the Ingress community.
 - [Glyphs](#glyphs)
 - [Bots & Automation](#bots--automation)
 - [Collections](#collections)
+- [Puzzles](#puzzles)
+- [Archives](#archives)
+- [Contributors](#contributors)
 
 ---
 
@@ -116,7 +119,7 @@ A collection of Ingress tools and utilities hosted by Softspot, including missio
 
 ### [IITC Next](https://iitcnext.homans.world/)
 
-The next version of Ingress Intel Total Conversion, with an updated intel map experience.
+A third-party Android app for IITC (Ingress Intel Total Conversion), providing an intel map client for mobile devices.
 
 **Tags:** `iitc` · `intel-map` · `browser` · `plugin`
 
@@ -427,6 +430,56 @@ A database of Ingress physical merchandise and collectible cards.
 
 **Links:** [Website](https://www.ingress-swag.com/)
 
+
+## Puzzles
+
+_1 project_
+
+### [Ingress Decode Skill](https://github.com/ReiiNoki/ingress-decode-skill)
+
+A skill and reference for decoding Ingress glyph and puzzle challenges, with a beginner decode guide.
+
+**Tags:** `puzzle` · `glyph` · `decode` · `skill`
+
+**Links:** [GitHub](https://github.com/ReiiNoki/ingress-decode-skill)
+
+
+## Archives
+
+_2 projects_
+
+### [Ingress AMA Archive](https://ingressama.com/)
+
+An archive of 41 Ingress AMAs with 2,910 questions, searchable by event.
+
+**Tags:** `archive` · `ama` · `qa` · `history`
+
+**Links:** [Website](https://ingressama.com/)
+
+
+### [Mission Day China Archive](https://17173mdc.archive.othing.xyz/)
+
+An archived collection of Ingress Mission Day events in China, preserving event pages and mission data.
+
+**Tags:** `archive` · `mission-day` · `china` · `history`
+
+**Links:** [Website](https://17173mdc.archive.othing.xyz/)
+
+
+## Contributors
+
+Thanks to everyone who helped improve this list. PR authors are shown with their GitHub avatar; others contributed entries or assets by contacting the maintainer.
+
+**Pull requests**
+
+<a href="https://github.com/cantonres/awesome-ingress-gadget/graphs/contributors">
+<img src="https://contrib.rocks/image?repo=cantonres/awesome-ingress-gadget" />
+</a>
+
+**Contributed by contact**
+
+- <img src="https://github.com/Xyinkl.png?size=48" width="32" height="32" alt="@Xyinkl"> [@Xyinkl](https://github.com/Xyinkl)
+- <img src="https://github.com/ReiiNoki.png?size=48" width="32" height="32" alt="@ReiiNoki"> [@ReiiNoki](https://github.com/ReiiNoki)
 
 ## Changelog
 

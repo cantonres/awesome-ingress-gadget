@@ -9,7 +9,7 @@
       "name": "Canton Resistance",
       "name_zh": "泛广州抵抗军",
       "website": "https://cantonres.com/",
-      "logo": "assets/guangzhou-resistance.png",
+      "logo": "assets/canton-resistance.png",
       "position": { "lat": 23.125178, "lng": 113.361147 },
       "region": "Guangzhou, China",
       "region_zh": "中国广州",
@@ -27,6 +27,30 @@
       "region_zh": "中国深圳",
       "description": "The Ingress Resistance community in Shenzhen, active since 2013 and formerly known as 深圳蓝军.",
       "description_zh": "深圳地区的 Ingress 抵抗军社群，2013 年成立，曾称深圳蓝军。"
+    },
+    {
+      "id": "tianjin-resistance",
+      "name": "Tianjin Resistance (T-RES)",
+      "name_zh": "天津抵抗军（T-RES）",
+      "website": "https://t-res.cc/",
+      "logo": "assets/tianjin-resistance.jpg",
+      "position": { "lat": 39.1256, "lng": 117.1902 },
+      "region": "Tianjin, China",
+      "region_zh": "中国天津",
+      "description": "The Ingress Resistance community in Tianjin; its site preserves the community's history and archives.",
+      "description_zh": "天津地区的 Ingress 抵抗军社群，站点记录社群历程与资料档案。"
+    },
+    {
+      "id": "beijing-resistance",
+      "name": "Beijing Resistance",
+      "name_zh": "北京抵抗军",
+      "website": "https://bjres.net/",
+      "logo": "assets/beijing-resistance.png",
+      "position": { "lat": 39.9042, "lng": 116.4074 },
+      "region": "Beijing, China",
+      "region_zh": "中国北京",
+      "description": "The Ingress Resistance community in Beijing, sharing guides, event coverage and agent stories.",
+      "description_zh": "北京地区的 Ingress 抵抗军社群，分享新手指南、活动记录与特工故事。"
     }
   ]
 }

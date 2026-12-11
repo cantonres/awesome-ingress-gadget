@@ -231,8 +231,8 @@
         {
           "name": "IITC Next",
           "url": "https://iitcnext.homans.world/",
-          "description": "The next version of Ingress Intel Total Conversion, with an updated intel map experience.",
-          "description_zh": "Ingress Intel Total Conversion 的新一代版本，提供更新的情报地图体验。",
+          "description": "A third-party Android app for IITC (Ingress Intel Total Conversion), providing an intel map client for mobile devices.",
+          "description_zh": "IITC（Ingress Intel Total Conversion）的第三方安卓应用，在移动设备上提供情报地图客户端。",
           "tags": [
             "iitc",
             "intel-map",
@@ -987,6 +987,73 @@
               "label": "Website",
               "label_zh": "网站",
               "url": "https://www.ingress-swag.com/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "puzzles",
+      "title": "Puzzles",
+      "title_zh": "解谜",
+      "items": [
+        {
+          "name": "Ingress Decode Skill",
+          "url": "https://github.com/ReiiNoki/ingress-decode-skill",
+          "description": "A skill and reference for decoding Ingress glyph and puzzle challenges, with a beginner decode guide.",
+          "description_zh": "用于解读 Ingress 图纹与解谜挑战的技能文档与参考资料，含新手解码指南。",
+          "tags": ["puzzle", "glyph", "decode", "skill"],
+          "image": "assets/ingress-decode-skill.png",
+          "added": "2026-12-11",
+          "updated": null,
+          "maintainedBy": null,
+          "links": [
+            {
+              "label": "GitHub",
+              "url": "https://github.com/ReiiNoki/ingress-decode-skill"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "archives",
+      "title": "Archives",
+      "title_zh": "存档",
+      "items": [
+        {
+          "name": "Ingress AMA Archive",
+          "url": "https://ingressama.com/",
+          "description": "An archive of 41 Ingress AMAs with 2,910 questions, searchable by event.",
+          "description_zh": "Ingress AMA 问答存档，收录 41 场活动、2910 个问题，可按活动检索。",
+          "tags": ["archive", "ama", "qa", "history"],
+          "image": "assets/ingressama.svg",
+          "added": "2026-12-11",
+          "updated": null,
+          "maintainedBy": null,
+          "links": [
+            {
+              "label": "Website",
+              "label_zh": "网站",
+              "url": "https://ingressama.com/"
+            }
+          ]
+        },
+        {
+          "name": "Mission Day China Archive",
+          "url": "https://17173mdc.archive.othing.xyz/",
+          "description": "An archived collection of Ingress Mission Day events in China, preserving event pages and mission data.",
+          "description_zh": "中国地区 Ingress 任务日活动的存档，保留活动页面与任务数据。",
+          "tags": ["archive", "mission-day", "china", "history"],
+          "image": "assets/17173mdc-archive.ico",
+          "added": "2026-12-11",
+          "updated": null,
+          "maintainedBy": null,
+          "links": [
+            {
+              "label": "Website",
+              "label_zh": "网站",
+              "url": "https://17173mdc.archive.othing.xyz/"
             }
           ]
         }

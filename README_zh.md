@@ -20,6 +20,9 @@
 - [画图](#画图)
 - [机器人与自动化](#机器人与自动化)
 - [藏品](#藏品)
+- [解谜](#解谜)
+- [存档](#存档)
+- [贡献者](#贡献者)
 
 ---
 
@@ -116,7 +119,7 @@ Softspot 提供的 Ingress 工具合集，包括任务拼图裁切等特工资�
 
 ### [IITC Next](https://iitcnext.homans.world/)
 
-Ingress Intel Total Conversion 的新一代版本，提供更新的情报地图体验。
+IITC（Ingress Intel Total Conversion）的第三方安卓应用，在移动设备上提供情报地图客户端。
 
 **标签:** `iitc` · `intel-map` · `browser` · `plugin`
 
@@ -427,6 +430,56 @@ Ingress 实体周边与收藏卡数据库。
 
 **链接:** [网站](https://www.ingress-swag.com/)
 
+
+## 解谜
+
+_1 个项目_
+
+### [Ingress Decode Skill](https://github.com/ReiiNoki/ingress-decode-skill)
+
+用于解读 Ingress 图纹与解谜挑战的技能文档与参考资料，含新手解码指南。
+
+**标签:** `puzzle` · `glyph` · `decode` · `skill`
+
+**链接:** [GitHub](https://github.com/ReiiNoki/ingress-decode-skill)
+
+
+## 存档
+
+_2 个项目_
+
+### [Ingress AMA Archive](https://ingressama.com/)
+
+Ingress AMA 问答存档，收录 41 场活动、2910 个问题，可按活动检索。
+
+**标签:** `archive` · `ama` · `qa` · `history`
+
+**链接:** [网站](https://ingressama.com/)
+
+
+### [Mission Day China Archive](https://17173mdc.archive.othing.xyz/)
+
+中国地区 Ingress 任务日活动的存档，保留活动页面与任务数据。
+
+**标签:** `archive` · `mission-day` · `china` · `history`
+
+**链接:** [网站](https://17173mdc.archive.othing.xyz/)
+
+
+## 贡献者
+
+感谢所有帮助改进这份清单的人。提交 PR 的贡献者展示其 GitHub 头像；其他通过联系维护者贡献条目或图标的朋友也列在下方。
+
+**提交 PR**
+
+<a href="https://github.com/cantonres/awesome-ingress-gadget/graphs/contributors">
+<img src="https://contrib.rocks/image?repo=cantonres/awesome-ingress-gadget" />
+</a>
+
+**联系投稿**
+
+- <img src="https://github.com/Xyinkl.png?size=48" width="32" height="32" alt="@Xyinkl"> [@Xyinkl](https://github.com/Xyinkl)
+- <img src="https://github.com/ReiiNoki.png?size=48" width="32" height="32" alt="@ReiiNoki"> [@ReiiNoki](https://github.com/ReiiNoki)
 
 ## 更新日志
 
