@@ -96,7 +96,7 @@ Ingress 玩法社区指南：占领传送门、建造控制场、加入 Resistan
 
 ## Intel
 
-_3 个项目_
+_4 个项目_
 
 ### [IITC (Community Edition)](https://iitc.app/)
 
@@ -125,6 +125,16 @@ IITC（Ingress Intel Total Conversion）的第三方安卓应用，在移动设�
 
 **链接:** [网站](https://iitcnext.homans.world/)
 
+
+### [Ingress Maxfield](https://www.ingress-maxfield.com/)
+
+link与field策略生成器：为一组传送门和协作特工近似计算最优连线顺序，AP最高、单人钥匙需求最少、走路最少。
+
+**标签:** `maxfield` · `fielding` · `planner` · `strategy`
+
+**链接:** [网站](https://www.ingress-maxfield.com/) · [GitHub](https://github.com/tvwenger/maxfield)
+
+<sub>最新提交 2025-01-03</sub>
 
 ## 个人数据
 
@@ -188,7 +198,7 @@ Ingress 六边形技能图生成器——粘贴特工资料或自定义轴，导
 
 ## 徽章与成就
 
-_2 个项目_
+_3 个项目_
 
 ### [BadgeLab](https://badge.vtx.space/)
 
@@ -206,6 +216,15 @@ Ingress 徽章与奖牌布局模拟器，支持档案规划与截图导入。
 **标签:** `badges` · `catalog`
 
 **链接:** [目录](https://ingress.plus/badges)
+
+
+### [Ingress Swag Badges](https://www.ingress-swag.com/badges/)
+
+Ingress 人头卡解锁徽章对照图鉴，按人物与异常活动分组。
+
+**标签:** `badges` · `catalog` · `biocards`
+
+**链接:** [网站](https://www.ingress-swag.com/badges/)
 
 
 ## 拼图任务

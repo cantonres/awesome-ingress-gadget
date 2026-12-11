@@ -96,7 +96,7 @@ An encyclopedia-style Ingress guide covering the scanner, hacking, links, fields
 
 ## Intel
 
-_3 projects_
+_4 projects_
 
 ### [IITC (Community Edition)](https://iitc.app/)
 
@@ -125,6 +125,16 @@ A third-party Android app for IITC (Ingress Intel Total Conversion), providing a
 
 **Links:** [Website](https://iitcnext.homans.world/)
 
+
+### [Ingress Maxfield](https://www.ingress-maxfield.com/)
+
+A linking and fielding strategy generator: for a set of portals and cooperating agents it approximates the best link order, maximizing AP while minimizing keys per portal and the walking.
+
+**Tags:** `maxfield` · `fielding` · `planner` · `strategy`
+
+**Links:** [Website](https://www.ingress-maxfield.com/) · [GitHub](https://github.com/tvwenger/maxfield)
+
+<sub>commit 2025-01-03</sub>
 
 ## Personal Data
 
@@ -188,7 +198,7 @@ A hexagonal Ingress skills graph generator — paste your agent profile or custo
 
 ## Badges & Achievements
 
-_2 projects_
+_3 projects_
 
 ### [BadgeLab](https://badge.vtx.space/)
 
@@ -206,6 +216,15 @@ A curated catalog of Ingress badges compiled for the player community.
 **Tags:** `badges` · `catalog`
 
 **Links:** [Catalog](https://ingress.plus/badges)
+
+
+### [Ingress Swag Badges](https://www.ingress-swag.com/badges/)
+
+A catalog of Ingress biocards with the badge picture unlocked by each passcode, grouped by character and by anomaly.
+
+**Tags:** `badges` · `catalog` · `biocards`
+
+**Links:** [Website](https://www.ingress-swag.com/badges/)
 
 
 ## Mission Banners
