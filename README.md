@@ -10,6 +10,7 @@ A curated collection of gadgets, tools, and resources for the Ingress community.
 
 - [Resources & Tutorials](#resources--tutorials)
 - [Intel](#intel)
+- [Multi-field](#multi-field)
 - [Personal Data](#personal-data)
 - [Badges & Achievements](#badges--achievements)
 - [Mission Banners](#mission-banners)
@@ -28,7 +29,16 @@ A curated collection of gadgets, tools, and resources for the Ingress community.
 
 ## Resources & Tutorials
 
-_7 projects_
+_8 projects_
+
+### [Ingress.Tools](https://ingress.tools/)
+
+A collection of Ingress tools and guides: passcode decoding, key farming and link range calculators, field plans, fielding techniques and anomaly dates.
+
+**Tags:** `resources` · `tools` · `calculator` · `guides`
+
+**Links:** [Website](https://ingress.tools/)
+
 
 ### [Ingress Plus](https://ingress.plus/)
 
@@ -96,7 +106,7 @@ An encyclopedia-style Ingress guide covering the scanner, hacking, links, fields
 
 ## Intel
 
-_4 projects_
+_3 projects_
 
 ### [IITC (Community Edition)](https://iitc.app/)
 
@@ -126,6 +136,10 @@ A third-party Android app for IITC (Ingress Intel Total Conversion), providing a
 **Links:** [Website](https://iitcnext.homans.world/)
 
 
+## Multi-field
+
+_2 projects_
+
 ### [Ingress Maxfield](https://www.ingress-maxfield.com/)
 
 A linking and fielding strategy generator: for a set of portals and cooperating agents it approximates the best link order, maximizing AP while minimizing keys per portal and the walking.
@@ -135,6 +149,15 @@ A linking and fielding strategy generator: for a set of portals and cooperating 
 **Links:** [Website](https://www.ingress-maxfield.com/) · [GitHub](https://github.com/tvwenger/maxfield)
 
 <sub>commit 2025-01-03</sub>
+
+### [Maxfield Link Overlay](https://github.com/XClear0/Maxfield-Link-Overlay/releases)
+
+An Android overlay app that imports Maxfield plans and shows the current link's endpoints, assigned agent and remaining keys on top of other apps.
+
+**Tags:** `maxfield` · `multi-field` · `android` · `overlay`
+
+**Links:** [Releases](https://github.com/XClear0/Maxfield-Link-Overlay/releases) · [GitHub](https://github.com/XClear0/Maxfield-Link-Overlay)
+
 
 ## Personal Data
 
@@ -499,8 +522,28 @@ Thanks to everyone who helped improve this list. PR authors are shown with their
 
 - <img src="https://github.com/Xyinkl.png?size=48" width="32" height="32" alt="@Xyinkl"> [@Xyinkl](https://github.com/Xyinkl)
 - <img src="https://github.com/ReiiNoki.png?size=48" width="32" height="32" alt="@ReiiNoki"> [@ReiiNoki](https://github.com/ReiiNoki)
+- <img src="https://github.com/XClear0.png?size=48" width="32" height="32" alt="@XClear0"> [@XClear0](https://github.com/XClear0)
 
 ## Changelog
+
+## [2026-12-11]
+
+### Added
+
+- **Three new categories: Multi-field, Puzzles and Archives.** *Multi-field* collects fielding planners and their companion tools; *Puzzles* collects decoding tools; *Archives* keeps historical material.
+- **Ingress Decode Skill**, **Ingress AMA Archive** and **Mission Day China Archive**. Added to *Puzzles* and *Archives*.
+- **Ingress Maxfield** and **Maxfield Link Overlay**. Added to the new *Multi-field* category; Maxfield moved here from *Intel*.
+- **Ingress Swag Badges**. Added to *Badges & Achievements*.
+- **Ingress.Tools** — passcode, key and link-range calculators plus fielding guides. Added to *Resources & Tutorials*.
+- **Tianjin Resistance and Beijing Resistance** on the Regional Communities map, alongside Canton and Shenzhen.
+- **A Contributors section** in both READMEs, crediting PR authors and people who contributed by contacting the maintainer.
+
+### Changed
+
+- **The map now zooms with the scroll wheel.** Previously scrolling over the map moved the whole page.
+- **Corrected the IITC Next description.** It is a third-party Android app for IITC, not a next-generation IITC.
+- **The Canton Resistance logo was renamed** to match the image, and Tianjin now uses its own community artwork.
+- **The list now contains 45 projects**, up from 38.
 
 ## [2026-12-10]
 

@@ -10,6 +10,7 @@
 
 - [资料与教程](#资料与教程)
 - [Intel](#intel)
+- [多重](#多重)
 - [个人数据](#个人数据)
 - [徽章与成就](#徽章与成就)
 - [拼图任务](#拼图任务)
@@ -28,7 +29,16 @@
 
 ## 资料与教程
 
-_7 个项目_
+_8 个项目_
+
+### [Ingress.Tools](https://ingress.tools/)
+
+Ingress 工具与指南集合：密文解码、钥匙收集与连线距离计算器、布场方案、连线技巧与异常活动日期。
+
+**标签:** `resources` · `tools` · `calculator` · `guides`
+
+**链接:** [网站](https://ingress.tools/)
+
 
 ### [Ingress Plus](https://ingress.plus/)
 
@@ -96,7 +106,7 @@ Ingress 玩法社区指南：占领传送门、建造控制场、加入 Resistan
 
 ## Intel
 
-_4 个项目_
+_3 个项目_
 
 ### [IITC (Community Edition)](https://iitc.app/)
 
@@ -126,6 +136,10 @@ IITC（Ingress Intel Total Conversion）的第三方安卓应用，在移动设�
 **链接:** [网站](https://iitcnext.homans.world/)
 
 
+## 多重
+
+_2 个项目_
+
 ### [Ingress Maxfield](https://www.ingress-maxfield.com/)
 
 link与field策略生成器：为一组传送门和协作特工近似计算最优连线顺序，AP最高、单人钥匙需求最少、走路最少。
@@ -135,6 +149,15 @@ link与field策略生成器：为一组传送门和协作特工近似计算最�
 **链接:** [网站](https://www.ingress-maxfield.com/) · [GitHub](https://github.com/tvwenger/maxfield)
 
 <sub>最新提交 2025-01-03</sub>
+
+### [Maxfield Link Overlay](https://github.com/XClear0/Maxfield-Link-Overlay/releases)
+
+安卓悬浮窗应用，导入 Maxfield 规划后在其它应用上方显示当前连线的起终点、负责特工与剩余钥匙数。
+
+**标签:** `maxfield` · `multi-field` · `android` · `overlay`
+
+**链接:** [下载](https://github.com/XClear0/Maxfield-Link-Overlay/releases) · [GitHub](https://github.com/XClear0/Maxfield-Link-Overlay)
+
 
 ## 个人数据
 
@@ -499,8 +522,28 @@ Ingress AMA 问答存档，收录 41 场活动、2910 个问题，可按活动�
 
 - <img src="https://github.com/Xyinkl.png?size=48" width="32" height="32" alt="@Xyinkl"> [@Xyinkl](https://github.com/Xyinkl)
 - <img src="https://github.com/ReiiNoki.png?size=48" width="32" height="32" alt="@ReiiNoki"> [@ReiiNoki](https://github.com/ReiiNoki)
+- <img src="https://github.com/XClear0.png?size=48" width="32" height="32" alt="@XClear0"> [@XClear0](https://github.com/XClear0)
 
 ## 更新日志
+
+## [2026-12-11]
+
+### 新增
+
+- **三个新分类：多重、解谜与存档。** *多重*收录布场规划及其辅助工具；*解谜*收录解码工具；*存档*收录历史资料。
+- **Ingress Decode Skill**、**Ingress AMA Archive** 与 **Mission Day China Archive**。加入 *解谜* 与 *存档*。
+- **Ingress Maxfield** 与 **Maxfield Link Overlay**。加入新分类 *多重*；Maxfield 从 *Intel* 移入。
+- **Ingress Swag Badges**。加入 *徽章与成就*。
+- **Ingress.Tools** —— 密文、钥匙与连线距离计算器及布场指南。加入 *资料与教程*。
+- **天津抵抗军与北京抵抗军** 加入地区社群地图，与广州、深圳并列。
+- **中英 README 新增贡献者版块**，致谢提交 PR 与联系投稿的朋友。
+
+### 变更
+
+- **地图现在支持滚轮缩放。** 此前在地图上滚动会带动整个页面上下移动。
+- **更正 IITC Next 的描述。** 它是 IITC 的第三方安卓应用，并非 IITC 的新一代版本。
+- **广州社群标志改为与实际图片一致的文件名**；天津改用社群自己的标志。
+- **清单现收录 45 个项目**，此前为 38 个。
 
 ## [2026-12-10]
 

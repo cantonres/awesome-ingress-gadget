@@ -13,6 +13,29 @@
       "title_zh": "资料与教程",
       "items": [
         {
+          "name": "Ingress.Tools",
+          "url": "https://ingress.tools/",
+          "description": "A collection of Ingress tools and guides: passcode decoding, key farming and link range calculators, field plans, fielding techniques and anomaly dates.",
+          "description_zh": "Ingress 工具与指南集合：密文解码、钥匙收集与连线距离计算器、布场方案、连线技巧与异常活动日期。",
+          "tags": [
+            "resources",
+            "tools",
+            "calculator",
+            "guides"
+          ],
+          "image": "assets/ingress-tools.png",
+          "added": "2026-12-11",
+          "updated": null,
+          "maintainedBy": null,
+          "links": [
+            {
+              "label": "Website",
+              "label_zh": "网站",
+              "url": "https://ingress.tools/"
+            }
+          ]
+        },
+        {
           "name": "Ingress Plus",
           "url": "https://ingress.plus/",
           "description": "A comprehensive collection of Ingress resources, badges, media, and tools.",
@@ -250,7 +273,14 @@
               "url": "https://iitcnext.homans.world/"
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "id": "multi-field",
+      "title": "Multi-field",
+      "title_zh": "多重",
+      "items": [
         {
           "name": "Ingress Maxfield",
           "url": "https://www.ingress-maxfield.com/",
@@ -275,6 +305,33 @@
             {
               "label": "GitHub",
               "url": "https://github.com/tvwenger/maxfield"
+            }
+          ]
+        },
+        {
+          "name": "Maxfield Link Overlay",
+          "url": "https://github.com/XClear0/Maxfield-Link-Overlay/releases",
+          "description": "An Android overlay app that imports Maxfield plans and shows the current link's endpoints, assigned agent and remaining keys on top of other apps.",
+          "description_zh": "安卓悬浮窗应用，导入 Maxfield 规划后在其它应用上方显示当前连线的起终点、负责特工与剩余钥匙数。",
+          "tags": [
+            "maxfield",
+            "multi-field",
+            "android",
+            "overlay"
+          ],
+          "image": "assets/maxfield-link-overlay.png",
+          "added": "2026-12-11",
+          "updated": null,
+          "maintainedBy": null,
+          "links": [
+            {
+              "label": "Releases",
+              "label_zh": "下载",
+              "url": "https://github.com/XClear0/Maxfield-Link-Overlay/releases"
+            },
+            {
+              "label": "GitHub",
+              "url": "https://github.com/XClear0/Maxfield-Link-Overlay"
             }
           ]
         }
