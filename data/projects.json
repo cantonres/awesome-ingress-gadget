@@ -250,6 +250,33 @@
               "url": "https://iitcnext.homans.world/"
             }
           ]
+        },
+        {
+          "name": "Ingress Maxfield",
+          "url": "https://www.ingress-maxfield.com/",
+          "description": "A linking and fielding strategy generator: for a set of portals and cooperating agents it approximates the best link order, maximizing AP while minimizing keys per portal and the walking.",
+          "description_zh": "link与field策略生成器：为一组传送门和协作特工近似计算最优连线顺序，AP最高、单人钥匙需求最少、走路最少。",
+          "tags": [
+            "maxfield",
+            "fielding",
+            "planner",
+            "strategy"
+          ],
+          "image": "assets/ingress-maxfield.ico",
+          "added": "2026-12-10",
+          "updated": "2025-01-03",
+          "maintainedBy": null,
+          "links": [
+            {
+              "label": "Website",
+              "label_zh": "网站",
+              "url": "https://www.ingress-maxfield.com/"
+            },
+            {
+              "label": "GitHub",
+              "url": "https://github.com/tvwenger/maxfield"
+            }
+          ]
         }
       ]
     },
@@ -444,6 +471,28 @@
               "label": "Catalog",
               "label_zh": "目录",
               "url": "https://ingress.plus/badges"
+            }
+          ]
+        },
+        {
+          "name": "Ingress Swag Badges",
+          "url": "https://www.ingress-swag.com/badges/",
+          "description": "A catalog of Ingress biocards with the badge picture unlocked by each passcode, grouped by character and by anomaly.",
+          "description_zh": "Ingress 人头卡解锁徽章对照图鉴，按人物与异常活动分组。",
+          "tags": [
+            "badges",
+            "catalog",
+            "biocards"
+          ],
+          "image": "assets/ingress-swag.png",
+          "added": "2026-12-10",
+          "updated": null,
+          "maintainedBy": null,
+          "links": [
+            {
+              "label": "Website",
+              "label_zh": "网站",
+              "url": "https://www.ingress-swag.com/badges/"
             }
           ]
         }
