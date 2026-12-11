@@ -15,6 +15,18 @@
       "region_zh": "中国广州",
       "description": "The Ingress Resistance community covering the Guangzhou (Canton) area.",
       "description_zh": "覆盖广州（Canton）地区的 Ingress 抵抗军社群。"
+    },
+    {
+      "id": "shenzhen-resistance",
+      "name": "Shenzhen Resistance (SZRES)",
+      "name_zh": "深蓝社群（SZRES）",
+      "website": "https://szres.org/",
+      "logo": "assets/shenzhen-resistance.png",
+      "position": { "lat": 22.543096, "lng": 114.057865 },
+      "region": "Shenzhen, China",
+      "region_zh": "中国深圳",
+      "description": "The Ingress Resistance community in Shenzhen, active since 2013 and formerly known as 深圳蓝军.",
+      "description_zh": "深圳地区的 Ingress 抵抗军社群，2013 年成立，曾称深圳蓝军。"
     }
   ]
 }
