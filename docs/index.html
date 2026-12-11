@@ -817,15 +817,28 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
   var viewSub = document.getElementById('view-sub');
   var mapReady = false;
   var map = null;
-  var communityMarker = null;
+  var communities = [{"name":"Canton Resistance","name_zh":"泛广州抵抗军","website":"https://cantonres.com/","logo":"assets/guangzhou-resistance.png","lat":23.125178,"lng":113.361147}];
+  var communityMarkers = [];
 
-  function popupHtml(){
+  function popupNode(community){
     var zh = document.documentElement.lang === 'zh-CN';
-    var name = zh ? '泛广州抵抗军' : 'Canton Resistance';
-    var visit = zh ? '访问网站' : 'Visit website';
-    return '<img class="popup-logo" src="assets/guangzhou-resistance.png" alt="' + name + ' logo">' +
-      '<strong>' + name + '</strong>' +
-      '<a href="https://cantonres.com/" target="_blank" rel="noopener">' + visit + ' ↗</a>';
+    var name = zh ? community.name_zh : community.name;
+    var wrap = document.createElement('div');
+    var logo = document.createElement('img');
+    logo.className = 'popup-logo';
+    logo.src = community.logo;
+    logo.alt = name + ' logo';
+    var title = document.createElement('strong');
+    title.textContent = name;
+    var link = document.createElement('a');
+    link.href = community.website;
+    link.target = '_blank';
+    link.rel = 'noopener';
+    link.textContent = (zh ? '访问网站' : 'Visit website') + ' ↗';
+    wrap.appendChild(logo);
+    wrap.appendChild(title);
+    wrap.appendChild(link);
+    return wrap;
   }
 
   function initMap(){
@@ -843,15 +856,19 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
       referrerPolicy: 'origin-when-cross-origin',
       attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors'
     }).addTo(map);
-    var icon = L.icon({
-      iconUrl: 'assets/guangzhou-resistance.png',
-      iconSize: [44, 44],
-      iconAnchor: [22, 22],
-      popupAnchor: [0, -24],
-      className: 'community-marker'
+    communityMarkers = communities.map(function(community){
+      var icon = L.icon({
+        iconUrl: community.logo,
+        iconSize: [44, 44],
+        iconAnchor: [22, 22],
+        popupAnchor: [0, -24],
+        className: 'community-marker'
+      });
+      var marker = L.marker([community.lat, community.lng], { icon: icon, title: community.name }).addTo(map);
+      // A function is re-evaluated on every open and update, so the popup follows the current language.
+      marker.bindPopup(function(){ return popupNode(community); });
+      return marker;
     });
-    communityMarker = L.marker([23.1291, 113.3236], { icon: icon, title: 'Canton Resistance' }).addTo(map);
-    communityMarker.bindPopup(popupHtml);
     map.invalidateSize();
   }
 
@@ -897,11 +914,9 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
     viewSub.textContent = isCommunities
       ? (lang === 'zh' ? '地图上的 Ingress 玩家社群。' : 'Ingress player communities on the map.')
       : (lang === 'zh' ? '共 ' + 38 + ' 个项目，' + 12 + ' 个分类。' : 38 + ' curated projects across ' + 12 + ' categories.');
-    if(isCommunities && communityMarker){
-      var isOpen = communityMarker.isPopupOpen();
-      communityMarker.setPopupContent(popupHtml());
-      if(isOpen) communityMarker.openPopup();
-    }
+    communityMarkers.forEach(function(marker){
+      if(marker.isPopupOpen()) marker.getPopup().update();
+    });
   };
 
   // Faction (ENL/RES) and theme (dark/light) switching, persisted

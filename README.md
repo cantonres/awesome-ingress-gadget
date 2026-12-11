@@ -2,7 +2,7 @@
 
 A curated collection of gadgets, tools, and resources for the Ingress community.
 
-[English](README.md) | [中文](README_zh.md) | [Changelog](#changelog)
+[Website](https://cantonres.com/awesome-ingress-gadget/) | [English](README.md) | [中文](README_zh.md) | [Changelog](#changelog)
 
 > This file is generated from `data/projects.json` by `scripts/build.mjs`. Do not edit it directly. See [contributing.md](contributing.md) to add a project.
 
@@ -435,6 +435,17 @@ A database of Ingress physical merchandise and collectible cards.
 ### Added
 
 - **Automatic freshness for project dates.** GitHub-backed entries now refresh their "latest commit" date every day, so the list stays current without manual edits.
+- **Ingress Guide**, **Ingress Game** and **Smurfling.Guide** — three guides to playing Ingress. Added to *Resources & Tutorials*.
+- **Softspot Ingress** and **IITC Next**. Added to *Intel*.
+- **Ingress Skills Graph** — a hexagonal skills graph generator. Added to *Personal Data*.
+- **Shareable view links.** The address bar now keeps the current language and view, so a link opens the same page for whoever receives it.
+- **Site favicon.**
+
+### Changed
+
+- **The list now contains 38 projects**, up from 32.
+- **The Regional Communities map is now driven by `data/communities.json`**, so adding a community no longer needs a code change.
+- **Contributors no longer commit generated files.** Pull requests change only `data/` and `assets/`; the READMEs and the site are rebuilt automatically after merge, and every pull request is validated.
 
 ## [2026-12-09]
 

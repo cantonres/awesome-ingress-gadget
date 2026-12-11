@@ -2,7 +2,7 @@
 
 为 Ingress 玩家社区精选的小玩意儿、工具与资源。
 
-[English](README.md) | [中文](README_zh.md) | [更新日志](#更新日志)
+[网站](https://cantonres.com/awesome-ingress-gadget/#lang=zh) | [English](README.md) | [中文](README_zh.md) | [更新日志](#更新日志)
 
 > 本文件由 `scripts/build.mjs` 从 `data/projects.json` 生成，请勿直接编辑。添加项目请参阅 [contributing.md](contributing.md)。
 
@@ -435,6 +435,17 @@ Ingress 实体周边与收藏卡数据库。
 ### 新增
 
 - **项目日期自动更新。** 带 GitHub 仓库的条目现在每日刷新「最新提交」日期，清单保持时效。
+- **Ingress Guide**、**Ingress Game**、**Smurfling.Guide** —— 三个 Ingress 玩法指南。加入 *资料与教程*。
+- **Softspot Ingress** 与 **IITC Next**。加入 *Intel*。
+- **Ingress Skills Graph** —— 六边形技能图生成器。加入 *个人数据*。
+- **可分享的视图链接。** 地址栏会保留当前语言与视图，对方打开链接看到的是同一页面。
+- **站点图标。**
+
+### 变更
+
+- **清单现收录 38 个项目**，此前为 32 个。
+- **地区社群地图改由 `data/communities.json` 驱动**，新增社群无需再改代码。
+- **贡献者不再提交生成文件。** PR 只改 `data/` 与 `assets/`；README 与站点在合并后自动重建，每个 PR 都会自动校验。
 
 ## [2026-12-09]
 
