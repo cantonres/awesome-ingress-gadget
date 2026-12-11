@@ -1,0 +1,42 @@
+name: Check pull request
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Run tests
+        run: node --test scripts/validate.test.mjs
+
+      - name: Validate data files
+        run: node scripts/validate.mjs
+
+      - name: Build
+        run: node scripts/build.mjs
+
+      - name: Generated files must not be changed in a pull request
+        env:
+          BASE_REF: ${{ github.base_ref }}
+        run: |
+          changed=$(git diff --name-only "origin/${BASE_REF}...HEAD" -- README.md README_zh.md docs/index.html docs/assets)
+          if [ -n "$changed" ]; then
+            echo "These files are generated and are rebuilt automatically after merge."
+            echo "Remove them from this pull request:"
+            echo "$changed"
+            exit 1
+          fi

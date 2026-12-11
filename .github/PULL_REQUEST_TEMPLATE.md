@@ -20,8 +20,7 @@
 
 - [ ] Entry added to `data/projects.json` (not to generated files)
 - [ ] Preview image placed in `assets/`
-- [ ] `node scripts/build.mjs` run and generated files committed
+- [ ] `node scripts/validate.mjs` passes
+- [ ] Generated files (`README.md`, `README_zh.md`, `docs/index.html`, `docs/assets/`) are **not** part of this pull request
 - [ ] Links verified to be working
 - [ ] Description is factual and neutral
-
-<!-- Note: no automated PR gate is configured at this time. -->

@@ -1,0 +1,74 @@
+name: Rebuild generated files
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'data/**'
+      - 'assets/**'
+      - 'scripts/**'
+  schedule:
+    # 02:00 UTC daily (10:00 Beijing time)
+    - cron: '0 2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# Runs push their result to main, so they must not overlap.
+concurrency:
+  group: rebuild-generated-files
+  cancel-in-progress: false
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Update last-commit dates from GitHub API
+        if: github.event_name != 'push'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/update-commits.mjs
+
+      - name: Regenerate README and site
+        run: node scripts/build.mjs
+
+      - name: Commit changes if any
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for attempt in 1 2; do
+            git fetch --depth=1 origin main
+            if [ "$(git rev-parse HEAD)" != "$(git rev-parse FETCH_HEAD)" ]; then
+              # main moved while we were running; rebuild from the latest main instead of rebasing a bot commit.
+              git reset --hard FETCH_HEAD
+              if [ "$EVENT_NAME" != 'push' ]; then
+                node scripts/update-commits.mjs
+              fi
+              node scripts/build.mjs
+            fi
+            git add -A data/projects.json README.md README_zh.md docs/index.html docs/assets
+            if git diff --cached --quiet; then
+              echo 'No changes to commit.'
+              exit 0
+            fi
+            git commit -m "chore: rebuild generated files [skip ci]"
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "Push raced with a new commit on main (attempt $attempt); retrying on latest main..."
+          done
+          exit 1
