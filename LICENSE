@@ -2,6 +2,26 @@ MIT License
 
 Copyright (c) 2026 Canton Resistance
 
+---
+
+Scope of this license
+
+This license applies only to the original content created by this repository:
+the source code, build scripts, documentation, and data files, together with the
+site design and any artwork authored specifically for this project (including
+`assets/favicon.svg`).
+
+It does **not** apply to third-party assets distributed in this repository,
+including but not limited to project logos, icons, favicons, screenshots, and
+social preview images collected in `assets/` and `docs/assets/`. Those assets
+remain the property of their respective owners and are included solely to
+identify the projects they represent. See [ASSETS_NOTICE.md](ASSETS_NOTICE.md)
+for a per-asset source list and the removal policy.
+
+---
+
+The MIT License text below governs the Original Content defined above:
+
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
 in the Software without restriction, including without limitation the rights

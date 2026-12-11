@@ -208,8 +208,8 @@ const T = {
     added: 'added',
     updated: 'commit',
     license: 'License',
-    licenseText: 'MIT. See [LICENSE](LICENSE).',
-    disclaimer: 'Fan-made and community-maintained. Not affiliated with Niantic, Inc. Ingress is a registered trademark of Niantic, Inc.'
+    licenseText: 'MIT — applies to this repository’s original content only. Logos, icons, screenshots and other third-party assets are not covered; see [LICENSE](LICENSE) and [ASSETS_NOTICE.md](ASSETS_NOTICE.md).',
+    disclaimer: 'Fan-made and community-maintained. Not affiliated with Niantic, Inc. Ingress is a registered trademark of Niantic, Inc. Third-party logos remain the property of their owners; see ASSETS_NOTICE.md.',
   },
   zh: {
     nav: (site) => `[网站](${site}#lang=zh) | [English](README.md) | [中文](README_zh.md) | [更新日志](#更新日志)`,
@@ -225,8 +225,8 @@ const T = {
     added: '收录于',
     updated: '最新提交',
     license: '许可',
-    licenseText: 'MIT。详见 [LICENSE](LICENSE)。',
-    disclaimer: '玩家通过 AI 维护（可能有错）。与 Niantic, Inc. 无官方关联。Ingress 是 Niantic, Inc. 的注册商标。'
+    licenseText: 'MIT，仅适用于本仓库原创内容。图标、标志、截图等第三方资产不在授权范围内，详见 [LICENSE](LICENSE) 与 [ASSETS_NOTICE.md](ASSETS_NOTICE.md)。',
+    disclaimer: '玩家通过 AI 维护（可能有错）。与 Niantic, Inc. 无官方关联。Ingress 是 Niantic, Inc. 的注册商标。第三方标志归各自所有者所有，见 ASSETS_NOTICE.md。',
   }
 };
 
@@ -551,6 +551,7 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
       <span ${biAttr('Maintained by players with AI (errors possible). Not affiliated with Niantic, Inc. Ingress is a registered trademark of Niantic, Inc.', '玩家通过 AI 维护（可能有错）。与 Niantic, Inc. 无官方关联。Ingress 是 Niantic, Inc. 的注册商标。')}>Maintained by players with AI (errors possible). Not affiliated with Niantic, Inc. Ingress is a registered trademark of Niantic, Inc.</span>
       <br><br>
       <a id="changelog-link" href="https://github.com/cantonres/awesome-ingress-gadget/blob/main/README.md#changelog" data-en-href="https://github.com/cantonres/awesome-ingress-gadget/blob/main/README.md#changelog" data-zh-href="https://github.com/cantonres/awesome-ingress-gadget/blob/main/README_zh.md#%E6%9B%B4%E6%96%B0%E6%97%A5%E5%BF%97" target="_blank" rel="noopener"><span ${biAttr('What’s new', '更新日志')}>What’s new</span> ↗</a>
+      <a href="https://github.com/cantonres/awesome-ingress-gadget/blob/main/ASSETS_NOTICE.md" target="_blank" rel="noopener"><span ${biAttr('Assets & credits', '资产与版权')}>Assets & credits</span> ↗</a>
       <a href="https://github.com/cantonres/awesome-ingress-gadget" target="_blank" rel="noopener"><span ${biAttr('Source on GitHub', 'GitHub 仓库')}>Source on GitHub</span> ↗</a>
     </div>
   </aside>

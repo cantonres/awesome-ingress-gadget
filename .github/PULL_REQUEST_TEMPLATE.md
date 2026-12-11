@@ -10,6 +10,8 @@
 
 - **Image file added to `assets/`:** yes / no
 - **Source of image:** own / project-provided / screenshot
+- **Source URL of the image** (the page it was taken from):
+- **Any licence or usage terms the source states for its artwork:**
 
 ## Ownership
 

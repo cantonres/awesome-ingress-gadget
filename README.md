@@ -473,8 +473,8 @@ A database of Ingress physical merchandise and collectible cards.
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+MIT — applies to this repository’s original content only. Logos, icons, screenshots and other third-party assets are not covered; see [LICENSE](LICENSE) and [ASSETS_NOTICE.md](ASSETS_NOTICE.md).
 
 ---
 
-_Fan-made and community-maintained. Not affiliated with Niantic, Inc. Ingress is a registered trademark of Niantic, Inc._
+_Fan-made and community-maintained. Not affiliated with Niantic, Inc. Ingress is a registered trademark of Niantic, Inc. Third-party logos remain the property of their owners; see ASSETS_NOTICE.md._

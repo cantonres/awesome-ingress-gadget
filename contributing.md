@@ -36,6 +36,18 @@ Entries render their preview at roughly 64×64 px, so square, compact images rea
 
 Save the chosen image into `assets/` with a short lowercase slug. Store the real image — do not generate a placeholder. Square images are preferred; wide screenshots are acceptable but will be center-cropped in the card view.
 
+### Image rights and attribution
+
+Third-party logos, icons, and screenshots are **not** covered by this repository's MIT License; they stay the property of their respective owners and are used here only to identify the listed projects. See [ASSETS_NOTICE.md](ASSETS_NOTICE.md) for the current per-asset source list and removal policy.
+
+When you add or replace an image:
+
+- Record the **source URL** you took it from (the project's site, repository, or social profile) in the PR description so it can be added to `ASSETS_NOTICE.md`.
+- Check whether the source states a license or usage terms for its artwork. If it does, respect them; if it prohibits reuse, do not add the image.
+- Prefer the project's own icon over a third-party mirror. A generic favicon from a hosting platform is acceptable only when the site itself declares it as its icon.
+- If ownership or permission is unclear, use a text placeholder (e.g. the project's initials on a plain square) instead of copying an image. We would rather show a simple mark than carry an asset whose rights we cannot explain.
+- By submitting an image you confirm you have the right to provide it, and you agree it may be removed on request by the rights holder.
+
 ### Entry fields
 
 | Field | Required | Notes |

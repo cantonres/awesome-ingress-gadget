@@ -473,8 +473,8 @@ Ingress 实体周边与收藏卡数据库。
 
 ## 许可
 
-MIT。详见 [LICENSE](LICENSE)。
+MIT，仅适用于本仓库原创内容。图标、标志、截图等第三方资产不在授权范围内，详见 [LICENSE](LICENSE) 与 [ASSETS_NOTICE.md](ASSETS_NOTICE.md)。
 
 ---
 
-_玩家通过 AI 维护（可能有错）。与 Niantic, Inc. 无官方关联。Ingress 是 Niantic, Inc. 的注册商标。_
+_玩家通过 AI 维护（可能有错）。与 Niantic, Inc. 无官方关联。Ingress 是 Niantic, Inc. 的注册商标。第三方标志归各自所有者所有，见 ASSETS_NOTICE.md。_
