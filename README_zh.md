@@ -405,7 +405,7 @@ Global Resonator 的 Ingress First Saturday（FS）活动资讯站。
 
 ## 画图
 
-_3 个项目_
+_4 个项目_
 
 ### [Ingress Glyph Tools](https://gm9.github.io/ingress-glyph-tools/)
 
@@ -436,9 +436,18 @@ iOS 工具，在每次入侵后读取物品面板、统计获得的物资并保�
 
 <sub>最新提交 2026-11-16</sub>
 
+### [Glyph Predictor](https://play.google.com/store/apps/details?id=com.chibatching.glyphpredictor)
+
+安卓应用，根据已输入的图纹预测后续 Ingress 图纹序列，用于练习图纹小游戏。
+
+**标签:** `glyph` · `android` · `predictor` · `practice`
+
+**链接:** [应用商店](https://play.google.com/store/apps/details?id=com.chibatching.glyphpredictor)
+
+
 ## 机器人与自动化
 
-_1 个项目_
+_2 个项目_
 
 ### [XM Gatekeeper](https://github.com/g0ddag/xm-gatekeeper)
 
@@ -449,6 +458,15 @@ _1 个项目_
 **链接:** [GitHub](https://github.com/g0ddag/xm-gatekeeper) · [Telegram](https://t.me/XMGatekeeperBot)
 
 <sub>最新提交 2026-12-09</sub>
+
+### [ING-reCAPTCHA](https://github.com/szres/ING-reCAPTCHA)
+
+用于 Ingress 社群的 Telegram 入群验证机器人，新成员需通过图片识别验证才可发言。
+
+**标签:** `telegram` · `bot` · `verification` · `recaptcha`
+
+**链接:** [GitHub](https://github.com/szres/ING-reCAPTCHA)
+
 
 ## 藏品
 
@@ -525,6 +543,13 @@ Ingress AMA 问答存档，收录 41 场活动、2910 个问题，可按活动�
 - <img src="https://github.com/XClear0.png?size=48" width="32" height="32" alt="@XClear0"> [@XClear0](https://github.com/XClear0)
 
 ## 更新日志
+
+## [2026-12-12]
+
+### 新增
+
+- **Glyph Predictor** —— 安卓应用，根据已输入的图纹预测后续序列。加入 *画图*。
+- **ING-reCAPTCHA** —— 用图片识别验证新成员的 Ingress Telegram 入群机器人。加入 *机器人与自动化*。
 
 ## [2026-12-11]
 

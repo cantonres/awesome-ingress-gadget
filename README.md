@@ -405,7 +405,7 @@ Global Resonator's coverage of Ingress First Saturday (FS) events.
 
 ## Glyphs
 
-_3 projects_
+_4 projects_
 
 ### [Ingress Glyph Tools](https://gm9.github.io/ingress-glyph-tools/)
 
@@ -436,9 +436,18 @@ An iOS tool that reads item panels after each Ingress hack, counts gear received
 
 <sub>commit 2026-11-16</sub>
 
+### [Glyph Predictor](https://play.google.com/store/apps/details?id=com.chibatching.glyphpredictor)
+
+An Android app that predicts the rest of an Ingress glyph sequence from the glyphs you have entered so far, for practising the glyph mini-game.
+
+**Tags:** `glyph` · `android` · `predictor` · `practice`
+
+**Links:** [Google Play](https://play.google.com/store/apps/details?id=com.chibatching.glyphpredictor)
+
+
 ## Bots & Automation
 
-_1 project_
+_2 projects_
 
 ### [XM Gatekeeper](https://github.com/g0ddag/xm-gatekeeper)
 
@@ -449,6 +458,15 @@ A Telegram group entry verifier using a Mini App and image question to block spa
 **Links:** [GitHub](https://github.com/g0ddag/xm-gatekeeper) · [Telegram](https://t.me/XMGatekeeperBot)
 
 <sub>commit 2026-12-09</sub>
+
+### [ING-reCAPTCHA](https://github.com/szres/ING-reCAPTCHA)
+
+A Telegram bot for Ingress groups that verifies new members with an image challenge before granting them permission to speak.
+
+**Tags:** `telegram` · `bot` · `verification` · `recaptcha`
+
+**Links:** [GitHub](https://github.com/szres/ING-reCAPTCHA)
+
 
 ## Collections
 
@@ -525,6 +543,13 @@ Thanks to everyone who helped improve this list. PR authors are shown with their
 - <img src="https://github.com/XClear0.png?size=48" width="32" height="32" alt="@XClear0"> [@XClear0](https://github.com/XClear0)
 
 ## Changelog
+
+## [2026-12-12]
+
+### Added
+
+- **Glyph Predictor** — an Android app that predicts the rest of a glyph sequence from what you have entered. Added to *Glyphs*.
+- **ING-reCAPTCHA** — a Telegram bot that verifies new members in Ingress groups with an image challenge. Added to *Bots & Automation*.
 
 ## [2026-12-11]
 

@@ -1012,6 +1012,29 @@
               "url": "https://github.com/ChestnutLUO/Dynamic-Glyph"
             }
           ]
+        },
+        {
+          "name": "Glyph Predictor",
+          "url": "https://play.google.com/store/apps/details?id=com.chibatching.glyphpredictor",
+          "description": "An Android app that predicts the rest of an Ingress glyph sequence from the glyphs you have entered so far, for practising the glyph mini-game.",
+          "description_zh": "安卓应用，根据已输入的图纹预测后续 Ingress 图纹序列，用于练习图纹小游戏。",
+          "tags": [
+            "glyph",
+            "android",
+            "predictor",
+            "practice"
+          ],
+          "image": "assets/glyph-predictor.webp",
+          "added": "2026-12-12",
+          "updated": null,
+          "maintainedBy": null,
+          "links": [
+            {
+              "label": "Google Play",
+              "label_zh": "应用商店",
+              "url": "https://play.google.com/store/apps/details?id=com.chibatching.glyphpredictor"
+            }
+          ]
         }
       ]
     },
@@ -1042,6 +1065,28 @@
             {
               "label": "Telegram",
               "url": "https://t.me/XMGatekeeperBot"
+            }
+          ]
+        },
+        {
+          "name": "ING-reCAPTCHA",
+          "url": "https://github.com/szres/ING-reCAPTCHA",
+          "description": "A Telegram bot for Ingress groups that verifies new members with an image challenge before granting them permission to speak.",
+          "description_zh": "用于 Ingress 社群的 Telegram 入群验证机器人，新成员需通过图片识别验证才可发言。",
+          "tags": [
+            "telegram",
+            "bot",
+            "verification",
+            "recaptcha"
+          ],
+          "image": "assets/ing-recaptcha.png",
+          "added": "2026-12-12",
+          "updated": null,
+          "maintainedBy": null,
+          "links": [
+            {
+              "label": "GitHub",
+              "url": "https://github.com/szres/ING-reCAPTCHA"
             }
           ]
         }

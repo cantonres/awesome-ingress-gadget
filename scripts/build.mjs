@@ -102,6 +102,13 @@ function stageAssets() {
     fs.copyFileSync(faviconSvg, path.join(destDir, 'favicon.svg'));
     copied++;
   }
+  // Open Graph social preview image referenced by the head meta tags
+  const ogImage = path.join(root, 'assets/og-image.png');
+  if (fs.existsSync(ogImage)) {
+    needed.add('og-image.png');
+    fs.copyFileSync(ogImage, path.join(destDir, 'og-image.png'));
+    copied++;
+  }
   let removed = 0;
   for (const file of fs.readdirSync(destDir)) {
     if (!needed.has(file)) {
@@ -114,6 +121,13 @@ function stageAssets() {
 
 const CHANGELOG = {
   en: [
+    '## [2026-12-12]',
+    '',
+    '### Added',
+    '',
+    '- **Glyph Predictor** — an Android app that predicts the rest of a glyph sequence from what you have entered. Added to *Glyphs*.',
+    '- **ING-reCAPTCHA** — a Telegram bot that verifies new members in Ingress groups with an image challenge. Added to *Bots & Automation*.',
+    '',
     '## [2026-12-11]',
     '',
     '### Added',
@@ -175,6 +189,13 @@ const CHANGELOG = {
     '- **Initial public release** of the list: a curated set of Ingress gadgets, tools, and resources, with English and Chinese READMEs and a project website. Search and tag filtering were available from the start.'
   ].join('\n'),
   zh: [
+    '## [2026-12-12]',
+    '',
+    '### 新增',
+    '',
+    '- **Glyph Predictor** —— 安卓应用，根据已输入的图纹预测后续序列。加入 *画图*。',
+    '- **ING-reCAPTCHA** —— 用图片识别验证新成员的 Ingress Telegram 入群机器人。加入 *机器人与自动化*。',
+    '',
     '## [2026-12-11]',
     '',
     '### 新增',
@@ -462,12 +483,28 @@ function buildHtml() {
   const toc = buildTocHtml();
   const content = buildContentHtml();
   const total = categories.reduce((sum, category) => sum + category.items.length, 0);
+  const siteUrl = safeUrl(data.meta.site);
+  const ogImage = new URL('assets/og-image.png', siteUrl).href;
   return `<!DOCTYPE html>
 <html lang="en" data-faction="enl" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="origin-when-cross-origin">
+<meta name="description" content="${escapeHtml(data.meta.description)}" data-en="${escapeAttr(data.meta.description)}" data-zh="${escapeAttr(data.meta.description_zh)}">
+<link rel="canonical" href="${escapeAttr(safeUrl(data.meta.site))}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="${escapeHtml(data.meta.name)}">
+<meta property="og:title" content="${escapeHtml(data.meta.name)}" data-en="${escapeAttr(data.meta.name)}" data-zh="Awesome Ingress Gadget（中文）">
+<meta property="og:description" content="${escapeHtml(data.meta.description)}" data-en="${escapeAttr(data.meta.description)}" data-zh="${escapeAttr(data.meta.description_zh)}">
+<meta property="og:url" content="${escapeAttr(safeUrl(data.meta.site))}">
+<meta property="og:image" content="${escapeAttr(ogImage)}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="${escapeHtml(data.meta.name)}" data-en="${escapeAttr(data.meta.name)}" data-zh="Awesome Ingress Gadget（中文）">
+<meta name="twitter:description" content="${escapeHtml(data.meta.description)}" data-en="${escapeAttr(data.meta.description)}" data-zh="${escapeAttr(data.meta.description_zh)}">
+<meta name="twitter:image" content="${escapeAttr(ogImage)}">
 <title>${escapeHtml(data.meta.name)}</title>
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="icon" type="image/x-icon" href="favicon.ico" sizes="any">
@@ -684,7 +721,9 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
     if(lang !== 'zh' && lang !== 'en') lang = 'en';
     document.documentElement.lang = (lang === 'zh' ? 'zh-CN' : 'en');
     nodes.forEach(function(node){
-      node.textContent = node.getAttribute('data-' + lang);
+      var value = node.getAttribute('data-' + lang);
+      if(node.tagName === 'META') node.setAttribute('content', value);
+      else node.textContent = value;
     });
     buttons.forEach(function(button){
       button.classList.toggle('active', button.getAttribute('data-lang') === lang);
@@ -906,9 +945,12 @@ function main() {
   fs.writeFileSync(path.join(root, 'README.md'), buildReadme('en'), 'utf8');
   fs.writeFileSync(path.join(root, 'README_zh.md'), buildReadme('zh'), 'utf8');
   fs.writeFileSync(path.join(root, 'docs', 'index.html'), buildHtml(), 'utf8');
+  // Allow all crawlers; this is a public single-page resource list.
+  fs.writeFileSync(path.join(root, 'docs', 'robots.txt'), 'User-agent: *\nAllow: /\n', 'utf8');
   console.log('  wrote README.md');
   console.log('  wrote README_zh.md');
   console.log('  wrote docs/index.html');
+  console.log('  wrote docs/robots.txt');
   console.log(`  staged ${copied} image(s) into docs/assets/, removed ${removed} stale`);
   if (unsafeUrlCount > 0) {
     console.error(`  ${unsafeUrlCount} unsafe URL(s) rejected (see warnings above) — fix the data files.`);

@@ -74,7 +74,9 @@ The asset will then be removed from `assets/`, `docs/assets/` and the generated 
 | `assets/glyph-tools.png` | Ingress Glyph Tools | [site](https://gm9.github.io/ingress-glyph-tools/) | Identifying use only; licence not confirmed |
 | `assets/glyphtionary.ico` | The Glyphtionary | [site](http://glyphtionary.com/) | Identifying use only; licence not confirmed |
 | `assets/dynamic-glyph.png` | Dynamic Glyph | [site](https://glyph.szres.org/) | Identifying use only; licence not confirmed |
+| `assets/glyph-predictor.webp` | Glyph Predictor | [site](https://play.google.com/store/apps/details?id=com.chibatching.glyphpredictor) | Official app icon from the Google Play listing, used for identification only |
 | `assets/xm-gatekeeper.jpg` | XM Gatekeeper | [site](https://github.com/g0ddag/xm-gatekeeper) | Identifying use only; licence not confirmed |
+| `assets/ing-recaptcha.png` | ING-reCAPTCHA | [site](https://github.com/szres/ING-reCAPTCHA) | Identifying use only; licence not confirmed |
 | `assets/canton-cards.png` | Canton Cards | [site](https://cantonres.com/canton-ingress-cards/) | Identifying use only; licence not confirmed |
 | `assets/ingress-swag.png` | Ingress Swag | [site](https://www.ingress-swag.com/) | Identifying use only; licence not confirmed |
 | `assets/ingress-decode-skill.png` | Ingress Decode Skill | [site](https://github.com/ReiiNoki/ingress-decode-skill) | Identifying use only; licence not confirmed |
@@ -88,7 +90,7 @@ The asset will then be removed from `assets/`, `docs/assets/` and the generated 
 
 ## Notes / 说明
 
-- 50 assets are listed. 42 of them are shown as identifying use only: no licence for the artwork itself has been confirmed with the owner.
+- 52 assets are listed. 43 of them are shown as identifying use only: no licence for the artwork itself has been confirmed with the owner.
 - Several icons are a project's own favicon or Open Graph image. Where the source site states a licence or usage terms for its artwork, those terms govern; this table does not override them.
 - `smurfling-guide.ico` is the generic favicon that the site itself declares as its icon.
 - **For contributors:** when a pull request adds or replaces an image, add or update its row here in the same pull request, with the source URL. The pull request check does not verify this table automatically.
