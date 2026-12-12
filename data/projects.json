@@ -214,7 +214,7 @@
           ],
           "image": "assets/iitc.png",
           "added": "2026-12-08",
-          "updated": "2026-12-10",
+          "updated": "2026-12-12",
           "maintainedBy": null,
           "links": [
             {
@@ -321,7 +321,7 @@
           ],
           "image": "assets/maxfield-link-overlay.png",
           "added": "2026-12-11",
-          "updated": null,
+          "updated": "2026-12-10",
           "maintainedBy": null,
           "links": [
             {
@@ -617,7 +617,7 @@
           ],
           "image": "assets/openbanners.svg",
           "added": "2026-12-08",
-          "updated": "2026-12-09",
+          "updated": "2026-12-11",
           "maintainedBy": null,
           "links": [
             {
@@ -1081,7 +1081,7 @@
           ],
           "image": "assets/ing-recaptcha.png",
           "added": "2026-12-12",
-          "updated": null,
+          "updated": "2026-11-14",
           "maintainedBy": null,
           "links": [
             {
@@ -1153,10 +1153,15 @@
           "url": "https://github.com/ReiiNoki/ingress-decode-skill",
           "description": "A skill and reference for decoding Ingress glyph and puzzle challenges, with a beginner decode guide.",
           "description_zh": "用于解读 Ingress 图纹与解谜挑战的技能文档与参考资料，含新手解码指南。",
-          "tags": ["puzzle", "glyph", "decode", "skill"],
+          "tags": [
+            "puzzle",
+            "glyph",
+            "decode",
+            "skill"
+          ],
           "image": "assets/ingress-decode-skill.png",
           "added": "2026-12-11",
-          "updated": null,
+          "updated": "2026-07-15",
           "maintainedBy": null,
           "links": [
             {
@@ -1177,7 +1182,12 @@
           "url": "https://ingressama.com/",
           "description": "An archive of 41 Ingress AMAs with 2,910 questions, searchable by event.",
           "description_zh": "Ingress AMA 问答存档，收录 41 场活动、2910 个问题，可按活动检索。",
-          "tags": ["archive", "ama", "qa", "history"],
+          "tags": [
+            "archive",
+            "ama",
+            "qa",
+            "history"
+          ],
           "image": "assets/ingressama.svg",
           "added": "2026-12-11",
           "updated": null,
@@ -1195,7 +1205,12 @@
           "url": "https://17173mdc.archive.othing.xyz/",
           "description": "An archived collection of Ingress Mission Day events in China, preserving event pages and mission data.",
           "description_zh": "中国地区 Ingress 任务日活动的存档，保留活动页面与任务数据。",
-          "tags": ["archive", "mission-day", "china", "history"],
+          "tags": [
+            "archive",
+            "mission-day",
+            "china",
+            "history"
+          ],
           "image": "assets/17173mdc-archive.ico",
           "added": "2026-12-11",
           "updated": null,

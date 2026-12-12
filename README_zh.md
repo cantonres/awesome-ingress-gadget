@@ -116,7 +116,7 @@ Ingress Intel Total Conversion——扩展 Ingress 情报地图的浏览器插�
 
 **链接:** [网站](https://iitc.app/) · [GitHub](https://github.com/IITC-CE/ingress-intel-total-conversion)
 
-<sub>最新提交 2026-12-10</sub>
+<sub>最新提交 2026-12-12</sub>
 
 ### [Softspot Ingress](https://softspot.nl/ingress/)
 
@@ -158,6 +158,7 @@ link与field策略生成器：为一组传送门和协作特工近似计算最�
 
 **链接:** [下载](https://github.com/XClear0/Maxfield-Link-Overlay/releases) · [GitHub](https://github.com/XClear0/Maxfield-Link-Overlay)
 
+<sub>最新提交 2026-12-10</sub>
 
 ## 个人数据
 
@@ -282,7 +283,7 @@ _5 个项目_
 
 **链接:** [网站](https://www.openbanners.org/) · [GitHub](https://github.com/Gamer1120/OpenBanners)
 
-<sub>最新提交 2026-12-09</sub>
+<sub>最新提交 2026-12-11</sub>
 
 ### [Mission Banner Cropper](https://softspot.nl/ingress/bannercropper/)
 
@@ -467,6 +468,7 @@ _2 个项目_
 
 **链接:** [GitHub](https://github.com/szres/ING-reCAPTCHA)
 
+<sub>最新提交 2026-11-14</sub>
 
 ## 藏品
 
@@ -503,6 +505,7 @@ _1 个项目_
 
 **链接:** [GitHub](https://github.com/ReiiNoki/ingress-decode-skill)
 
+<sub>最新提交 2026-07-15</sub>
 
 ## 存档
 

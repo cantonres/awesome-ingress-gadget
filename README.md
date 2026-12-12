@@ -116,7 +116,7 @@ Ingress Intel Total Conversion — a browser add-on that extends the Ingress int
 
 **Links:** [Website](https://iitc.app/) · [GitHub](https://github.com/IITC-CE/ingress-intel-total-conversion)
 
-<sub>commit 2026-12-10</sub>
+<sub>commit 2026-12-12</sub>
 
 ### [Softspot Ingress](https://softspot.nl/ingress/)
 
@@ -158,6 +158,7 @@ An Android overlay app that imports Maxfield plans and shows the current link's 
 
 **Links:** [Releases](https://github.com/XClear0/Maxfield-Link-Overlay/releases) · [GitHub](https://github.com/XClear0/Maxfield-Link-Overlay)
 
+<sub>commit 2026-12-10</sub>
 
 ## Personal Data
 
@@ -282,7 +283,7 @@ An open-source front-end for finding Ingress mission banners by place, planning 
 
 **Links:** [Website](https://www.openbanners.org/) · [GitHub](https://github.com/Gamer1120/OpenBanners)
 
-<sub>commit 2026-12-09</sub>
+<sub>commit 2026-12-11</sub>
 
 ### [Mission Banner Cropper](https://softspot.nl/ingress/bannercropper/)
 
@@ -467,6 +468,7 @@ A Telegram bot for Ingress groups that verifies new members with an image challe
 
 **Links:** [GitHub](https://github.com/szres/ING-reCAPTCHA)
 
+<sub>commit 2026-11-14</sub>
 
 ## Collections
 
@@ -503,6 +505,7 @@ A skill and reference for decoding Ingress glyph and puzzle challenges, with a b
 
 **Links:** [GitHub](https://github.com/ReiiNoki/ingress-decode-skill)
 
+<sub>commit 2026-07-15</sub>
 
 ## Archives
 
