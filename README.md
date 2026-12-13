@@ -283,7 +283,7 @@ An open-source front-end for finding Ingress mission banners by place, planning 
 
 **Links:** [Website](https://www.openbanners.org/) · [GitHub](https://github.com/Gamer1120/OpenBanners)
 
-<sub>commit 2026-12-11</sub>
+<sub>commit 2026-12-13</sub>
 
 ### [Mission Banner Cropper](https://softspot.nl/ingress/bannercropper/)
 
@@ -398,7 +398,7 @@ A forked and internationalized build of the Shards Map, with translated interfac
 
 **Links:** [Website](https://shards.ingress.observer/) · [GitHub](https://github.com/g0ddag/ingress-shards-i18n)
 
-<sub>commit 2026-12-10</sub>
+<sub>commit 2026-12-13</sub>
 
 ## Events: First Saturday
 
@@ -467,7 +467,7 @@ A Telegram group entry verifier using a Mini App and image question to block spa
 
 **Links:** [GitHub](https://github.com/g0ddag/xm-gatekeeper) · [Telegram](https://t.me/XMGatekeeperBot)
 
-<sub>commit 2026-12-09</sub>
+<sub>commit 2026-12-13</sub>
 
 ### [ING-reCAPTCHA](https://github.com/szres/ING-reCAPTCHA)
 
