@@ -757,6 +757,28 @@
           ]
         },
         {
+          "name": "Shanghai Mission Day 2026 Guide",
+          "url": "https://shanghai-md2026-guide.app.workbuddy.host/?sharecode=MEBXKP6X2B",
+          "description": "Route guide for Shanghai Mission Day 2026: six missions along the former residences from Jiaotong University to Jing'an Temple, with an interactive map, transit notes and a night-route option.",
+          "description_zh": "上海 Mission Day 2026 路线指引：从交通大学到静安寺沿名人故居的六项任务，含交互地图、交通提示与夜刷路线。",
+          "tags": [
+            "mission-day",
+            "shanghai",
+            "guide"
+          ],
+          "image": "assets/shmd2026.jpg",
+          "added": "2026-12-12",
+          "updated": null,
+          "maintainedBy": null,
+          "links": [
+            {
+              "label": "Website",
+              "label_zh": "网站",
+              "url": "https://shanghai-md2026-guide.app.workbuddy.host/?sharecode=MEBXKP6X2B"
+            }
+          ]
+        },
+        {
           "name": "MDTrace",
           "url": "https://szres.github.io/MDtrace-Data/",
           "description": "A static dashboard tracking Ingress Mission Day completions, ratings, pace, map and weather, refreshed every five minutes from Ingress Intel.",

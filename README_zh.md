@@ -305,7 +305,7 @@ IITC 插件，用于设计 Ingress 任务拼图并导出 JSON，可导入 Nianti
 
 ## 活动：任务日
 
-_4 个项目_
+_5 个项目_
 
 ### [MD Atlas](https://md-atlas.reiinoki.dpdns.org/)
 
@@ -333,6 +333,15 @@ Ingress Mission Day 探索工具，提供地图、档案与日历视图。
 **标签:** `mission-day` · `guangzhou` · `guide`
 
 **链接:** [网站](https://gzmd.boki.one/)
+
+
+### [Shanghai Mission Day 2026 Guide](https://shanghai-md2026-guide.app.workbuddy.host/?sharecode=MEBXKP6X2B)
+
+上海 Mission Day 2026 路线指引：从交通大学到静安寺沿名人故居的六项任务，含交互地图、交通提示与夜刷路线。
+
+**标签:** `mission-day` · `shanghai` · `guide`
+
+**链接:** [网站](https://shanghai-md2026-guide.app.workbuddy.host/?sharecode=MEBXKP6X2B)
 
 
 ### [MDTrace](https://szres.github.io/MDtrace-Data/)
@@ -553,6 +562,7 @@ Ingress AMA 问答存档，收录 41 场活动、2910 个问题，可按活动�
 
 - **Glyph Predictor** —— 安卓应用，根据已输入的图纹预测后续序列。加入 *画图*。
 - **ING-reCAPTCHA** —— 用图片识别验证新成员的 Ingress Telegram 入群机器人。加入 *机器人与自动化*。
+- **上海 Mission Day 2026 路线指引** —— 六项故居任务的交互路线指南。加入 *活动：任务日*。
 
 ## [2026-12-11]
 

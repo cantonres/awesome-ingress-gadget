@@ -65,6 +65,7 @@ The asset will then be removed from `assets/`, `docs/assets/` and the generated 
 | `assets/md-atlas.svg` | MD Atlas | [site](https://md-atlas.reiinoki.dpdns.org/) | Identifying use only; licence not confirmed |
 | `assets/missionday-site.png` | Mission Day Sites | [site](https://missionday.site/) | Identifying use only; licence not confirmed |
 | `assets/gzmd.png` | Guangzhou Mission Day 2026 | [site](https://gzmd.boki.one/) | Identifying use only; licence not confirmed |
+| `assets/shmd2026.jpg` | Shanghai Mission Day 2026 Guide | [site](https://shanghai-md2026-guide.app.workbuddy.host/?sharecode=MEBXKP6X2B) | Identifying use only; licence not confirmed |
 | `assets/mdtrace.png` | MDTrace | [site](https://szres.github.io/MDtrace-Data/) | Identifying use only; licence not confirmed |
 | `assets/agentskit.jpg` | AgentsKit | [site](https://agentskit.org/) | Identifying use only; licence not confirmed |
 | `assets/anomaly-stats.avif` | Ingress Anomaly Stats | [site](https://linktr.ee/ingressanomalystats) | Identifying use only; licence not confirmed |
@@ -90,7 +91,7 @@ The asset will then be removed from `assets/`, `docs/assets/` and the generated 
 
 ## Notes / 说明
 
-- 52 assets are listed. 43 of them are shown as identifying use only: no licence for the artwork itself has been confirmed with the owner.
+- 53 assets are listed. 44 of them are shown as identifying use only: no licence for the artwork itself has been confirmed with the owner.
 - Several icons are a project's own favicon or Open Graph image. Where the source site states a licence or usage terms for its artwork, those terms govern; this table does not override them.
 - `smurfling-guide.ico` is the generic favicon that the site itself declares as its icon.
 - **For contributors:** when a pull request adds or replaces an image, add or update its row here in the same pull request, with the source URL. The pull request check does not verify this table automatically.

@@ -305,7 +305,7 @@ An IITC plugin for designing Ingress mission banners and exporting JSON that the
 
 ## Events: Mission Day
 
-_4 projects_
+_5 projects_
 
 ### [MD Atlas](https://md-atlas.reiinoki.dpdns.org/)
 
@@ -333,6 +333,15 @@ Guide for Guangzhou Mission Day 2026: 24 missions, interactive map, food and tra
 **Tags:** `mission-day` · `guangzhou` · `guide`
 
 **Links:** [Website](https://gzmd.boki.one/)
+
+
+### [Shanghai Mission Day 2026 Guide](https://shanghai-md2026-guide.app.workbuddy.host/?sharecode=MEBXKP6X2B)
+
+Route guide for Shanghai Mission Day 2026: six missions along the former residences from Jiaotong University to Jing'an Temple, with an interactive map, transit notes and a night-route option.
+
+**Tags:** `mission-day` · `shanghai` · `guide`
+
+**Links:** [Website](https://shanghai-md2026-guide.app.workbuddy.host/?sharecode=MEBXKP6X2B)
 
 
 ### [MDTrace](https://szres.github.io/MDtrace-Data/)
@@ -553,6 +562,7 @@ Thanks to everyone who helped improve this list. PR authors are shown with their
 
 - **Glyph Predictor** — an Android app that predicts the rest of a glyph sequence from what you have entered. Added to *Glyphs*.
 - **ING-reCAPTCHA** — a Telegram bot that verifies new members in Ingress groups with an image challenge. Added to *Bots & Automation*.
+- **Shanghai Mission Day 2026 Guide** — an interactive route guide for the six former-residence missions. Added to *Events: Mission Day*.
 
 ## [2026-12-11]
 

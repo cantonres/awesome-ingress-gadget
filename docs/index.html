@@ -158,7 +158,7 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
       </div>
     </div>
     <label class="search-label" for="search" data-en="Search projects" data-zh="搜索项目">Search projects</label>
-    <input id="search" class="search" type="search" data-ph-en="Search 47 projects…" data-ph-zh="搜索 47 个项目…" placeholder="Search 47 projects…" aria-label="Search">
+    <input id="search" class="search" type="search" data-ph-en="Search 48 projects…" data-ph-zh="搜索 48 个项目…" placeholder="Search 48 projects…" aria-label="Search">
     <p class="toc-title" data-en="Contents" data-zh="目录">Contents</p>
     <nav class="toc">
         <a href="#resources-tutorials" data-section="resources-tutorials" data-en="Resources &amp; Tutorials" data-zh="资料与教程">Resources &amp; Tutorials</a>
@@ -199,7 +199,7 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
         <a class="active" href="#lang=en&view=projects" data-view-href="projects" data-view="projects" role="tab" aria-selected="true"><span data-en="Projects" data-zh="项目">Projects</span></a>
         <a href="#lang=en&view=communities" data-view-href="communities" data-view="communities" role="tab" aria-selected="false"><span data-en="Regional Communities" data-zh="地区社群">Regional Communities</span></a>
       </div>
-      <p id="view-sub" data-en="47 curated projects across 15 categories." data-zh="共 47 个项目，15 个分类。">47 curated projects across 15 categories.</p>
+      <p id="view-sub" data-en="48 curated projects across 15 categories." data-zh="共 48 个项目，15 个分类。">48 curated projects across 15 categories.</p>
     </div>
     <div id="projects-view" class="projects-view">
     <section class="category" id="resources-tutorials">
@@ -542,7 +542,7 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
   </div>
 </section>
 <section class="category" id="events-mission-day">
-  <div class="category-head"><h2 data-en="Events: Mission Day" data-zh="活动：任务日">Events: Mission Day</h2><span class="count">4</span></div>
+  <div class="category-head"><h2 data-en="Events: Mission Day" data-zh="活动：任务日">Events: Mission Day</h2><span class="count">5</span></div>
   <div class="cards">
 <article class="card" data-search="md atlas an explorer for ingress mission days with a map, archive, and calendar views. ingress mission day 探索工具，提供地图、档案与日历视图。 missions mission-days map calendar">
   <img class="card-img" src="assets/md-atlas.svg" alt="MD Atlas" loading="lazy">
@@ -576,6 +576,17 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
     <div class="card-links"><a href="https://gzmd.boki.one/" target="_blank" rel="noopener"><span data-en="Website" data-zh="网站">Website</span> ↗</a></div>
     <p class="card-desc" data-en="Guide for Guangzhou Mission Day 2026: 24 missions, interactive map, food and transit info." data-zh="广州 Mission Day 2026 指南：24 个任务、交互地图、美食与交通指引。">Guide for Guangzhou Mission Day 2026: 24 missions, interactive map, food and transit info.</p>
     <div class="card-tags"><button type="button" class="tag" data-tag="mission-day" title="Filter by mission-day">mission-day</button><button type="button" class="tag" data-tag="guangzhou" title="Filter by guangzhou">guangzhou</button><button type="button" class="tag" data-tag="guide" title="Filter by guide">guide</button></div>
+  </div>
+</article>
+<article class="card" data-search="shanghai mission day 2026 guide route guide for shanghai mission day 2026: six missions along the former residences from jiaotong university to jing&#39;an temple, with an interactive map, transit notes and a night-route option. 上海 mission day 2026 路线指引：从交通大学到静安寺沿名人故居的六项任务，含交互地图、交通提示与夜刷路线。 mission-day shanghai guide">
+  <img class="card-img" src="assets/shmd2026.jpg" alt="Shanghai Mission Day 2026 Guide" loading="lazy">
+  <div class="card-body">
+    <div class="card-head">
+      <h3><a href="https://shanghai-md2026-guide.app.workbuddy.host/?sharecode=MEBXKP6X2B" target="_blank" rel="noopener">Shanghai Mission Day 2026 Guide</a></h3>
+    </div>
+    <div class="card-links"><a href="https://shanghai-md2026-guide.app.workbuddy.host/?sharecode=MEBXKP6X2B" target="_blank" rel="noopener"><span data-en="Website" data-zh="网站">Website</span> ↗</a></div>
+    <p class="card-desc" data-en="Route guide for Shanghai Mission Day 2026: six missions along the former residences from Jiaotong University to Jing&#39;an Temple, with an interactive map, transit notes and a night-route option." data-zh="上海 Mission Day 2026 路线指引：从交通大学到静安寺沿名人故居的六项任务，含交互地图、交通提示与夜刷路线。">Route guide for Shanghai Mission Day 2026: six missions along the former residences from Jiaotong University to Jing'an Temple, with an interactive map, transit notes and a night-route option.</p>
+    <div class="card-tags"><button type="button" class="tag" data-tag="mission-day" title="Filter by mission-day">mission-day</button><button type="button" class="tag" data-tag="shanghai" title="Filter by shanghai">shanghai</button><button type="button" class="tag" data-tag="guide" title="Filter by guide">guide</button></div>
   </div>
 </article>
 <article class="card" data-search="mdtrace a static dashboard tracking ingress mission day completions, ratings, pace, map and weather, refreshed every five minutes from ingress intel. 静态面板，每 5 分钟从 ingress intel 采集 mission day 任务完成数、评分、节奏、地图与天气数据。 mission-day tracking dashboard data">
@@ -1025,8 +1036,8 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
       map.invalidateSize();
     } else {
       viewSub.textContent = document.documentElement.lang === 'zh-CN'
-        ? '共 ' + 47 + ' 个项目，' + 15 + ' 个分类。'
-        : 47 + ' curated projects across ' + 15 + ' categories.';
+        ? '共 ' + 48 + ' 个项目，' + 15 + ' 个分类。'
+        : 48 + ' curated projects across ' + 15 + ' categories.';
     }
     if(updateHash){
       writeHash(document.documentElement.lang === 'zh-CN' ? 'zh' : 'en', parseHash().section, view);
@@ -1051,7 +1062,7 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
     var isCommunities = communitiesView.classList.contains('active');
     viewSub.textContent = isCommunities
       ? (lang === 'zh' ? '地图上的 Ingress 玩家社群。' : 'Ingress player communities on the map.')
-      : (lang === 'zh' ? '共 ' + 47 + ' 个项目，' + 15 + ' 个分类。' : 47 + ' curated projects across ' + 15 + ' categories.');
+      : (lang === 'zh' ? '共 ' + 48 + ' 个项目，' + 15 + ' 个分类。' : 48 + ' curated projects across ' + 15 + ' categories.');
     communityMarkers.forEach(function(marker){
       if(marker.isPopupOpen()) marker.getPopup().update();
     });
