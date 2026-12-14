@@ -283,7 +283,7 @@ An open-source front-end for finding Ingress mission banners by place, planning 
 
 **Links:** [Website](https://www.openbanners.org/) · [GitHub](https://github.com/Gamer1120/OpenBanners)
 
-<sub>commit 2026-12-13</sub>
+<sub>commit 2026-12-14</sub>
 
 ### [Mission Banner Cropper](https://softspot.nl/ingress/bannercropper/)
 

@@ -283,7 +283,7 @@ _5 个项目_
 
 **链接:** [网站](https://www.openbanners.org/) · [GitHub](https://github.com/Gamer1120/OpenBanners)
 
-<sub>最新提交 2026-12-13</sub>
+<sub>最新提交 2026-12-14</sub>
 
 ### [Mission Banner Cropper](https://softspot.nl/ingress/bannercropper/)
 
