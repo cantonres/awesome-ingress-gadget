@@ -556,6 +556,16 @@ Thanks to everyone who helped improve this list. PR authors are shown with their
 
 ## Changelog
 
+## [2026-12-14]
+
+### Added
+
+- **Hong Kong Resistance and Enlightened Hong Kong** were added to the Regional Communities map, with each community’s own faction logo from its website.
+
+### Changed
+
+- **Communities at the same location now share one map marker and popup**, with Resistance on the left and Enlightened on the right. Both logos have transparent backgrounds so they sit together cleanly.
+
 ## [2026-12-12]
 
 ### Added

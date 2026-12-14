@@ -51,6 +51,34 @@
       "region_zh": "中国北京",
       "description": "The Ingress Resistance community in Beijing, sharing guides, event coverage and agent stories.",
       "description_zh": "北京地区的 Ingress 抵抗军社群，分享新手指南、活动记录与特工故事。"
+    },
+    {
+      "id": "hong-kong-resistance",
+      "group": "hong-kong",
+      "faction": "res",
+      "name": "Hong Kong Resistance",
+      "name_zh": "香港抵抗军",
+      "website": "https://hkresistance.com/",
+      "logo": "assets/hong-kong-resistance.png",
+      "position": { "lat": 22.3193, "lng": 114.1694 },
+      "region": "Hong Kong, China",
+      "region_zh": "中国香港",
+      "description": "The Ingress Resistance community in Hong Kong.",
+      "description_zh": "中国香港地区的 Ingress 抵抗军社群。"
+    },
+    {
+      "id": "hong-kong-enlightened",
+      "group": "hong-kong",
+      "faction": "enl",
+      "name": "Enlightened Hong Kong",
+      "name_zh": "香港启蒙军",
+      "website": "https://enlhk.com/",
+      "logo": "assets/hong-kong-enlightened.png",
+      "position": { "lat": 22.3193, "lng": 114.1694 },
+      "region": "Hong Kong, China",
+      "region_zh": "中国香港",
+      "description": "The Ingress Enlightened community in Hong Kong.",
+      "description_zh": "中国香港地区的 Ingress 启蒙军社群。"
     }
   ]
 }

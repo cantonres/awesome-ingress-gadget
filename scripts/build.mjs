@@ -121,6 +121,16 @@ function stageAssets() {
 
 const CHANGELOG = {
   en: [
+    '## [2026-12-14]',
+    '',
+    '### Added',
+    '',
+    '- **Hong Kong Resistance and Enlightened Hong Kong** were added to the Regional Communities map, with each community’s own faction logo from its website.',
+    '',
+    '### Changed',
+    '',
+    '- **Communities at the same location now share one map marker and popup**, with Resistance on the left and Enlightened on the right. Both logos have transparent backgrounds so they sit together cleanly.',
+    '',
     '## [2026-12-12]',
     '',
     '### Added',
@@ -190,6 +200,16 @@ const CHANGELOG = {
     '- **Initial public release** of the list: a curated set of Ingress gadgets, tools, and resources, with English and Chinese READMEs and a project website. Search and tag filtering were available from the start.'
   ].join('\n'),
   zh: [
+    '## [2026-12-14]',
+    '',
+    '### 新增',
+    '',
+    '- **香港抵抗军与香港启蒙军** 加入地区社群地图，分别使用各自网站上的阵营标志。',
+    '',
+    '### 变更',
+    '',
+    '- **同地点的社群现在共用一个地图标记与弹窗**，抵抗军在左、启蒙军在右；两个标志均去除背景色，并排更协调。',
+    '',
     '## [2026-12-12]',
     '',
     '### 新增',
@@ -412,6 +432,9 @@ function imageSrc(image) {
 // Serialized into an inline <script>; escape "<" so data can never close the script element.
 function communitiesForScript() {
   const entries = communities.map((community) => ({
+    id: community.id,
+    group: community.group || community.id,
+    faction: community.faction || null,
     name: community.name,
     name_zh: community.name_zh,
     website: safeUrl(community.website),
@@ -549,6 +572,12 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
 .leaflet-popup-content a{color:var(--accent);display:inline-block;margin-top:4px}
 .leaflet-popup-content strong{display:block;font-size:15px;margin-bottom:2px;font-family:var(--font-display)}
 .community-marker{border-radius:8px;border:2px solid var(--bg);box-shadow:0 2px 6px rgba(0,0,0,.6)}
+/* Grouped community marker: two faction logos side by side (RES left, ENL right) */
+.group-marker{display:flex;align-items:center;justify-content:center;gap:2px;width:76px;height:44px;padding:3px;background:var(--surface);border:2px solid var(--bg);border-radius:8px;box-shadow:0 2px 6px rgba(0,0,0,.6)}
+.group-marker img{width:34px;height:36px;object-fit:contain}
+.popup-group{display:flex;gap:16px;justify-content:center;align-items:flex-start;min-width:260px}
+.popup-member{flex:1 1 0;min-width:0;text-align:center}
+.popup-member .popup-logo{width:76px;height:76px;margin-bottom:6px}
 .layout{display:grid;grid-template-columns:260px minmax(0,1fr);max-width:1200px;margin:0 auto;gap:32px;padding:0 24px 32px;position:relative;z-index:1}
 .layout>*{min-width:0}
 .sidebar{position:sticky;top:0;align-self:start;padding:24px 0 0}
@@ -819,10 +848,16 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
   var communities = ${communitiesForScript()};
   var communityMarkers = [];
 
-  function popupNode(community){
+  function factionOrder(a, b){
+    var rank = { res: 0, enl: 1 };
+    return (rank[a.faction] == null ? 2 : rank[a.faction]) - (rank[b.faction] == null ? 2 : rank[b.faction]);
+  }
+
+  function memberNode(community){
     var zh = document.documentElement.lang === 'zh-CN';
     var name = zh ? community.name_zh : community.name;
     var wrap = document.createElement('div');
+    wrap.className = 'popup-member';
     var logo = document.createElement('img');
     logo.className = 'popup-logo';
     logo.src = community.logo;
@@ -837,6 +872,16 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
     wrap.appendChild(logo);
     wrap.appendChild(title);
     wrap.appendChild(link);
+    return wrap;
+  }
+
+  function popupNode(members){
+    var wrap = document.createElement('div');
+    if(members.length === 1){
+      return memberNode(members[0]);
+    }
+    wrap.className = 'popup-group';
+    members.slice().sort(factionOrder).forEach(function(c){ wrap.appendChild(memberNode(c)); });
     return wrap;
   }
 
@@ -855,17 +900,41 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
       referrerPolicy: 'origin-when-cross-origin',
       attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors'
     }).addTo(map);
-    communityMarkers = communities.map(function(community){
-      var icon = L.icon({
-        iconUrl: community.logo,
-        iconSize: [44, 44],
-        iconAnchor: [22, 22],
-        popupAnchor: [0, -24],
-        className: 'community-marker'
-      });
-      var marker = L.marker([community.lat, community.lng], { icon: icon, title: community.name }).addTo(map);
+    // Group communities by shared location; one marker per group, RES left / ENL right.
+    var groups = {};
+    communities.forEach(function(community){
+      var key = community.group;
+      if(!groups[key]) groups[key] = [];
+      groups[key].push(community);
+    });
+    communityMarkers = Object.keys(groups).map(function(key){
+      var members = groups[key].slice().sort(factionOrder);
+      var first = members[0];
+      var icon;
+      if(members.length === 1){
+        icon = L.icon({
+          iconUrl: first.logo,
+          iconSize: [44, 44],
+          iconAnchor: [22, 22],
+          popupAnchor: [0, -24],
+          className: 'community-marker'
+        });
+      } else {
+        var html = members.map(function(c){
+          return '<img src="' + c.logo + '" alt="' + c.name + '">';
+        }).join('');
+        icon = L.divIcon({
+          html: '<div class="group-marker">' + html + '</div>',
+          iconSize: [80, 48],
+          iconAnchor: [40, 24],
+          popupAnchor: [0, -24],
+          className: ''
+        });
+      }
+      var label = members.map(function(c){ return c.name; }).join(' / ');
+      var marker = L.marker([first.lat, first.lng], { icon: icon, title: label }).addTo(map);
       // A function is re-evaluated on every open and update, so the popup follows the current language.
-      marker.bindPopup(function(){ return popupNode(community); });
+      marker.bindPopup(function(){ return popupNode(members); });
       return marker;
     });
     map.invalidateSize();
