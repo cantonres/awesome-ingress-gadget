@@ -7,6 +7,27 @@
     <language>en</language>
     <atom:link href="https://cantonres.com/awesome-ingress-gadget/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Ingress Wiki (docs) — Resources &amp; Tutorials</title>
+      <link>https://ingress.wiki/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-wiki-docs</guid>
+      <pubDate>Tue, 15 Dec 2026 12:50:30 GMT</pubDate>
+      <description>An open, community-maintained Ingress documentation site built on Starlight, with starter guides and a public GitHub repository.</description>
+    </item>
+    <item>
+      <title>Ingress Wiki (wiki.gg) — Resources &amp; Tutorials</title>
+      <link>https://ingress.wiki.gg/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-wiki-wiki-gg</guid>
+      <pubDate>Tue, 15 Dec 2026 12:50:30 GMT</pubDate>
+      <description>A community-written Ingress encyclopedia on wiki.gg, with 331 articles covering the game, portals, characters and lore, open for anyone to edit.</description>
+    </item>
+    <item>
+      <title>Zaso Items — Resources &amp; Tutorials</title>
+      <link>https://www.giacintogarcea.com/ingress/items/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#zaso-items</guid>
+      <pubDate>Tue, 15 Dec 2026 12:50:30 GMT</pubDate>
+      <description>Zaso&apos;s Ingress creations: a mission banner cropper, sticker and wallpaper graphics, and a large collection of IITC plugins.</description>
+    </item>
+    <item>
       <title>Glyple — Glyphs</title>
       <link>https://reirei0000.github.io/glyple/</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#glyple</guid>
@@ -40,20 +61,6 @@
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-agent-profile-studio</guid>
       <pubDate>Tue, 15 Dec 2026 00:34:37 GMT</pubDate>
       <description>A 100% offline Ingress agent profile customizer supporting Ingress Prime and Scanner REDACTED, with editable medals, missions, 3D avatars and all 13 stat categories.</description>
-    </item>
-    <item>
-      <title>Ingress Wiki (wiki.gg) — Resources &amp; Tutorials</title>
-      <link>https://ingress.wiki.gg/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-wiki-wiki-gg</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-      <description>A community-written Ingress encyclopedia on wiki.gg, with 331 articles covering the game, portals, characters and lore, open for anyone to edit.</description>
-    </item>
-    <item>
-      <title>Zaso Items — Resources &amp; Tutorials</title>
-      <link>https://www.giacintogarcea.com/ingress/items/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#zaso-items</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Zaso&apos;s Ingress creations: a mission banner cropper, sticker and wallpaper graphics, and a large collection of IITC plugins.</description>
     </item>
     <item>
       <title>Shanghai Mission Day 2026 Guide — Events: Mission Day</title>
@@ -313,13 +320,6 @@
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ultimate-mission-maker</guid>
       <pubDate>Thu, 10 Dec 2026 00:43:19 GMT</pubDate>
       <description>An IITC plugin for designing Ingress mission banners and exporting JSON that the Niantic MAT can import to fill in missions, avoiding the flaws of MAT&apos;s own map. The main site is a tutorial blog; the original documentation and plugin download remain on a companion site.</description>
-    </item>
-    <item>
-      <title>Ingress Wiki (docs) — Resources &amp; Tutorials</title>
-      <link>https://ingress.wiki/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-wiki-docs</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <description>An open, community-maintained Ingress documentation site built on Starlight, with starter guides and a public GitHub repository.</description>
     </item>
     <item>
       <title>AgentsKit — Events: Anomaly</title>
