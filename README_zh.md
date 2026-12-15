@@ -58,6 +58,7 @@ Ingress 资源、徽章、媒体与工具的综合性集合。
 
 **链接:** [网站](https://ingress.wiki/) · [GitHub](https://github.com/ingress-wiki/IngressWiki)
 
+<sub>最新提交 2025-03-10</sub>
 
 ### [Ingress Wiki (Fandom)](https://ingress.fandom.com/wiki/Main_Page)
 
@@ -134,7 +135,7 @@ Ingress Intel Total Conversion——扩展 Ingress 情报地图的浏览器插�
 
 **链接:** [网站](https://iitc.app/) · [GitHub](https://github.com/IITC-CE/ingress-intel-total-conversion)
 
-<sub>最新提交 2026-12-12</sub>
+<sub>最新提交 2026-12-15</sub>
 
 ### [Softspot Ingress](https://softspot.nl/ingress/)
 
@@ -498,7 +499,7 @@ iOS 工具，在每次入侵后读取物品面板、统计获得的物资并保�
 
 **链接:** [网站](https://glyph.szres.org/) · [GitHub](https://github.com/ChestnutLUO/Dynamic-Glyph)
 
-<sub>最新提交 2026-11-16</sub>
+<sub>最新提交 2026-12-15</sub>
 
 ### [Glyph Predictor](https://play.google.com/store/apps/details?id=com.chibatching.glyphpredictor)
 
@@ -530,7 +531,7 @@ _2 个项目_
 
 **链接:** [GitHub](https://github.com/g0ddag/xm-gatekeeper) · [Telegram](https://t.me/XMGatekeeperBot)
 
-<sub>最新提交 2026-12-13</sub>
+<sub>最新提交 2026-12-15</sub>
 
 ### [ING-reCAPTCHA](https://github.com/szres/ING-reCAPTCHA)
 

@@ -70,7 +70,7 @@
           ],
           "image": "assets/ingress-wiki.svg",
           "added": "2026-12-08",
-          "updated": null,
+          "updated": "2025-03-10",
           "maintainedBy": null,
           "links": [
             {
@@ -265,7 +265,7 @@
           ],
           "image": "assets/iitc.png",
           "added": "2026-12-08",
-          "updated": "2026-12-12",
+          "updated": "2026-12-15",
           "maintainedBy": null,
           "links": [
             {
@@ -1173,7 +1173,7 @@
           ],
           "image": "assets/dynamic-glyph.png",
           "added": "2026-12-08",
-          "updated": "2026-11-16",
+          "updated": "2026-12-15",
           "maintainedBy": null,
           "links": [
             {
@@ -1257,7 +1257,7 @@
           ],
           "image": "assets/xm-gatekeeper.jpg",
           "added": "2026-11-24",
-          "updated": "2026-12-13",
+          "updated": "2026-12-15",
           "maintainedBy": null,
           "links": [
             {

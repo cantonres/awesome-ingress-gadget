@@ -58,6 +58,7 @@ An open, community-maintained Ingress documentation site built on Starlight, wit
 
 **Links:** [Website](https://ingress.wiki/) · [GitHub](https://github.com/ingress-wiki/IngressWiki)
 
+<sub>commit 2025-03-10</sub>
 
 ### [Ingress Wiki (Fandom)](https://ingress.fandom.com/wiki/Main_Page)
 
@@ -134,7 +135,7 @@ Ingress Intel Total Conversion — a browser add-on that extends the Ingress int
 
 **Links:** [Website](https://iitc.app/) · [GitHub](https://github.com/IITC-CE/ingress-intel-total-conversion)
 
-<sub>commit 2026-12-12</sub>
+<sub>commit 2026-12-15</sub>
 
 ### [Softspot Ingress](https://softspot.nl/ingress/)
 
@@ -498,7 +499,7 @@ An iOS tool that reads item panels after each Ingress hack, counts gear received
 
 **Links:** [Website](https://glyph.szres.org/) · [GitHub](https://github.com/ChestnutLUO/Dynamic-Glyph)
 
-<sub>commit 2026-11-16</sub>
+<sub>commit 2026-12-15</sub>
 
 ### [Glyph Predictor](https://play.google.com/store/apps/details?id=com.chibatching.glyphpredictor)
 
@@ -530,7 +531,7 @@ A Telegram group entry verifier using a Mini App and image question to block spa
 
 **Links:** [GitHub](https://github.com/g0ddag/xm-gatekeeper) · [Telegram](https://t.me/XMGatekeeperBot)
 
-<sub>commit 2026-12-13</sub>
+<sub>commit 2026-12-15</sub>
 
 ### [ING-reCAPTCHA](https://github.com/szres/ING-reCAPTCHA)
 
