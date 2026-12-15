@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { execFileSync } from 'node:child_process';
 import { loadAndValidate } from './validate.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -32,6 +33,16 @@ function escapeHtml(value) {
 
 function escapeAttr(value) {
   return escapeHtml(value).replaceAll("'", '&#39;');
+}
+
+// XML escaping for the RSS feed: all five predefined entities.
+function escapeXml(value) {
+  return String(value)
+    .replaceAll('&', '&amp;')
+    .replaceAll('<', '&lt;')
+    .replaceAll('>', '&gt;')
+    .replaceAll('"', '&quot;')
+    .replaceAll("'", '&apos;');
 }
 
 // Only allow safe schemes in generated href/src. Reject javascript:, data:, vbscript: etc.
@@ -125,10 +136,16 @@ const CHANGELOG = {
     '',
     '### Added',
     '',
+    '- **An RSS feed** (`feed.xml`) with one entry per project, dated by the project’s first commit time (UTC) and sorted newest first. The site advertises it for feed-reader autodiscovery and links to it in the sidebar.',
+    '- **A tag cloud** in the header, right-aligned beside the view tabs, sized by frequency, randomly reordered on every page load, and wired to the existing tag filter.',
     '- **Ingress Agent Profile Studio** — an offline agent-profile customizer with editable medals, missions and stats. Added to *Personal Data*.',
     '- **Ingress MU Calculator** and **Ingress MU Heatmap** — a control-field MU calculator with API and a global S2-cell MU density map. Added to *Multi-field*.',
     '- **Glyple** — a Wordle-like Ingress glyph guessing game. Added to *Glyphs*.',
     '- **Ingress Intel Globe** — a bookmarklet rendering loaded Intel/IITC entities on a 3D globe. Added to *Intel*.',
+    '',
+    '### Changed',
+    '',
+    '- **Duplicate tags were merged**: `mission-days`, `guides`, `tools`, `skills`, `statistics` and `agent-stats` now use `mission-day`, `guide`, `tool`, `skill` and `stats` respectively.',
     '',
     '## [2026-12-14]',
     '',
@@ -213,10 +230,16 @@ const CHANGELOG = {
     '',
     '### 新增',
     '',
+    '- **RSS Feed**（`feed.xml`）：每个项目一条，发布时间取该项目首次提交的 commit 时间（换算为 UTC），按时间倒序。页面支持阅读器自动发现，侧栏提供链接。',
+    '- **顶栏标签云**：位于视图标签右侧、靠右对齐，字号按频次缩放，每次刷新随机排序，点击复用现有标签过滤。',
     '- **Ingress Agent Profile Studio** —— 离线特工档案定制器，可编辑勋章、任务与各项数据。加入 *个人数据*。',
     '- **Ingress MU Calculator** 与 **Ingress MU Heatmap** —— 控制场 MU 计算器（含 API）与全球 S2 单元 MU 密度地图。加入 *多重*。',
     '- **Glyple** —— 类似 Wordle 的 Ingress 图纹猜谜游戏。加入 *画图*。',
     '- **Ingress Intel Globe** —— 把已加载的 Intel/IITC 实体渲染到 3D 地球仪的书签工具。加入 *Intel*。',
+    '',
+    '### 变更',
+    '',
+    '- **合并重复标签**：`mission-days`、`guides`、`tools`、`skills`、`statistics`、`agent-stats` 统一为 `mission-day`、`guide`、`tool`、`skill`、`stats`。',
     '',
     '## [2026-12-14]',
     '',
@@ -513,6 +536,114 @@ function buildContentHtml() {
   return lines.join('\n');
 }
 
+// First commit timestamp (Unix seconds, UTC) for each project, from git history of data/projects.json.
+// Empty map when git history is unavailable (e.g. a shallow clone) — buildFeed falls back to `added`.
+function projectFirstCommitTimes() {
+  const map = new Map();
+  let log;
+  try {
+    log = execFileSync('git', ['log', '--reverse', '--format=%H|%ct', '--', 'data/projects.json'], {
+      cwd: root,
+      encoding: 'utf8',
+      stdio: ['ignore', 'pipe', 'ignore']
+    })
+      .trim()
+      .split('\n')
+      .filter(Boolean);
+  } catch {
+    console.warn('  [warn] git history unavailable — RSS pubDate falls back to added dates');
+    return map;
+  }
+  for (const line of log) {
+    const [hash, ts] = line.split('|');
+    let snapshot;
+    try {
+      snapshot = JSON.parse(
+        execFileSync('git', ['show', `${hash}:data/projects.json`], {
+          cwd: root,
+          encoding: 'utf8',
+          maxBuffer: 64 * 1024 * 1024,
+          stdio: ['ignore', 'pipe', 'ignore']
+        })
+      );
+    } catch {
+      continue;
+    }
+    for (const category of snapshot.categories) {
+      for (const item of category.items) {
+        if (!map.has(item.name)) map.set(item.name, Number(ts));
+      }
+    }
+  }
+  return map;
+}
+
+function buildFeed() {
+  const site = safeUrl(data.meta.site);
+  const feedUrl = new URL('feed.xml', site).href;
+  const firstCommit = projectFirstCommitTimes();
+  const entries = categories
+    .flatMap((category) =>
+      category.items.map((item) => {
+        const ts = firstCommit.get(item.name);
+        // Use the project's first commit time (git stores it with a local offset; Unix seconds are UTC).
+        // Fall back to the added date at UTC midnight when git history is unavailable.
+        const date = ts ? new Date(ts * 1000) : new Date(`${item.added}T00:00:00Z`);
+        return { item, category, date };
+      })
+    )
+    .sort((a, b) => b.date - a.date || a.item.name.localeCompare(b.item.name));
+  const items = entries
+    .map(({ item, category, date }) => {
+      const pubDate = date.toUTCString();
+      const link = safeUrl(item.url);
+      const title = `${item.name} — ${category.title}`;
+      const description = item.description;
+      return [
+        '    <item>',
+        `      <title>${escapeXml(title)}</title>`,
+        `      <link>${escapeXml(link)}</link>`,
+        `      <guid isPermaLink="false">${escapeXml(`${site}#${slugify(item.name)}`)}</guid>`,
+        `      <pubDate>${pubDate}</pubDate>`,
+        `      <description>${escapeXml(description)}</description>`,
+        '    </item>'
+      ].join('\n');
+    })
+    .join('\n');
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>${escapeXml(data.meta.name)}</title>
+    <link>${escapeXml(site)}</link>
+    <description>${escapeXml(data.meta.description)}</description>
+    <language>en</language>
+    <atom:link href="${escapeXml(feedUrl)}" rel="self" type="application/rss+xml"/>
+${items}
+  </channel>
+</rss>
+`;
+}
+
+function buildTagCloudHtml() {
+  const counts = new Map();
+  for (const category of categories) {
+    for (const item of category.items) {
+      for (const tag of item.tags) counts.set(tag, (counts.get(tag) || 0) + 1);
+    }
+  }
+  const max = Math.max(...counts.values(), 1);
+  const min = Math.min(...counts.values(), 1);
+  const entries = [...counts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+  return entries
+    .map(([tag, count]) => {
+      // Five font-size steps from 11px to 17px, linearly scaled by frequency.
+      const step = max === min ? 2 : Math.round((count - min) / (max - min) * 4);
+      const size = 11 + step * 1.5;
+      return `<button type="button" class="tag cloud-tag" data-tag="${escapeAttr(tag)}" title="Filter by ${escapeAttr(tag)}" style="font-size:${size}px">${escapeHtml(tag)}</button>`;
+    })
+    .join('\n        ');
+}
+
 function buildTocHtml() {
   return categories
     .map((category) => {
@@ -524,6 +655,7 @@ function buildTocHtml() {
 
 function buildHtml() {
   const toc = buildTocHtml();
+  const tagCloud = buildTagCloudHtml();
   const content = buildContentHtml();
   const total = categories.reduce((sum, category) => sum + category.items.length, 0);
   const siteUrl = safeUrl(data.meta.site);
@@ -536,6 +668,7 @@ function buildHtml() {
 <meta name="referrer" content="origin-when-cross-origin">
 <meta name="description" content="${escapeHtml(data.meta.description)}" data-en="${escapeAttr(data.meta.description)}" data-zh="${escapeAttr(data.meta.description_zh)}">
 <link rel="canonical" href="${escapeAttr(safeUrl(data.meta.site))}">
+<link rel="alternate" type="application/rss+xml" title="${escapeHtml(data.meta.name)} RSS Feed" href="feed.xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="${escapeHtml(data.meta.name)}">
 <meta property="og:title" content="${escapeHtml(data.meta.name)}" data-en="${escapeAttr(data.meta.name)}" data-zh="Awesome Ingress Gadget（中文）">
@@ -664,11 +797,17 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
 .tag:active{transform:scale(.96)}
 .tag:focus-visible{outline:2px solid var(--tag-fg);outline-offset:2px}
 .tag.active{background:var(--accent);color:var(--accent-ink)}
+/* Tag cloud in the header, right-aligned: frequency-scaled buttons reusing .tag filtering */
+.content-header-top{display:flex;align-items:flex-start;gap:24px}
+.content-header-top .view-tabs{flex:0 0 auto}
+.tag-cloud{display:flex;flex-wrap:wrap;gap:4px 5px;align-items:center;justify-content:flex-end;margin-left:auto;max-width:58%;max-height:56px;overflow-y:auto;scrollbar-width:none;-ms-overflow-style:none;padding-right:2px;-webkit-mask-image:linear-gradient(to bottom,#000 calc(100% - 10px),transparent);mask-image:linear-gradient(to bottom,#000 calc(100% - 10px),transparent)}
+.tag-cloud::-webkit-scrollbar{display:none}
+.cloud-tag{line-height:1.2;padding:2px 8px;font-weight:500}
 .card-meta{font-family:var(--font-mono);font-size:11px;color:var(--muted)}
 .empty{display:none;padding:40px;text-align:center;color:var(--muted)}
 .card.hidden,.category.hidden{display:none}
 @media(max-width:900px){.cards{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:760px){.layout{grid-template-columns:minmax(0,1fr);gap:20px;padding:20px 16px}.sidebar{position:static}.toc{flex-direction:row;flex-wrap:wrap;min-width:0}.toc a{padding:12px 0;overflow-wrap:anywhere;min-height:44px;display:flex;align-items:center}.content-header,.card-body{min-width:0}.card-desc,.content-header p{overflow-wrap:anywhere}.card{grid-template-columns:40px minmax(0,1fr);gap:10px}.card-img{width:40px;height:40px}.lang-switch button{min-height:44px;padding:0 14px}.pref-switch button{min-height:44px;padding:0 14px}.tag{min-height:44px;display:inline-flex;align-items:center;padding:0 12px}.card-links a{min-height:44px;display:inline-flex;align-items:center}.card-head h3 a{min-height:44px;display:inline-flex;align-items:center}.contribute-cta{min-height:44px}}
+@media(max-width:760px){.layout{grid-template-columns:minmax(0,1fr);gap:20px;padding:20px 16px}.sidebar{position:static}.toc{flex-direction:row;flex-wrap:wrap;min-width:0}.toc a{padding:12px 0;overflow-wrap:anywhere;min-height:44px;display:flex;align-items:center}.content-header-top{flex-wrap:wrap;gap:6px}.tag-cloud{flex-basis:100%;max-width:100%;margin-left:0;justify-content:flex-start;max-height:44px}.content-header,.card-body{min-width:0}.card-desc,.content-header p{overflow-wrap:anywhere}.card{grid-template-columns:40px minmax(0,1fr);gap:10px}.card-img{width:40px;height:40px}.lang-switch button{min-height:44px;padding:0 14px}.pref-switch button{min-height:44px;padding:0 14px}.tag{min-height:44px;display:inline-flex;align-items:center;padding:0 12px}.cloud-tag{min-height:30px;padding:2px 8px}.card-links a{min-height:44px;display:inline-flex;align-items:center}.card-head h3 a{min-height:44px;display:inline-flex;align-items:center}.contribute-cta{min-height:44px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
 </style>
 </head>
@@ -711,15 +850,21 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
       <span ${biAttr('Maintained by players with AI (errors possible). Not affiliated with Niantic, Inc. Ingress is a registered trademark of Niantic, Inc.', '玩家通过 AI 维护（可能有错）。与 Niantic, Inc. 无官方关联。Ingress 是 Niantic, Inc. 的注册商标。')}>Maintained by players with AI (errors possible). Not affiliated with Niantic, Inc. Ingress is a registered trademark of Niantic, Inc.</span>
       <br><br>
       <a id="changelog-link" href="https://github.com/cantonres/awesome-ingress-gadget/blob/main/README.md#changelog" data-en-href="https://github.com/cantonres/awesome-ingress-gadget/blob/main/README.md#changelog" data-zh-href="https://github.com/cantonres/awesome-ingress-gadget/blob/main/README_zh.md#%E6%9B%B4%E6%96%B0%E6%97%A5%E5%BF%97" target="_blank" rel="noopener"><span ${biAttr('What’s new', '更新日志')}>What’s new</span> ↗</a>
+      <a href="feed.xml" type="application/rss+xml"><span ${biAttr('RSS feed', 'RSS 订阅')}>RSS feed</span> ↗</a>
       <a href="https://github.com/cantonres/awesome-ingress-gadget/blob/main/ASSETS_NOTICE.md" target="_blank" rel="noopener"><span ${biAttr('Assets & credits', '资产与版权')}>Assets & credits</span> ↗</a>
       <a href="https://github.com/cantonres/awesome-ingress-gadget" target="_blank" rel="noopener"><span ${biAttr('Source on GitHub', 'GitHub 仓库')}>Source on GitHub</span> ↗</a>
     </div>
   </aside>
   <main>
     <div class="content-header">
-      <div class="view-tabs" role="tablist">
-        <a class="active" href="#lang=en&view=projects" data-view-href="projects" data-view="projects" role="tab" aria-selected="true"><span ${biAttr('Projects', '项目')}>Projects</span></a>
-        <a href="#lang=en&view=communities" data-view-href="communities" data-view="communities" role="tab" aria-selected="false"><span ${biAttr('Regional Communities', '地区社群')}>Regional Communities</span></a>
+      <div class="content-header-top">
+        <div class="view-tabs" role="tablist">
+          <a class="active" href="#lang=en&view=projects" data-view-href="projects" data-view="projects" role="tab" aria-selected="true"><span ${biAttr('Projects', '项目')}>Projects</span></a>
+          <a href="#lang=en&view=communities" data-view-href="communities" data-view="communities" role="tab" aria-selected="false"><span ${biAttr('Regional Communities', '地区社群')}>Regional Communities</span></a>
+        </div>
+        <div class="tag-cloud" id="tag-cloud">
+          ${tagCloud}
+        </div>
       </div>
       <p id="view-sub" ${biAttr(total + ' curated projects across ' + categories.length + ' categories.', '共 ' + total + ' 个项目，' + categories.length + ' 个分类。')}>${total} curated projects across ${categories.length} categories.</p>
     </div>
@@ -841,8 +986,25 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
       input.value = terms.join(' ');
       syncTags();
       filter();
+      // A header cloud tag should reveal the filtered projects, not the map view.
+      if(tag.classList.contains('cloud-tag') && typeof setView === 'function') setView('projects', true);
     });
   });
+
+  // Shuffle the header tag cloud on every page load so long-tail tags can surface.
+  // Font size (set at build time from frequency) is unaffected by the shuffle.
+  (function(){
+    var cloud = document.getElementById('tag-cloud');
+    if(!cloud || cloud.children.length < 2) return;
+    var items = Array.prototype.slice.call(cloud.children);
+    for(var i = items.length - 1; i > 0; i--){
+      var j = Math.floor(Math.random() * (i + 1));
+      var tmp = items[i]; items[i] = items[j]; items[j] = tmp;
+    }
+    var frag = document.createDocumentFragment();
+    items.forEach(function(el){ frag.appendChild(el); });
+    cloud.appendChild(frag);
+  })();
 
   window.addEventListener('hashchange', function(){
     var params = parseHash();
@@ -1034,11 +1196,13 @@ function main() {
   fs.writeFileSync(path.join(root, 'README.md'), buildReadme('en'), 'utf8');
   fs.writeFileSync(path.join(root, 'README_zh.md'), buildReadme('zh'), 'utf8');
   fs.writeFileSync(path.join(root, 'docs', 'index.html'), buildHtml(), 'utf8');
+  fs.writeFileSync(path.join(root, 'docs', 'feed.xml'), buildFeed(), 'utf8');
   // Allow all crawlers; this is a public single-page resource list.
   fs.writeFileSync(path.join(root, 'docs', 'robots.txt'), 'User-agent: *\nAllow: /\n', 'utf8');
   console.log('  wrote README.md');
   console.log('  wrote README_zh.md');
   console.log('  wrote docs/index.html');
+  console.log('  wrote docs/feed.xml');
   console.log('  wrote docs/robots.txt');
   console.log(`  staged ${copied} image(s) into docs/assets/, removed ${removed} stale`);
   if (unsafeUrlCount > 0) {

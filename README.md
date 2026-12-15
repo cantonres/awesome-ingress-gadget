@@ -35,7 +35,7 @@ _8 projects_
 
 A collection of Ingress tools and guides: passcode decoding, key farming and link range calculators, field plans, fielding techniques and anomaly dates.
 
-**Tags:** `resources` · `tools` · `calculator` · `guides`
+**Tags:** `resources` · `tool` · `calculator` · `guide`
 
 **Links:** [Website](https://ingress.tools/)
 
@@ -122,7 +122,7 @@ Ingress Intel Total Conversion — a browser add-on that extends the Ingress int
 
 A collection of Ingress tools and utilities hosted by Softspot, including mission banner cropping and other agent resources.
 
-**Tags:** `intel` · `tools` · `utilities` · `resources`
+**Tags:** `intel` · `tool` · `utilities` · `resources`
 
 **Links:** [Website](https://softspot.nl/ingress/)
 
@@ -204,7 +204,7 @@ An unofficial community leaderboard for competitive Ingress agents, with stats u
 
 A public, live ranking of Ingress agents, comparing stats exports across construction, destruction, exploration, hacking, and links and fields.
 
-**Tags:** `ranking` · `statistics` · `comparison` · `agent-stats`
+**Tags:** `ranking` · `stats` · `comparison`
 
 **Links:** [Website](https://www.luizcasara.com/ingress/ranking)
 
@@ -242,7 +242,7 @@ A planner that calculates which in-game actions hit an exact AP target for a far
 
 A hexagonal Ingress skills graph generator — paste your agent profile or customize the axes, then export a transparent high-resolution PNG.
 
-**Tags:** `skills` · `hexagon` · `generator` · `visualization` · `profile`
+**Tags:** `skill` · `hexagon` · `generator` · `visualization` · `profile`
 
 **Links:** [Website](https://cantonres.com/ingress-skills-graph/)
 
@@ -305,7 +305,7 @@ A community platform for browsing, mapping, and tracking Ingress banner missions
 
 A searchable, filterable map and statistics view of Ingress banner missions.
 
-**Tags:** `banners` · `missions` · `map` · `statistics`
+**Tags:** `banners` · `missions` · `map` · `stats`
 
 **Links:** [GitHub](https://github.com/cantonres/ingress-banner-atlas)
 
@@ -347,7 +347,7 @@ _5 projects_
 
 An explorer for Ingress Mission Days with a map, archive, and calendar views.
 
-**Tags:** `missions` · `mission-days` · `map` · `calendar`
+**Tags:** `missions` · `mission-day` · `map` · `calendar`
 
 **Links:** [Website](https://md-atlas.reiinoki.dpdns.org/)
 
@@ -420,7 +420,7 @@ _2 projects_
 
 An interactive Leaflet map of Ingress shard events, tracking shard movements, links, scores, and site statistics across seasons.
 
-**Tags:** `shards` · `map` · `events` · `statistics`
+**Tags:** `shards` · `map` · `events` · `stats`
 
 **Links:** [Website](https://ingress-shards.github.io/) · [GitHub](https://github.com/ingress-shards/ingress-shards.github.io)
 
@@ -476,7 +476,7 @@ A comprehensive list of Ingress glyphs, updated from in-game reveals and officia
 
 An iOS tool that reads item panels after each Ingress hack, counts gear received, and keeps hack statistics.
 
-**Tags:** `glyph` · `ios` · `statistics` · `tool`
+**Tags:** `glyph` · `ios` · `stats` · `tool`
 
 **Links:** [Website](https://glyph.szres.org/) · [GitHub](https://github.com/ChestnutLUO/Dynamic-Glyph)
 
@@ -605,10 +605,16 @@ Thanks to everyone who helped improve this list. PR authors are shown with their
 
 ### Added
 
+- **An RSS feed** (`feed.xml`) with one entry per project, dated by the project’s first commit time (UTC) and sorted newest first. The site advertises it for feed-reader autodiscovery and links to it in the sidebar.
+- **A tag cloud** in the header, right-aligned beside the view tabs, sized by frequency, randomly reordered on every page load, and wired to the existing tag filter.
 - **Ingress Agent Profile Studio** — an offline agent-profile customizer with editable medals, missions and stats. Added to *Personal Data*.
 - **Ingress MU Calculator** and **Ingress MU Heatmap** — a control-field MU calculator with API and a global S2-cell MU density map. Added to *Multi-field*.
 - **Glyple** — a Wordle-like Ingress glyph guessing game. Added to *Glyphs*.
 - **Ingress Intel Globe** — a bookmarklet rendering loaded Intel/IITC entities on a 3D globe. Added to *Intel*.
+
+### Changed
+
+- **Duplicate tags were merged**: `mission-days`, `guides`, `tools`, `skills`, `statistics` and `agent-stats` now use `mission-day`, `guide`, `tool`, `skill` and `stats` respectively.
 
 ## [2026-12-14]
 

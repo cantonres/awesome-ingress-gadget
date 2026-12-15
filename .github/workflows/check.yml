@@ -33,7 +33,7 @@ jobs:
         env:
           BASE_REF: ${{ github.base_ref }}
         run: |
-          changed=$(git diff --name-only "origin/${BASE_REF}...HEAD" -- README.md README_zh.md docs/index.html docs/assets)
+          changed=$(git diff --name-only "origin/${BASE_REF}...HEAD" -- README.md README_zh.md docs/index.html docs/feed.xml docs/assets)
           if [ -n "$changed" ]; then
             echo "These files are generated and are rebuilt automatically after merge."
             echo "Remove them from this pull request:"

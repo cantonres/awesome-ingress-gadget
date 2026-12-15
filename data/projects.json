@@ -19,9 +19,9 @@
           "description_zh": "Ingress 工具与指南集合：密文解码、钥匙收集与连线距离计算器、布场方案、连线技巧与异常活动日期。",
           "tags": [
             "resources",
-            "tools",
+            "tool",
             "calculator",
-            "guides"
+            "guide"
           ],
           "image": "assets/ingress-tools.png",
           "added": "2026-12-11",
@@ -235,7 +235,7 @@
           "description_zh": "Softspot 提供的 Ingress 工具合集，包括任务拼图裁切等特工资源。",
           "tags": [
             "intel",
-            "tools",
+            "tool",
             "utilities",
             "resources"
           ],
@@ -445,9 +445,8 @@
           "description_zh": "公开的 Ingress 特工数据实时排行，按建造、摧毁、探索、入侵、连线与控制区域五个维度对比 AP 等统计指标。",
           "tags": [
             "ranking",
-            "statistics",
-            "comparison",
-            "agent-stats"
+            "stats",
+            "comparison"
           ],
           "image": "assets/ingress-ranking.png",
           "added": "2026-12-08",
@@ -537,7 +536,7 @@
           "description": "A hexagonal Ingress skills graph generator — paste your agent profile or customize the axes, then export a transparent high-resolution PNG.",
           "description_zh": "Ingress 六边形技能图生成器——粘贴特工资料或自定义轴，导出透明高清 PNG。",
           "tags": [
-            "skills",
+            "skill",
             "hexagon",
             "generator",
             "visualization",
@@ -688,7 +687,7 @@
             "banners",
             "missions",
             "map",
-            "statistics"
+            "stats"
           ],
           "image": "assets/banner-atlas.png",
           "added": "2026-11-24",
@@ -793,7 +792,7 @@
           "description_zh": "Ingress Mission Day 探索工具，提供地图、档案与日历视图。",
           "tags": [
             "missions",
-            "mission-days",
+            "mission-day",
             "map",
             "calendar"
           ],
@@ -975,7 +974,7 @@
             "shards",
             "map",
             "events",
-            "statistics"
+            "stats"
           ],
           "image": "assets/ingress-shards.png",
           "added": "2026-12-08",
@@ -1113,7 +1112,7 @@
           "tags": [
             "glyph",
             "ios",
-            "statistics",
+            "stats",
             "tool"
           ],
           "image": "assets/dynamic-glyph.png",

@@ -6,6 +6,7 @@
 <meta name="referrer" content="origin-when-cross-origin">
 <meta name="description" content="A curated collection of gadgets, tools, and resources for the Ingress community." data-en="A curated collection of gadgets, tools, and resources for the Ingress community." data-zh="为 Ingress 玩家社区精选的小玩意儿、工具与资源。">
 <link rel="canonical" href="https://cantonres.com/awesome-ingress-gadget/">
+<link rel="alternate" type="application/rss+xml" title="Awesome Ingress Gadget RSS Feed" href="feed.xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Awesome Ingress Gadget">
 <meta property="og:title" content="Awesome Ingress Gadget" data-en="Awesome Ingress Gadget" data-zh="Awesome Ingress Gadget（中文）">
@@ -134,11 +135,17 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
 .tag:active{transform:scale(.96)}
 .tag:focus-visible{outline:2px solid var(--tag-fg);outline-offset:2px}
 .tag.active{background:var(--accent);color:var(--accent-ink)}
+/* Tag cloud in the header, right-aligned: frequency-scaled buttons reusing .tag filtering */
+.content-header-top{display:flex;align-items:flex-start;gap:24px}
+.content-header-top .view-tabs{flex:0 0 auto}
+.tag-cloud{display:flex;flex-wrap:wrap;gap:4px 5px;align-items:center;justify-content:flex-end;margin-left:auto;max-width:58%;max-height:56px;overflow-y:auto;scrollbar-width:none;-ms-overflow-style:none;padding-right:2px;-webkit-mask-image:linear-gradient(to bottom,#000 calc(100% - 10px),transparent);mask-image:linear-gradient(to bottom,#000 calc(100% - 10px),transparent)}
+.tag-cloud::-webkit-scrollbar{display:none}
+.cloud-tag{line-height:1.2;padding:2px 8px;font-weight:500}
 .card-meta{font-family:var(--font-mono);font-size:11px;color:var(--muted)}
 .empty{display:none;padding:40px;text-align:center;color:var(--muted)}
 .card.hidden,.category.hidden{display:none}
 @media(max-width:900px){.cards{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:760px){.layout{grid-template-columns:minmax(0,1fr);gap:20px;padding:20px 16px}.sidebar{position:static}.toc{flex-direction:row;flex-wrap:wrap;min-width:0}.toc a{padding:12px 0;overflow-wrap:anywhere;min-height:44px;display:flex;align-items:center}.content-header,.card-body{min-width:0}.card-desc,.content-header p{overflow-wrap:anywhere}.card{grid-template-columns:40px minmax(0,1fr);gap:10px}.card-img{width:40px;height:40px}.lang-switch button{min-height:44px;padding:0 14px}.pref-switch button{min-height:44px;padding:0 14px}.tag{min-height:44px;display:inline-flex;align-items:center;padding:0 12px}.card-links a{min-height:44px;display:inline-flex;align-items:center}.card-head h3 a{min-height:44px;display:inline-flex;align-items:center}.contribute-cta{min-height:44px}}
+@media(max-width:760px){.layout{grid-template-columns:minmax(0,1fr);gap:20px;padding:20px 16px}.sidebar{position:static}.toc{flex-direction:row;flex-wrap:wrap;min-width:0}.toc a{padding:12px 0;overflow-wrap:anywhere;min-height:44px;display:flex;align-items:center}.content-header-top{flex-wrap:wrap;gap:6px}.tag-cloud{flex-basis:100%;max-width:100%;margin-left:0;justify-content:flex-start;max-height:44px}.content-header,.card-body{min-width:0}.card-desc,.content-header p{overflow-wrap:anywhere}.card{grid-template-columns:40px minmax(0,1fr);gap:10px}.card-img{width:40px;height:40px}.lang-switch button{min-height:44px;padding:0 14px}.pref-switch button{min-height:44px;padding:0 14px}.tag{min-height:44px;display:inline-flex;align-items:center;padding:0 12px}.cloud-tag{min-height:30px;padding:2px 8px}.card-links a{min-height:44px;display:inline-flex;align-items:center}.card-head h3 a{min-height:44px;display:inline-flex;align-items:center}.contribute-cta{min-height:44px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
 </style>
 </head>
@@ -195,15 +202,125 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
       <span data-en="Maintained by players with AI (errors possible). Not affiliated with Niantic, Inc. Ingress is a registered trademark of Niantic, Inc." data-zh="玩家通过 AI 维护（可能有错）。与 Niantic, Inc. 无官方关联。Ingress 是 Niantic, Inc. 的注册商标。">Maintained by players with AI (errors possible). Not affiliated with Niantic, Inc. Ingress is a registered trademark of Niantic, Inc.</span>
       <br><br>
       <a id="changelog-link" href="https://github.com/cantonres/awesome-ingress-gadget/blob/main/README.md#changelog" data-en-href="https://github.com/cantonres/awesome-ingress-gadget/blob/main/README.md#changelog" data-zh-href="https://github.com/cantonres/awesome-ingress-gadget/blob/main/README_zh.md#%E6%9B%B4%E6%96%B0%E6%97%A5%E5%BF%97" target="_blank" rel="noopener"><span data-en="What’s new" data-zh="更新日志">What’s new</span> ↗</a>
+      <a href="feed.xml" type="application/rss+xml"><span data-en="RSS feed" data-zh="RSS 订阅">RSS feed</span> ↗</a>
       <a href="https://github.com/cantonres/awesome-ingress-gadget/blob/main/ASSETS_NOTICE.md" target="_blank" rel="noopener"><span data-en="Assets &amp; credits" data-zh="资产与版权">Assets & credits</span> ↗</a>
       <a href="https://github.com/cantonres/awesome-ingress-gadget" target="_blank" rel="noopener"><span data-en="Source on GitHub" data-zh="GitHub 仓库">Source on GitHub</span> ↗</a>
     </div>
   </aside>
   <main>
     <div class="content-header">
-      <div class="view-tabs" role="tablist">
-        <a class="active" href="#lang=en&view=projects" data-view-href="projects" data-view="projects" role="tab" aria-selected="true"><span data-en="Projects" data-zh="项目">Projects</span></a>
-        <a href="#lang=en&view=communities" data-view-href="communities" data-view="communities" role="tab" aria-selected="false"><span data-en="Regional Communities" data-zh="地区社群">Regional Communities</span></a>
+      <div class="content-header-top">
+        <div class="view-tabs" role="tablist">
+          <a class="active" href="#lang=en&view=projects" data-view-href="projects" data-view="projects" role="tab" aria-selected="true"><span data-en="Projects" data-zh="项目">Projects</span></a>
+          <a href="#lang=en&view=communities" data-view-href="communities" data-view="communities" role="tab" aria-selected="false"><span data-en="Regional Communities" data-zh="地区社群">Regional Communities</span></a>
+        </div>
+        <div class="tag-cloud" id="tag-cloud">
+          <button type="button" class="tag cloud-tag" data-tag="stats" title="Filter by stats" style="font-size:17px">stats</button>
+        <button type="button" class="tag cloud-tag" data-tag="glyph" title="Filter by glyph" style="font-size:15.5px">glyph</button>
+        <button type="button" class="tag cloud-tag" data-tag="guide" title="Filter by guide" style="font-size:15.5px">guide</button>
+        <button type="button" class="tag cloud-tag" data-tag="mission-day" title="Filter by mission-day" style="font-size:15.5px">mission-day</button>
+        <button type="button" class="tag cloud-tag" data-tag="banners" title="Filter by banners" style="font-size:14px">banners</button>
+        <button type="button" class="tag cloud-tag" data-tag="map" title="Filter by map" style="font-size:14px">map</button>
+        <button type="button" class="tag cloud-tag" data-tag="missions" title="Filter by missions" style="font-size:14px">missions</button>
+        <button type="button" class="tag cloud-tag" data-tag="tool" title="Filter by tool" style="font-size:14px">tool</button>
+        <button type="button" class="tag cloud-tag" data-tag="badges" title="Filter by badges" style="font-size:14px">badges</button>
+        <button type="button" class="tag cloud-tag" data-tag="community" title="Filter by community" style="font-size:14px">community</button>
+        <button type="button" class="tag cloud-tag" data-tag="iitc" title="Filter by iitc" style="font-size:14px">iitc</button>
+        <button type="button" class="tag cloud-tag" data-tag="profile" title="Filter by profile" style="font-size:14px">profile</button>
+        <button type="button" class="tag cloud-tag" data-tag="resources" title="Filter by resources" style="font-size:14px">resources</button>
+        <button type="button" class="tag cloud-tag" data-tag="archive" title="Filter by archive" style="font-size:12.5px">archive</button>
+        <button type="button" class="tag cloud-tag" data-tag="calculator" title="Filter by calculator" style="font-size:12.5px">calculator</button>
+        <button type="button" class="tag cloud-tag" data-tag="events" title="Filter by events" style="font-size:12.5px">events</button>
+        <button type="button" class="tag cloud-tag" data-tag="fielding" title="Filter by fielding" style="font-size:12.5px">fielding</button>
+        <button type="button" class="tag cloud-tag" data-tag="plugin" title="Filter by plugin" style="font-size:12.5px">plugin</button>
+        <button type="button" class="tag cloud-tag" data-tag="reference" title="Filter by reference" style="font-size:12.5px">reference</button>
+        <button type="button" class="tag cloud-tag" data-tag="telegram" title="Filter by telegram" style="font-size:12.5px">telegram</button>
+        <button type="button" class="tag cloud-tag" data-tag="visualization" title="Filter by visualization" style="font-size:12.5px">visualization</button>
+        <button type="button" class="tag cloud-tag" data-tag="wiki" title="Filter by wiki" style="font-size:12.5px">wiki</button>
+        <button type="button" class="tag cloud-tag" data-tag="android" title="Filter by android" style="font-size:12.5px">android</button>
+        <button type="button" class="tag cloud-tag" data-tag="beginner" title="Filter by beginner" style="font-size:12.5px">beginner</button>
+        <button type="button" class="tag cloud-tag" data-tag="bot" title="Filter by bot" style="font-size:12.5px">bot</button>
+        <button type="button" class="tag cloud-tag" data-tag="browser" title="Filter by browser" style="font-size:12.5px">browser</button>
+        <button type="button" class="tag cloud-tag" data-tag="cards" title="Filter by cards" style="font-size:12.5px">cards</button>
+        <button type="button" class="tag cloud-tag" data-tag="catalog" title="Filter by catalog" style="font-size:12.5px">catalog</button>
+        <button type="button" class="tag cloud-tag" data-tag="data" title="Filter by data" style="font-size:12.5px">data</button>
+        <button type="button" class="tag cloud-tag" data-tag="history" title="Filter by history" style="font-size:12.5px">history</button>
+        <button type="button" class="tag cloud-tag" data-tag="intel" title="Filter by intel" style="font-size:12.5px">intel</button>
+        <button type="button" class="tag cloud-tag" data-tag="intel-map" title="Filter by intel-map" style="font-size:12.5px">intel-map</button>
+        <button type="button" class="tag cloud-tag" data-tag="maxfield" title="Filter by maxfield" style="font-size:12.5px">maxfield</button>
+        <button type="button" class="tag cloud-tag" data-tag="mu" title="Filter by mu" style="font-size:12.5px">mu</button>
+        <button type="button" class="tag cloud-tag" data-tag="multilingual" title="Filter by multilingual" style="font-size:12.5px">multilingual</button>
+        <button type="button" class="tag cloud-tag" data-tag="planner" title="Filter by planner" style="font-size:12.5px">planner</button>
+        <button type="button" class="tag cloud-tag" data-tag="practice" title="Filter by practice" style="font-size:12.5px">practice</button>
+        <button type="button" class="tag cloud-tag" data-tag="ranking" title="Filter by ranking" style="font-size:12.5px">ranking</button>
+        <button type="button" class="tag cloud-tag" data-tag="shards" title="Filter by shards" style="font-size:12.5px">shards</button>
+        <button type="button" class="tag cloud-tag" data-tag="skill" title="Filter by skill" style="font-size:12.5px">skill</button>
+        <button type="button" class="tag cloud-tag" data-tag="tutorial" title="Filter by tutorial" style="font-size:12.5px">tutorial</button>
+        <button type="button" class="tag cloud-tag" data-tag="verification" title="Filter by verification" style="font-size:12.5px">verification</button>
+        <button type="button" class="tag cloud-tag" data-tag="3d" title="Filter by 3d" style="font-size:11px">3d</button>
+        <button type="button" class="tag cloud-tag" data-tag="ama" title="Filter by ama" style="font-size:11px">ama</button>
+        <button type="button" class="tag cloud-tag" data-tag="anomaly" title="Filter by anomaly" style="font-size:11px">anomaly</button>
+        <button type="button" class="tag cloud-tag" data-tag="ap" title="Filter by ap" style="font-size:11px">ap</button>
+        <button type="button" class="tag cloud-tag" data-tag="api" title="Filter by api" style="font-size:11px">api</button>
+        <button type="button" class="tag cloud-tag" data-tag="biocards" title="Filter by biocards" style="font-size:11px">biocards</button>
+        <button type="button" class="tag cloud-tag" data-tag="calendar" title="Filter by calendar" style="font-size:11px">calendar</button>
+        <button type="button" class="tag cloud-tag" data-tag="china" title="Filter by china" style="font-size:11px">china</button>
+        <button type="button" class="tag cloud-tag" data-tag="collection" title="Filter by collection" style="font-size:11px">collection</button>
+        <button type="button" class="tag cloud-tag" data-tag="comparison" title="Filter by comparison" style="font-size:11px">comparison</button>
+        <button type="button" class="tag cloud-tag" data-tag="cropper" title="Filter by cropper" style="font-size:11px">cropper</button>
+        <button type="button" class="tag cloud-tag" data-tag="customizer" title="Filter by customizer" style="font-size:11px">customizer</button>
+        <button type="button" class="tag cloud-tag" data-tag="dashboard" title="Filter by dashboard" style="font-size:11px">dashboard</button>
+        <button type="button" class="tag cloud-tag" data-tag="decode" title="Filter by decode" style="font-size:11px">decode</button>
+        <button type="button" class="tag cloud-tag" data-tag="design" title="Filter by design" style="font-size:11px">design</button>
+        <button type="button" class="tag cloud-tag" data-tag="dictionary" title="Filter by dictionary" style="font-size:11px">dictionary</button>
+        <button type="button" class="tag cloud-tag" data-tag="directory" title="Filter by directory" style="font-size:11px">directory</button>
+        <button type="button" class="tag cloud-tag" data-tag="encyclopedia" title="Filter by encyclopedia" style="font-size:11px">encyclopedia</button>
+        <button type="button" class="tag cloud-tag" data-tag="fandom" title="Filter by fandom" style="font-size:11px">fandom</button>
+        <button type="button" class="tag cloud-tag" data-tag="first-saturday" title="Filter by first-saturday" style="font-size:11px">first-saturday</button>
+        <button type="button" class="tag cloud-tag" data-tag="fork" title="Filter by fork" style="font-size:11px">fork</button>
+        <button type="button" class="tag cloud-tag" data-tag="forkable" title="Filter by forkable" style="font-size:11px">forkable</button>
+        <button type="button" class="tag cloud-tag" data-tag="game" title="Filter by game" style="font-size:11px">game</button>
+        <button type="button" class="tag cloud-tag" data-tag="gameplay" title="Filter by gameplay" style="font-size:11px">gameplay</button>
+        <button type="button" class="tag cloud-tag" data-tag="generator" title="Filter by generator" style="font-size:11px">generator</button>
+        <button type="button" class="tag cloud-tag" data-tag="globe" title="Filter by globe" style="font-size:11px">globe</button>
+        <button type="button" class="tag cloud-tag" data-tag="guangzhou" title="Filter by guangzhou" style="font-size:11px">guangzhou</button>
+        <button type="button" class="tag cloud-tag" data-tag="heatmap" title="Filter by heatmap" style="font-size:11px">heatmap</button>
+        <button type="button" class="tag cloud-tag" data-tag="hexagon" title="Filter by hexagon" style="font-size:11px">hexagon</button>
+        <button type="button" class="tag cloud-tag" data-tag="i18n" title="Filter by i18n" style="font-size:11px">i18n</button>
+        <button type="button" class="tag cloud-tag" data-tag="index" title="Filter by index" style="font-size:11px">index</button>
+        <button type="button" class="tag cloud-tag" data-tag="input" title="Filter by input" style="font-size:11px">input</button>
+        <button type="button" class="tag cloud-tag" data-tag="ios" title="Filter by ios" style="font-size:11px">ios</button>
+        <button type="button" class="tag cloud-tag" data-tag="leaderboard" title="Filter by leaderboard" style="font-size:11px">leaderboard</button>
+        <button type="button" class="tag cloud-tag" data-tag="library" title="Filter by library" style="font-size:11px">library</button>
+        <button type="button" class="tag cloud-tag" data-tag="local-first" title="Filter by local-first" style="font-size:11px">local-first</button>
+        <button type="button" class="tag cloud-tag" data-tag="mapping" title="Filter by mapping" style="font-size:11px">mapping</button>
+        <button type="button" class="tag cloud-tag" data-tag="medals" title="Filter by medals" style="font-size:11px">medals</button>
+        <button type="button" class="tag cloud-tag" data-tag="media" title="Filter by media" style="font-size:11px">media</button>
+        <button type="button" class="tag cloud-tag" data-tag="merchandise" title="Filter by merchandise" style="font-size:11px">merchandise</button>
+        <button type="button" class="tag cloud-tag" data-tag="multi-field" title="Filter by multi-field" style="font-size:11px">multi-field</button>
+        <button type="button" class="tag cloud-tag" data-tag="offline" title="Filter by offline" style="font-size:11px">offline</button>
+        <button type="button" class="tag cloud-tag" data-tag="open-source" title="Filter by open-source" style="font-size:11px">open-source</button>
+        <button type="button" class="tag cloud-tag" data-tag="overlay" title="Filter by overlay" style="font-size:11px">overlay</button>
+        <button type="button" class="tag cloud-tag" data-tag="planning" title="Filter by planning" style="font-size:11px">planning</button>
+        <button type="button" class="tag cloud-tag" data-tag="predictor" title="Filter by predictor" style="font-size:11px">predictor</button>
+        <button type="button" class="tag cloud-tag" data-tag="privacy" title="Filter by privacy" style="font-size:11px">privacy</button>
+        <button type="button" class="tag cloud-tag" data-tag="progress" title="Filter by progress" style="font-size:11px">progress</button>
+        <button type="button" class="tag cloud-tag" data-tag="puzzle" title="Filter by puzzle" style="font-size:11px">puzzle</button>
+        <button type="button" class="tag cloud-tag" data-tag="qa" title="Filter by qa" style="font-size:11px">qa</button>
+        <button type="button" class="tag cloud-tag" data-tag="recaptcha" title="Filter by recaptcha" style="font-size:11px">recaptcha</button>
+        <button type="button" class="tag cloud-tag" data-tag="s2" title="Filter by s2" style="font-size:11px">s2</button>
+        <button type="button" class="tag cloud-tag" data-tag="season" title="Filter by season" style="font-size:11px">season</button>
+        <button type="button" class="tag cloud-tag" data-tag="shanghai" title="Filter by shanghai" style="font-size:11px">shanghai</button>
+        <button type="button" class="tag cloud-tag" data-tag="simulator" title="Filter by simulator" style="font-size:11px">simulator</button>
+        <button type="button" class="tag cloud-tag" data-tag="strategy" title="Filter by strategy" style="font-size:11px">strategy</button>
+        <button type="button" class="tag cloud-tag" data-tag="swag" title="Filter by swag" style="font-size:11px">swag</button>
+        <button type="button" class="tag cloud-tag" data-tag="terminology" title="Filter by terminology" style="font-size:11px">terminology</button>
+        <button type="button" class="tag cloud-tag" data-tag="timeline" title="Filter by timeline" style="font-size:11px">timeline</button>
+        <button type="button" class="tag cloud-tag" data-tag="tokens" title="Filter by tokens" style="font-size:11px">tokens</button>
+        <button type="button" class="tag cloud-tag" data-tag="tracking" title="Filter by tracking" style="font-size:11px">tracking</button>
+        <button type="button" class="tag cloud-tag" data-tag="utilities" title="Filter by utilities" style="font-size:11px">utilities</button>
+        <button type="button" class="tag cloud-tag" data-tag="wordle" title="Filter by wordle" style="font-size:11px">wordle</button>
+        </div>
       </div>
       <p id="view-sub" data-en="53 curated projects across 15 categories." data-zh="共 53 个项目，15 个分类。">53 curated projects across 15 categories.</p>
     </div>
@@ -211,7 +328,7 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
     <section class="category" id="resources-tutorials">
   <div class="category-head"><h2 data-en="Resources &amp; Tutorials" data-zh="资料与教程">Resources &amp; Tutorials</h2><span class="count">8</span></div>
   <div class="cards">
-<article class="card" data-search="ingress.tools a collection of ingress tools and guides: passcode decoding, key farming and link range calculators, field plans, fielding techniques and anomaly dates. ingress 工具与指南集合：密文解码、钥匙收集与连线距离计算器、布场方案、连线技巧与异常活动日期。 resources tools calculator guides">
+<article class="card" data-search="ingress.tools a collection of ingress tools and guides: passcode decoding, key farming and link range calculators, field plans, fielding techniques and anomaly dates. ingress 工具与指南集合：密文解码、钥匙收集与连线距离计算器、布场方案、连线技巧与异常活动日期。 resources tool calculator guide">
   <img class="card-img" src="assets/ingress-tools.png" alt="Ingress.Tools" loading="lazy">
   <div class="card-body">
     <div class="card-head">
@@ -219,7 +336,7 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
     </div>
     <div class="card-links"><a href="https://ingress.tools/" target="_blank" rel="noopener"><span data-en="Website" data-zh="网站">Website</span> ↗</a></div>
     <p class="card-desc" data-en="A collection of Ingress tools and guides: passcode decoding, key farming and link range calculators, field plans, fielding techniques and anomaly dates." data-zh="Ingress 工具与指南集合：密文解码、钥匙收集与连线距离计算器、布场方案、连线技巧与异常活动日期。">A collection of Ingress tools and guides: passcode decoding, key farming and link range calculators, field plans, fielding techniques and anomaly dates.</p>
-    <div class="card-tags"><button type="button" class="tag" data-tag="resources" title="Filter by resources">resources</button><button type="button" class="tag" data-tag="tools" title="Filter by tools">tools</button><button type="button" class="tag" data-tag="calculator" title="Filter by calculator">calculator</button><button type="button" class="tag" data-tag="guides" title="Filter by guides">guides</button></div>
+    <div class="card-tags"><button type="button" class="tag" data-tag="resources" title="Filter by resources">resources</button><button type="button" class="tag" data-tag="tool" title="Filter by tool">tool</button><button type="button" class="tag" data-tag="calculator" title="Filter by calculator">calculator</button><button type="button" class="tag" data-tag="guide" title="Filter by guide">guide</button></div>
   </div>
 </article>
 <article class="card" data-search="ingress plus a comprehensive collection of ingress resources, badges, media, and tools. ingress 资源、徽章、媒体与工具的综合性集合。 resources badges media community">
@@ -317,7 +434,7 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
     <div class="card-meta"><span data-en="commit 2026-12-12" data-zh="最新提交 2026-12-12">commit 2026-12-12</span></div>
   </div>
 </article>
-<article class="card" data-search="softspot ingress a collection of ingress tools and utilities hosted by softspot, including mission banner cropping and other agent resources. softspot 提供的 ingress 工具合集，包括任务拼图裁切等特工资源。 intel tools utilities resources">
+<article class="card" data-search="softspot ingress a collection of ingress tools and utilities hosted by softspot, including mission banner cropping and other agent resources. softspot 提供的 ingress 工具合集，包括任务拼图裁切等特工资源。 intel tool utilities resources">
   <img class="card-img" src="assets/softspot.ico" alt="Softspot Ingress" loading="lazy">
   <div class="card-body">
     <div class="card-head">
@@ -325,7 +442,7 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
     </div>
     <div class="card-links"><a href="https://softspot.nl/ingress/" target="_blank" rel="noopener"><span data-en="Website" data-zh="网站">Website</span> ↗</a></div>
     <p class="card-desc" data-en="A collection of Ingress tools and utilities hosted by Softspot, including mission banner cropping and other agent resources." data-zh="Softspot 提供的 Ingress 工具合集，包括任务拼图裁切等特工资源。">A collection of Ingress tools and utilities hosted by Softspot, including mission banner cropping and other agent resources.</p>
-    <div class="card-tags"><button type="button" class="tag" data-tag="intel" title="Filter by intel">intel</button><button type="button" class="tag" data-tag="tools" title="Filter by tools">tools</button><button type="button" class="tag" data-tag="utilities" title="Filter by utilities">utilities</button><button type="button" class="tag" data-tag="resources" title="Filter by resources">resources</button></div>
+    <div class="card-tags"><button type="button" class="tag" data-tag="intel" title="Filter by intel">intel</button><button type="button" class="tag" data-tag="tool" title="Filter by tool">tool</button><button type="button" class="tag" data-tag="utilities" title="Filter by utilities">utilities</button><button type="button" class="tag" data-tag="resources" title="Filter by resources">resources</button></div>
   </div>
 </article>
 <article class="card" data-search="iitc next a third-party android app for iitc (ingress intel total conversion), providing an intel map client for mobile devices. iitc（ingress intel total conversion）的第三方安卓应用，在移动设备上提供情报地图客户端。 iitc intel-map browser plugin">
@@ -417,7 +534,7 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
     <div class="card-tags"><button type="button" class="tag" data-tag="ranking" title="Filter by ranking">ranking</button><button type="button" class="tag" data-tag="leaderboard" title="Filter by leaderboard">leaderboard</button><button type="button" class="tag" data-tag="stats" title="Filter by stats">stats</button></div>
   </div>
 </article>
-<article class="card" data-search="ingress agent ranking a public, live ranking of ingress agents, comparing stats exports across construction, destruction, exploration, hacking, and links and fields. 公开的 ingress 特工数据实时排行，按建造、摧毁、探索、入侵、连线与控制区域五个维度对比 ap 等统计指标。 ranking statistics comparison agent-stats">
+<article class="card" data-search="ingress agent ranking a public, live ranking of ingress agents, comparing stats exports across construction, destruction, exploration, hacking, and links and fields. 公开的 ingress 特工数据实时排行，按建造、摧毁、探索、入侵、连线与控制区域五个维度对比 ap 等统计指标。 ranking stats comparison">
   <img class="card-img" src="assets/ingress-ranking.png" alt="Ingress Agent Ranking" loading="lazy">
   <div class="card-body">
     <div class="card-head">
@@ -425,7 +542,7 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
     </div>
     <div class="card-links"><a href="https://www.luizcasara.com/ingress/ranking" target="_blank" rel="noopener"><span data-en="Website" data-zh="网站">Website</span> ↗</a></div>
     <p class="card-desc" data-en="A public, live ranking of Ingress agents, comparing stats exports across construction, destruction, exploration, hacking, and links and fields." data-zh="公开的 Ingress 特工数据实时排行，按建造、摧毁、探索、入侵、连线与控制区域五个维度对比 AP 等统计指标。">A public, live ranking of Ingress agents, comparing stats exports across construction, destruction, exploration, hacking, and links and fields.</p>
-    <div class="card-tags"><button type="button" class="tag" data-tag="ranking" title="Filter by ranking">ranking</button><button type="button" class="tag" data-tag="statistics" title="Filter by statistics">statistics</button><button type="button" class="tag" data-tag="comparison" title="Filter by comparison">comparison</button><button type="button" class="tag" data-tag="agent-stats" title="Filter by agent-stats">agent-stats</button></div>
+    <div class="card-tags"><button type="button" class="tag" data-tag="ranking" title="Filter by ranking">ranking</button><button type="button" class="tag" data-tag="stats" title="Filter by stats">stats</button><button type="button" class="tag" data-tag="comparison" title="Filter by comparison">comparison</button></div>
   </div>
 </article>
 <article class="card" data-search="agent stats a tool that gives ingress agents an overview of their in-game statistics and progress. 为 ingress 特工提供游戏统计与成长概览的工具。 stats profile progress">
@@ -464,7 +581,7 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
     <div class="card-meta"><span data-en="commit 2026-08-07" data-zh="最新提交 2026-08-07">commit 2026-08-07</span></div>
   </div>
 </article>
-<article class="card" data-search="ingress skills graph a hexagonal ingress skills graph generator — paste your agent profile or customize the axes, then export a transparent high-resolution png. ingress 六边形技能图生成器——粘贴特工资料或自定义轴，导出透明高清 png。 skills hexagon generator visualization profile">
+<article class="card" data-search="ingress skills graph a hexagonal ingress skills graph generator — paste your agent profile or customize the axes, then export a transparent high-resolution png. ingress 六边形技能图生成器——粘贴特工资料或自定义轴，导出透明高清 png。 skill hexagon generator visualization profile">
   <img class="card-img" src="assets/ingress-skills-graph.svg" alt="Ingress Skills Graph" loading="lazy">
   <div class="card-body">
     <div class="card-head">
@@ -473,7 +590,7 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
     </div>
     <div class="card-links"><a href="https://cantonres.com/ingress-skills-graph/" target="_blank" rel="noopener"><span data-en="Website" data-zh="网站">Website</span> ↗</a></div>
     <p class="card-desc" data-en="A hexagonal Ingress skills graph generator — paste your agent profile or customize the axes, then export a transparent high-resolution PNG." data-zh="Ingress 六边形技能图生成器——粘贴特工资料或自定义轴，导出透明高清 PNG。">A hexagonal Ingress skills graph generator — paste your agent profile or customize the axes, then export a transparent high-resolution PNG.</p>
-    <div class="card-tags"><button type="button" class="tag" data-tag="skills" title="Filter by skills">skills</button><button type="button" class="tag" data-tag="hexagon" title="Filter by hexagon">hexagon</button><button type="button" class="tag" data-tag="generator" title="Filter by generator">generator</button><button type="button" class="tag" data-tag="visualization" title="Filter by visualization">visualization</button><button type="button" class="tag" data-tag="profile" title="Filter by profile">profile</button></div>
+    <div class="card-tags"><button type="button" class="tag" data-tag="skill" title="Filter by skill">skill</button><button type="button" class="tag" data-tag="hexagon" title="Filter by hexagon">hexagon</button><button type="button" class="tag" data-tag="generator" title="Filter by generator">generator</button><button type="button" class="tag" data-tag="visualization" title="Filter by visualization">visualization</button><button type="button" class="tag" data-tag="profile" title="Filter by profile">profile</button></div>
   </div>
 </article>
 <article class="card" data-search="ingress agent profile studio a 100% offline ingress agent profile customizer supporting ingress prime and scanner redacted, with editable medals, missions, 3d avatars and all 13 stat categories. 完全离线的 ingress 特工档案定制器，支持 ingress prime 与 scanner redacted，可编辑勋章、任务、3d 头像及全部 13 类数据。 profile stats customizer offline">
@@ -542,7 +659,7 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
     <div class="card-meta"><span data-en="commit 2026-11-10" data-zh="最新提交 2026-11-10">commit 2026-11-10</span></div>
   </div>
 </article>
-<article class="card" data-search="ingress banner atlas a searchable, filterable map and statistics view of ingress banner missions. 可检索、可筛选的 ingress 拼图任务地图与统计视图。 banners missions map statistics">
+<article class="card" data-search="ingress banner atlas a searchable, filterable map and statistics view of ingress banner missions. 可检索、可筛选的 ingress 拼图任务地图与统计视图。 banners missions map stats">
   <img class="card-img" src="assets/banner-atlas.png" alt="Ingress Banner Atlas" loading="lazy">
   <div class="card-body">
     <div class="card-head">
@@ -551,7 +668,7 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
     </div>
     <div class="card-links"><a href="https://github.com/cantonres/ingress-banner-atlas" target="_blank" rel="noopener"><span data-en="GitHub" data-zh="GitHub">GitHub</span> ↗</a></div>
     <p class="card-desc" data-en="A searchable, filterable map and statistics view of Ingress banner missions." data-zh="可检索、可筛选的 Ingress 拼图任务地图与统计视图。">A searchable, filterable map and statistics view of Ingress banner missions.</p>
-    <div class="card-tags"><button type="button" class="tag" data-tag="banners" title="Filter by banners">banners</button><button type="button" class="tag" data-tag="missions" title="Filter by missions">missions</button><button type="button" class="tag" data-tag="map" title="Filter by map">map</button><button type="button" class="tag" data-tag="statistics" title="Filter by statistics">statistics</button></div>
+    <div class="card-tags"><button type="button" class="tag" data-tag="banners" title="Filter by banners">banners</button><button type="button" class="tag" data-tag="missions" title="Filter by missions">missions</button><button type="button" class="tag" data-tag="map" title="Filter by map">map</button><button type="button" class="tag" data-tag="stats" title="Filter by stats">stats</button></div>
     <div class="card-meta"><span data-en="commit 2026-11-12" data-zh="最新提交 2026-11-12">commit 2026-11-12</span></div>
   </div>
 </article>
@@ -594,7 +711,7 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
 <section class="category" id="events-mission-day">
   <div class="category-head"><h2 data-en="Events: Mission Day" data-zh="活动：任务日">Events: Mission Day</h2><span class="count">5</span></div>
   <div class="cards">
-<article class="card" data-search="md atlas an explorer for ingress mission days with a map, archive, and calendar views. ingress mission day 探索工具，提供地图、档案与日历视图。 missions mission-days map calendar">
+<article class="card" data-search="md atlas an explorer for ingress mission days with a map, archive, and calendar views. ingress mission day 探索工具，提供地图、档案与日历视图。 missions mission-day map calendar">
   <img class="card-img" src="assets/md-atlas.svg" alt="MD Atlas" loading="lazy">
   <div class="card-body">
     <div class="card-head">
@@ -602,7 +719,7 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
     </div>
     <div class="card-links"><a href="https://md-atlas.reiinoki.dpdns.org/" target="_blank" rel="noopener"><span data-en="Website" data-zh="网站">Website</span> ↗</a></div>
     <p class="card-desc" data-en="An explorer for Ingress Mission Days with a map, archive, and calendar views." data-zh="Ingress Mission Day 探索工具，提供地图、档案与日历视图。">An explorer for Ingress Mission Days with a map, archive, and calendar views.</p>
-    <div class="card-tags"><button type="button" class="tag" data-tag="missions" title="Filter by missions">missions</button><button type="button" class="tag" data-tag="mission-days" title="Filter by mission-days">mission-days</button><button type="button" class="tag" data-tag="map" title="Filter by map">map</button><button type="button" class="tag" data-tag="calendar" title="Filter by calendar">calendar</button></div>
+    <div class="card-tags"><button type="button" class="tag" data-tag="missions" title="Filter by missions">missions</button><button type="button" class="tag" data-tag="mission-day" title="Filter by mission-day">mission-day</button><button type="button" class="tag" data-tag="map" title="Filter by map">map</button><button type="button" class="tag" data-tag="calendar" title="Filter by calendar">calendar</button></div>
     <div class="card-meta"><span data-en="commit 2026-12-07" data-zh="最新提交 2026-12-07">commit 2026-12-07</span></div>
   </div>
 </article>
@@ -683,7 +800,7 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
 <section class="category" id="events-shard-event">
   <div class="category-head"><h2 data-en="Events: Shard Event" data-zh="活动：碎片战">Events: Shard Event</h2><span class="count">2</span></div>
   <div class="cards">
-<article class="card" data-search="ingress shards map an interactive leaflet map of ingress shard events, tracking shard movements, links, scores, and site statistics across seasons. 交互式碎片事件地图，追踪各赛季碎片的移动、连线、得分与站点统计。 shards map events statistics">
+<article class="card" data-search="ingress shards map an interactive leaflet map of ingress shard events, tracking shard movements, links, scores, and site statistics across seasons. 交互式碎片事件地图，追踪各赛季碎片的移动、连线、得分与站点统计。 shards map events stats">
   <img class="card-img" src="assets/ingress-shards.png" alt="Ingress Shards Map" loading="lazy">
   <div class="card-body">
     <div class="card-head">
@@ -691,7 +808,7 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
     </div>
     <div class="card-links"><a href="https://ingress-shards.github.io/" target="_blank" rel="noopener"><span data-en="Website" data-zh="网站">Website</span> ↗</a><a href="https://github.com/ingress-shards/ingress-shards.github.io" target="_blank" rel="noopener"><span data-en="GitHub" data-zh="GitHub">GitHub</span> ↗</a></div>
     <p class="card-desc" data-en="An interactive Leaflet map of Ingress shard events, tracking shard movements, links, scores, and site statistics across seasons." data-zh="交互式碎片事件地图，追踪各赛季碎片的移动、连线、得分与站点统计。">An interactive Leaflet map of Ingress shard events, tracking shard movements, links, scores, and site statistics across seasons.</p>
-    <div class="card-tags"><button type="button" class="tag" data-tag="shards" title="Filter by shards">shards</button><button type="button" class="tag" data-tag="map" title="Filter by map">map</button><button type="button" class="tag" data-tag="events" title="Filter by events">events</button><button type="button" class="tag" data-tag="statistics" title="Filter by statistics">statistics</button></div>
+    <div class="card-tags"><button type="button" class="tag" data-tag="shards" title="Filter by shards">shards</button><button type="button" class="tag" data-tag="map" title="Filter by map">map</button><button type="button" class="tag" data-tag="events" title="Filter by events">events</button><button type="button" class="tag" data-tag="stats" title="Filter by stats">stats</button></div>
     <div class="card-meta"><span data-en="commit 2026-12-07" data-zh="最新提交 2026-12-07">commit 2026-12-07</span></div>
   </div>
 </article>
@@ -751,7 +868,7 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
     <div class="card-tags"><button type="button" class="tag" data-tag="glyph" title="Filter by glyph">glyph</button><button type="button" class="tag" data-tag="reference" title="Filter by reference">reference</button><button type="button" class="tag" data-tag="dictionary" title="Filter by dictionary">dictionary</button></div>
   </div>
 </article>
-<article class="card" data-search="dynamic glyph an ios tool that reads item panels after each ingress hack, counts gear received, and keeps hack statistics. ios 工具，在每次入侵后读取物品面板、统计获得的物资并保留入侵记录。 glyph ios statistics tool">
+<article class="card" data-search="dynamic glyph an ios tool that reads item panels after each ingress hack, counts gear received, and keeps hack statistics. ios 工具，在每次入侵后读取物品面板、统计获得的物资并保留入侵记录。 glyph ios stats tool">
   <img class="card-img" src="assets/dynamic-glyph.png" alt="Dynamic Glyph" loading="lazy">
   <div class="card-body">
     <div class="card-head">
@@ -759,7 +876,7 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
     </div>
     <div class="card-links"><a href="https://glyph.szres.org/" target="_blank" rel="noopener"><span data-en="Website" data-zh="网站">Website</span> ↗</a><a href="https://github.com/ChestnutLUO/Dynamic-Glyph" target="_blank" rel="noopener"><span data-en="GitHub" data-zh="GitHub">GitHub</span> ↗</a></div>
     <p class="card-desc" data-en="An iOS tool that reads item panels after each Ingress hack, counts gear received, and keeps hack statistics." data-zh="iOS 工具，在每次入侵后读取物品面板、统计获得的物资并保留入侵记录。">An iOS tool that reads item panels after each Ingress hack, counts gear received, and keeps hack statistics.</p>
-    <div class="card-tags"><button type="button" class="tag" data-tag="glyph" title="Filter by glyph">glyph</button><button type="button" class="tag" data-tag="ios" title="Filter by ios">ios</button><button type="button" class="tag" data-tag="statistics" title="Filter by statistics">statistics</button><button type="button" class="tag" data-tag="tool" title="Filter by tool">tool</button></div>
+    <div class="card-tags"><button type="button" class="tag" data-tag="glyph" title="Filter by glyph">glyph</button><button type="button" class="tag" data-tag="ios" title="Filter by ios">ios</button><button type="button" class="tag" data-tag="stats" title="Filter by stats">stats</button><button type="button" class="tag" data-tag="tool" title="Filter by tool">tool</button></div>
     <div class="card-meta"><span data-en="commit 2026-11-16" data-zh="最新提交 2026-11-16">commit 2026-11-16</span></div>
   </div>
 </article>
@@ -1005,8 +1122,25 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
       input.value = terms.join(' ');
       syncTags();
       filter();
+      // A header cloud tag should reveal the filtered projects, not the map view.
+      if(tag.classList.contains('cloud-tag') && typeof setView === 'function') setView('projects', true);
     });
   });
+
+  // Shuffle the header tag cloud on every page load so long-tail tags can surface.
+  // Font size (set at build time from frequency) is unaffected by the shuffle.
+  (function(){
+    var cloud = document.getElementById('tag-cloud');
+    if(!cloud || cloud.children.length < 2) return;
+    var items = Array.prototype.slice.call(cloud.children);
+    for(var i = items.length - 1; i > 0; i--){
+      var j = Math.floor(Math.random() * (i + 1));
+      var tmp = items[i]; items[i] = items[j]; items[j] = tmp;
+    }
+    var frag = document.createDocumentFragment();
+    items.forEach(function(el){ frag.appendChild(el); });
+    cloud.appendChild(frag);
+  })();
 
   window.addEventListener('hashchange', function(){
     var params = parseHash();

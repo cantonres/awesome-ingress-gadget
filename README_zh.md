@@ -35,7 +35,7 @@ _8 个项目_
 
 Ingress 工具与指南集合：密文解码、钥匙收集与连线距离计算器、布场方案、连线技巧与异常活动日期。
 
-**标签:** `resources` · `tools` · `calculator` · `guides`
+**标签:** `resources` · `tool` · `calculator` · `guide`
 
 **链接:** [网站](https://ingress.tools/)
 
@@ -122,7 +122,7 @@ Ingress Intel Total Conversion——扩展 Ingress 情报地图的浏览器插�
 
 Softspot 提供的 Ingress 工具合集，包括任务拼图裁切等特工资源。
 
-**标签:** `intel` · `tools` · `utilities` · `resources`
+**标签:** `intel` · `tool` · `utilities` · `resources`
 
 **链接:** [网站](https://softspot.nl/ingress/)
 
@@ -204,7 +204,7 @@ _7 个项目_
 
 公开的 Ingress 特工数据实时排行，按建造、摧毁、探索、入侵、连线与控制区域五个维度对比 AP 等统计指标。
 
-**标签:** `ranking` · `statistics` · `comparison` · `agent-stats`
+**标签:** `ranking` · `stats` · `comparison`
 
 **链接:** [网站](https://www.luizcasara.com/ingress/ranking)
 
@@ -242,7 +242,7 @@ _7 个项目_
 
 Ingress 六边形技能图生成器——粘贴特工资料或自定义轴，导出透明高清 PNG。
 
-**标签:** `skills` · `hexagon` · `generator` · `visualization` · `profile`
+**标签:** `skill` · `hexagon` · `generator` · `visualization` · `profile`
 
 **链接:** [网站](https://cantonres.com/ingress-skills-graph/)
 
@@ -305,7 +305,7 @@ _5 个项目_
 
 可检索、可筛选的 Ingress 拼图任务地图与统计视图。
 
-**标签:** `banners` · `missions` · `map` · `statistics`
+**标签:** `banners` · `missions` · `map` · `stats`
 
 **链接:** [GitHub](https://github.com/cantonres/ingress-banner-atlas)
 
@@ -347,7 +347,7 @@ _5 个项目_
 
 Ingress Mission Day 探索工具，提供地图、档案与日历视图。
 
-**标签:** `missions` · `mission-days` · `map` · `calendar`
+**标签:** `missions` · `mission-day` · `map` · `calendar`
 
 **链接:** [网站](https://md-atlas.reiinoki.dpdns.org/)
 
@@ -420,7 +420,7 @@ _2 个项目_
 
 交互式碎片事件地图，追踪各赛季碎片的移动、连线、得分与站点统计。
 
-**标签:** `shards` · `map` · `events` · `statistics`
+**标签:** `shards` · `map` · `events` · `stats`
 
 **链接:** [网站](https://ingress-shards.github.io/) · [GitHub](https://github.com/ingress-shards/ingress-shards.github.io)
 
@@ -476,7 +476,7 @@ Ingress 图纹（Glyph）的 JavaScript 库与工具，提供输入板与图纹�
 
 iOS 工具，在每次入侵后读取物品面板、统计获得的物资并保留入侵记录。
 
-**标签:** `glyph` · `ios` · `statistics` · `tool`
+**标签:** `glyph` · `ios` · `stats` · `tool`
 
 **链接:** [网站](https://glyph.szres.org/) · [GitHub](https://github.com/ChestnutLUO/Dynamic-Glyph)
 
@@ -605,10 +605,16 @@ Ingress AMA 问答存档，收录 41 场活动、2910 个问题，可按活动�
 
 ### 新增
 
+- **RSS Feed**（`feed.xml`）：每个项目一条，发布时间取该项目首次提交的 commit 时间（换算为 UTC），按时间倒序。页面支持阅读器自动发现，侧栏提供链接。
+- **顶栏标签云**：位于视图标签右侧、靠右对齐，字号按频次缩放，每次刷新随机排序，点击复用现有标签过滤。
 - **Ingress Agent Profile Studio** —— 离线特工档案定制器，可编辑勋章、任务与各项数据。加入 *个人数据*。
 - **Ingress MU Calculator** 与 **Ingress MU Heatmap** —— 控制场 MU 计算器（含 API）与全球 S2 单元 MU 密度地图。加入 *多重*。
 - **Glyple** —— 类似 Wordle 的 Ingress 图纹猜谜游戏。加入 *画图*。
 - **Ingress Intel Globe** —— 把已加载的 Intel/IITC 实体渲染到 3D 地球仪的书签工具。加入 *Intel*。
+
+### 变更
+
+- **合并重复标签**：`mission-days`、`guides`、`tools`、`skills`、`statistics`、`agent-stats` 统一为 `mission-day`、`guide`、`tool`、`skill`、`stats`。
 
 ## [2026-12-14]
 

@@ -1,0 +1,381 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Awesome Ingress Gadget</title>
+    <link>https://cantonres.com/awesome-ingress-gadget/</link>
+    <description>A curated collection of gadgets, tools, and resources for the Ingress community.</description>
+    <language>en</language>
+    <atom:link href="https://cantonres.com/awesome-ingress-gadget/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Glyple — Glyphs</title>
+      <link>https://reirei0000.github.io/glyple/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#glyple</guid>
+      <pubDate>Tue, 15 Dec 2026 02:02:45 GMT</pubDate>
+      <description>A Wordle-like Ingress glyph game where you guess the glyph sequence in a few attempts.</description>
+    </item>
+    <item>
+      <title>Ingress Intel Globe — Intel</title>
+      <link>https://reirei0000.github.io/intel-globe/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-intel-globe</guid>
+      <pubDate>Tue, 15 Dec 2026 02:02:45 GMT</pubDate>
+      <description>A bookmarklet that renders loaded Intel Map or IITC portals, links and fields on a 3D Mapbox globe with great-circle geodesics.</description>
+    </item>
+    <item>
+      <title>Ingress MU Calculator — Multi-field</title>
+      <link>https://mu.investigatexm.com/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-mu-calculator</guid>
+      <pubDate>Tue, 15 Dec 2026 02:02:45 GMT</pubDate>
+      <description>A calculator that computes the Mind Units of a control field from three portal coordinates, with a public API for the same calculation.</description>
+    </item>
+    <item>
+      <title>Ingress MU Heatmap — Multi-field</title>
+      <link>https://reirei0000.github.io/ingress-mu-heatmap/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-mu-heatmap</guid>
+      <pubDate>Tue, 15 Dec 2026 02:02:45 GMT</pubDate>
+      <description>An interactive global S2-cell MU density heatmap built from population data, with a control-field cell calculator for estimating field value.</description>
+    </item>
+    <item>
+      <title>Ingress Agent Profile Studio — Personal Data</title>
+      <link>https://profile.niantic.club/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-agent-profile-studio</guid>
+      <pubDate>Tue, 15 Dec 2026 00:34:37 GMT</pubDate>
+      <description>A 100% offline Ingress agent profile customizer supporting Ingress Prime and Scanner REDACTED, with editable medals, missions, 3D avatars and all 13 stat categories.</description>
+    </item>
+    <item>
+      <title>Shanghai Mission Day 2026 Guide — Events: Mission Day</title>
+      <link>https://shanghai-md2026-guide.app.workbuddy.host/?sharecode=MEBXKP6X2B</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#shanghai-mission-day-2026-guide</guid>
+      <pubDate>Sun, 13 Dec 2026 02:06:36 GMT</pubDate>
+      <description>Route guide for Shanghai Mission Day 2026: six missions along the former residences from Jiaotong University to Jing&apos;an Temple, with an interactive map, transit notes and a night-route option.</description>
+    </item>
+    <item>
+      <title>Glyph Predictor — Glyphs</title>
+      <link>https://play.google.com/store/apps/details?id=com.chibatching.glyphpredictor</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#glyph-predictor</guid>
+      <pubDate>Sat, 12 Dec 2026 11:07:26 GMT</pubDate>
+      <description>An Android app that predicts the rest of an Ingress glyph sequence from the glyphs you have entered so far, for practising the glyph mini-game.</description>
+    </item>
+    <item>
+      <title>ING-reCAPTCHA — Bots &amp; Automation</title>
+      <link>https://github.com/szres/ING-reCAPTCHA</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ing-recaptcha</guid>
+      <pubDate>Sat, 12 Dec 2026 11:07:26 GMT</pubDate>
+      <description>A Telegram bot for Ingress groups that verifies new members with an image challenge before granting them permission to speak.</description>
+    </item>
+    <item>
+      <title>Ingress.Tools — Resources &amp; Tutorials</title>
+      <link>https://ingress.tools/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-tools</guid>
+      <pubDate>Fri, 11 Dec 2026 15:30:43 GMT</pubDate>
+      <description>A collection of Ingress tools and guides: passcode decoding, key farming and link range calculators, field plans, fielding techniques and anomaly dates.</description>
+    </item>
+    <item>
+      <title>Maxfield Link Overlay — Multi-field</title>
+      <link>https://github.com/XClear0/Maxfield-Link-Overlay/releases</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#maxfield-link-overlay</guid>
+      <pubDate>Fri, 11 Dec 2026 15:30:43 GMT</pubDate>
+      <description>An Android overlay app that imports Maxfield plans and shows the current link&apos;s endpoints, assigned agent and remaining keys on top of other apps.</description>
+    </item>
+    <item>
+      <title>Ingress Maxfield — Multi-field</title>
+      <link>https://www.ingress-maxfield.com/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-maxfield</guid>
+      <pubDate>Fri, 11 Dec 2026 12:06:23 GMT</pubDate>
+      <description>A linking and fielding strategy generator: for a set of portals and cooperating agents it approximates the best link order, maximizing AP while minimizing keys per portal and the walking.</description>
+    </item>
+    <item>
+      <title>Ingress Swag Badges — Badges &amp; Achievements</title>
+      <link>https://www.ingress-swag.com/badges/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-swag-badges</guid>
+      <pubDate>Fri, 11 Dec 2026 12:06:23 GMT</pubDate>
+      <description>A catalog of Ingress biocards with the badge picture unlocked by each passcode, grouped by character and by anomaly.</description>
+    </item>
+    <item>
+      <title>Ingress AMA Archive — Archives</title>
+      <link>https://ingressama.com/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-ama-archive</guid>
+      <pubDate>Fri, 11 Dec 2026 11:47:22 GMT</pubDate>
+      <description>An archive of 41 Ingress AMAs with 2,910 questions, searchable by event.</description>
+    </item>
+    <item>
+      <title>Ingress Decode Skill — Puzzles</title>
+      <link>https://github.com/ReiiNoki/ingress-decode-skill</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-decode-skill</guid>
+      <pubDate>Fri, 11 Dec 2026 11:47:22 GMT</pubDate>
+      <description>A skill and reference for decoding Ingress glyph and puzzle challenges, with a beginner decode guide.</description>
+    </item>
+    <item>
+      <title>Mission Day China Archive — Archives</title>
+      <link>https://17173mdc.archive.othing.xyz/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#mission-day-china-archive</guid>
+      <pubDate>Fri, 11 Dec 2026 11:47:22 GMT</pubDate>
+      <description>An archived collection of Ingress Mission Day events in China, preserving event pages and mission data.</description>
+    </item>
+    <item>
+      <title>IITC Next — Intel</title>
+      <link>https://iitcnext.homans.world/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#iitc-next</guid>
+      <pubDate>Thu, 10 Dec 2026 03:23:47 GMT</pubDate>
+      <description>A third-party Android app for IITC (Ingress Intel Total Conversion), providing an intel map client for mobile devices.</description>
+    </item>
+    <item>
+      <title>Ingress Game — Resources &amp; Tutorials</title>
+      <link>https://ingressgame.com/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-game</guid>
+      <pubDate>Thu, 10 Dec 2026 03:23:47 GMT</pubDate>
+      <description>A community guide to how to play Ingress — capturing portals, building control fields, and joining the Resistance — for Android and iOS.</description>
+    </item>
+    <item>
+      <title>Ingress Guide — Resources &amp; Tutorials</title>
+      <link>https://ingress.guide/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-guide</guid>
+      <pubDate>Thu, 10 Dec 2026 03:23:47 GMT</pubDate>
+      <description>A multilingual beginner-to-advanced guide to playing Ingress.</description>
+    </item>
+    <item>
+      <title>Ingress Skills Graph — Personal Data</title>
+      <link>https://cantonres.com/ingress-skills-graph/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-skills-graph</guid>
+      <pubDate>Thu, 10 Dec 2026 03:23:47 GMT</pubDate>
+      <description>A hexagonal Ingress skills graph generator — paste your agent profile or customize the axes, then export a transparent high-resolution PNG.</description>
+    </item>
+    <item>
+      <title>Smurfling.Guide — Resources &amp; Tutorials</title>
+      <link>https://smurfling.guide/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#smurfling-guide</guid>
+      <pubDate>Thu, 10 Dec 2026 03:23:47 GMT</pubDate>
+      <description>An encyclopedia-style Ingress guide covering the scanner, hacking, links, fields, equipment, and terminology, in English and Spanish.</description>
+    </item>
+    <item>
+      <title>Softspot Ingress — Intel</title>
+      <link>https://softspot.nl/ingress/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#softspot-ingress</guid>
+      <pubDate>Thu, 10 Dec 2026 03:23:47 GMT</pubDate>
+      <description>A collection of Ingress tools and utilities hosted by Softspot, including mission banner cropping and other agent resources.</description>
+    </item>
+    <item>
+      <title>Agent Stats — Personal Data</title>
+      <link>https://www.agent-stats.com/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#agent-stats</guid>
+      <pubDate>Thu, 10 Dec 2026 00:43:19 GMT</pubDate>
+      <description>A tool that gives Ingress agents an overview of their in-game statistics and progress.</description>
+    </item>
+    <item>
+      <title>AgentRank — Personal Data</title>
+      <link>https://agentrank.cradlelabs.com/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#agentrank</guid>
+      <pubDate>Thu, 10 Dec 2026 00:43:19 GMT</pubDate>
+      <description>An unofficial community leaderboard for competitive Ingress agents, with stats upload and global rankings.</description>
+    </item>
+    <item>
+      <title>Dynamic Glyph — Glyphs</title>
+      <link>https://glyph.szres.org/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#dynamic-glyph</guid>
+      <pubDate>Thu, 10 Dec 2026 00:43:19 GMT</pubDate>
+      <description>An iOS tool that reads item panels after each Ingress hack, counts gear received, and keeps hack statistics.</description>
+    </item>
+    <item>
+      <title>Guangzhou Mission Day 2026 — Events: Mission Day</title>
+      <link>https://gzmd.boki.one/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#guangzhou-mission-day-2026</guid>
+      <pubDate>Thu, 10 Dec 2026 00:43:19 GMT</pubDate>
+      <description>Guide for Guangzhou Mission Day 2026: 24 missions, interactive map, food and transit info.</description>
+    </item>
+    <item>
+      <title>IITC (Community Edition) — Intel</title>
+      <link>https://iitc.app/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#iitc-community-edition</guid>
+      <pubDate>Thu, 10 Dec 2026 00:43:19 GMT</pubDate>
+      <description>Ingress Intel Total Conversion — a browser add-on that extends the Ingress intel map with new features, maintained by the community.</description>
+    </item>
+    <item>
+      <title>Ingress Agent Ranking — Personal Data</title>
+      <link>https://www.luizcasara.com/ingress/ranking</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-agent-ranking</guid>
+      <pubDate>Thu, 10 Dec 2026 00:43:19 GMT</pubDate>
+      <description>A public, live ranking of Ingress agents, comparing stats exports across construction, destruction, exploration, hacking, and links and fields.</description>
+    </item>
+    <item>
+      <title>Ingress Anomaly Stats — Events: Anomaly</title>
+      <link>https://linktr.ee/ingressanomalystats</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-anomaly-stats</guid>
+      <pubDate>Thu, 10 Dec 2026 00:43:19 GMT</pubDate>
+      <description>An archive of Ingress anomalies, with a companion timeline page.</description>
+    </item>
+    <item>
+      <title>Ingress AP Round — Personal Data</title>
+      <link>https://nigh.github.io/ingress-ap-round/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-ap-round</guid>
+      <pubDate>Thu, 10 Dec 2026 00:43:19 GMT</pubDate>
+      <description>A planner that calculates which in-game actions hit an exact AP target for a farm session.</description>
+    </item>
+    <item>
+      <title>Ingress Glyph Tools — Glyphs</title>
+      <link>https://gm9.github.io/ingress-glyph-tools/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-glyph-tools</guid>
+      <pubDate>Thu, 10 Dec 2026 00:43:19 GMT</pubDate>
+      <description>A JavaScript library and tools for Ingress Glyph, including an input pad and glyph code generation.</description>
+    </item>
+    <item>
+      <title>Ingress Index — Resources &amp; Tutorials</title>
+      <link>https://t.me/s/ingressindex</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-index</guid>
+      <pubDate>Thu, 10 Dec 2026 00:43:19 GMT</pubDate>
+      <description>A Telegram channel indexing Ingress tools, bots, and community resources.</description>
+    </item>
+    <item>
+      <title>Ingress Shards Map — Events: Shard Event</title>
+      <link>https://ingress-shards.github.io/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-shards-map</guid>
+      <pubDate>Thu, 10 Dec 2026 00:43:19 GMT</pubDate>
+      <description>An interactive Leaflet map of Ingress shard events, tracking shard movements, links, scores, and site statistics across seasons.</description>
+    </item>
+    <item>
+      <title>Ingress Shards Map (i18n) — Events: Shard Event</title>
+      <link>https://shards.ingress.observer/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-shards-map-i18n</guid>
+      <pubDate>Thu, 10 Dec 2026 00:43:19 GMT</pubDate>
+      <description>A forked and internationalized build of the Shards Map, with translated interface and community-driven improvements.</description>
+    </item>
+    <item>
+      <title>Ingress Swag — Collections</title>
+      <link>https://www.ingress-swag.com/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-swag</guid>
+      <pubDate>Thu, 10 Dec 2026 00:43:19 GMT</pubDate>
+      <description>A database of Ingress physical merchandise and collectible cards.</description>
+    </item>
+    <item>
+      <title>Ingress Wiki — Resources &amp; Tutorials</title>
+      <link>https://ingress.wiki/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-wiki</guid>
+      <pubDate>Thu, 10 Dec 2026 00:43:19 GMT</pubDate>
+      <description>An open, community-maintained wiki for Ingress agents.</description>
+    </item>
+    <item>
+      <title>Ingress Wiki (Fandom) — Resources &amp; Tutorials</title>
+      <link>https://ingress.fandom.com/wiki/Main_Page</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-wiki-fandom</guid>
+      <pubDate>Thu, 10 Dec 2026 00:43:19 GMT</pubDate>
+      <description>The Ingress community wiki hosted on Fandom, covering the game&apos;s lore, mechanics and terms.</description>
+    </item>
+    <item>
+      <title>IngressFS — Events: First Saturday</title>
+      <link>https://globalresonator.com/ifs/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingressfs</guid>
+      <pubDate>Thu, 10 Dec 2026 00:43:19 GMT</pubDate>
+      <description>Global Resonator&apos;s coverage of Ingress First Saturday (FS) events.</description>
+    </item>
+    <item>
+      <title>MDTrace — Events: Mission Day</title>
+      <link>https://szres.github.io/MDtrace-Data/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#mdtrace</guid>
+      <pubDate>Thu, 10 Dec 2026 00:43:19 GMT</pubDate>
+      <description>A static dashboard tracking Ingress Mission Day completions, ratings, pace, map and weather, refreshed every five minutes from Ingress Intel.</description>
+    </item>
+    <item>
+      <title>Mission Banner Cropper — Mission Banners</title>
+      <link>https://softspot.nl/ingress/bannercropper/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#mission-banner-cropper</guid>
+      <pubDate>Thu, 10 Dec 2026 00:43:19 GMT</pubDate>
+      <description>A modified mission banner cropper with correct Ingress Prime badge spacing and extra functions.</description>
+    </item>
+    <item>
+      <title>Mission Day Sites — Events: Mission Day</title>
+      <link>https://missionday.site/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#mission-day-sites</guid>
+      <pubDate>Thu, 10 Dec 2026 00:43:19 GMT</pubDate>
+      <description>A directory of past and upcoming Mission Day events by region, quarter and type.</description>
+    </item>
+    <item>
+      <title>OpenBanners — Mission Banners</title>
+      <link>https://www.openbanners.org/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#openbanners</guid>
+      <pubDate>Thu, 10 Dec 2026 00:43:19 GMT</pubDate>
+      <description>An open-source front-end for finding Ingress mission banners by place, planning Mission Days, and walking them with the OpenBanners Overlay.</description>
+    </item>
+    <item>
+      <title>The Glyphtionary — Glyphs</title>
+      <link>http://glyphtionary.com/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#the-glyphtionary</guid>
+      <pubDate>Thu, 10 Dec 2026 00:43:19 GMT</pubDate>
+      <description>A comprehensive list of Ingress glyphs, updated from in-game reveals and official media.</description>
+    </item>
+    <item>
+      <title>Ultimate Mission Maker — Mission Banners</title>
+      <link>https://umm.vashiru.tech/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ultimate-mission-maker</guid>
+      <pubDate>Thu, 10 Dec 2026 00:43:19 GMT</pubDate>
+      <description>An IITC plugin for designing Ingress mission banners and exporting JSON that the Niantic MAT can import to fill in missions, avoiding the flaws of MAT&apos;s own map.</description>
+    </item>
+    <item>
+      <title>AgentsKit — Events: Anomaly</title>
+      <link>https://agentskit.org/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#agentskit</guid>
+      <pubDate>Sat, 05 Dec 2026 00:52:31 GMT</pubDate>
+      <description>A planner for Ingress seasons with progress tracking, token estimation, and medal tier forecasts.</description>
+    </item>
+    <item>
+      <title>BadgeLab — Badges &amp; Achievements</title>
+      <link>https://badge.vtx.space/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#badgelab</guid>
+      <pubDate>Sat, 05 Dec 2026 00:52:31 GMT</pubDate>
+      <description>An Ingress badge and medal layout simulator with profile planning and screenshot import.</description>
+    </item>
+    <item>
+      <title>Bannergress — Mission Banners</title>
+      <link>https://bannergress.com/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#bannergress</guid>
+      <pubDate>Sat, 05 Dec 2026 00:52:31 GMT</pubDate>
+      <description>A community platform for browsing, mapping, and tracking Ingress banner missions.</description>
+    </item>
+    <item>
+      <title>Canton Cards — Collections</title>
+      <link>https://cantonres.com/canton-ingress-cards/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#canton-cards</guid>
+      <pubDate>Sat, 05 Dec 2026 00:52:31 GMT</pubDate>
+      <description>An archive of official and player cards, designed to be forked and adapted to other regions.</description>
+    </item>
+    <item>
+      <title>Ingress Banner Atlas — Mission Banners</title>
+      <link>https://github.com/cantonres/ingress-banner-atlas</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-banner-atlas</guid>
+      <pubDate>Sat, 05 Dec 2026 00:52:31 GMT</pubDate>
+      <description>A searchable, filterable map and statistics view of Ingress banner missions.</description>
+    </item>
+    <item>
+      <title>Ingress GDPR Personal Data Visualizer — Personal Data</title>
+      <link>https://github.com/cantonres/ingress-gdpr-personal-data-visualizer</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-gdpr-personal-data-visualizer</guid>
+      <pubDate>Sat, 05 Dec 2026 00:52:31 GMT</pubDate>
+      <description>An interactive, local-first visualization of personal Ingress GDPR exports with maps, heatmaps, and dashboards.</description>
+    </item>
+    <item>
+      <title>Ingress Plus — Resources &amp; Tutorials</title>
+      <link>https://ingress.plus/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-plus</guid>
+      <pubDate>Sat, 05 Dec 2026 00:52:31 GMT</pubDate>
+      <description>A comprehensive collection of Ingress resources, badges, media, and tools.</description>
+    </item>
+    <item>
+      <title>Ingress Plus Badges — Badges &amp; Achievements</title>
+      <link>https://ingress.plus/badges</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-plus-badges</guid>
+      <pubDate>Sat, 05 Dec 2026 00:52:31 GMT</pubDate>
+      <description>A curated catalog of Ingress badges compiled for the player community.</description>
+    </item>
+    <item>
+      <title>MD Atlas — Events: Mission Day</title>
+      <link>https://md-atlas.reiinoki.dpdns.org/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#md-atlas</guid>
+      <pubDate>Sat, 05 Dec 2026 00:52:31 GMT</pubDate>
+      <description>An explorer for Ingress Mission Days with a map, archive, and calendar views.</description>
+    </item>
+    <item>
+      <title>XM Gatekeeper — Bots &amp; Automation</title>
+      <link>https://github.com/g0ddag/xm-gatekeeper</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#xm-gatekeeper</guid>
+      <pubDate>Sat, 05 Dec 2026 00:52:31 GMT</pubDate>
+      <description>A Telegram group entry verifier using a Mini App and image question to block spam bots.</description>
+    </item>
+  </channel>
+</rss>
