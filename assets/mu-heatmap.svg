@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Ingress MU heatmap">
+  <rect width="64" height="64" rx="12" fill="#07101a"/>
+  <g stroke="#07101a" stroke-width="2">
+    <rect x="10" y="10" width="20" height="20" fill="#2b579a"/>
+    <rect x="34" y="10" width="20" height="20" fill="#00e5ff"/>
+    <rect x="10" y="34" width="20" height="20" fill="#3ad45a"/>
+    <rect x="34" y="34" width="20" height="20" fill="#d63e2a"/>
+  </g>
+  <text x="32" y="45" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="700" fill="#fff" paint-order="stroke" stroke="#07101a" stroke-width="3">MU</text>
+</svg>

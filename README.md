@@ -106,7 +106,7 @@ An encyclopedia-style Ingress guide covering the scanner, hacking, links, fields
 
 ## Intel
 
-_3 projects_
+_4 projects_
 
 ### [IITC (Community Edition)](https://iitc.app/)
 
@@ -136,9 +136,18 @@ A third-party Android app for IITC (Ingress Intel Total Conversion), providing a
 **Links:** [Website](https://iitcnext.homans.world/)
 
 
+### [Ingress Intel Globe](https://reirei0000.github.io/intel-globe/)
+
+A bookmarklet that renders loaded Intel Map or IITC portals, links and fields on a 3D Mapbox globe with great-circle geodesics.
+
+**Tags:** `intel` · `iitc` · `globe` · `visualization` · `3d`
+
+**Links:** [Website](https://reirei0000.github.io/intel-globe/)
+
+
 ## Multi-field
 
-_2 projects_
+_4 projects_
 
 ### [Ingress Maxfield](https://www.ingress-maxfield.com/)
 
@@ -159,6 +168,24 @@ An Android overlay app that imports Maxfield plans and shows the current link's 
 **Links:** [Releases](https://github.com/XClear0/Maxfield-Link-Overlay/releases) · [GitHub](https://github.com/XClear0/Maxfield-Link-Overlay)
 
 <sub>commit 2026-12-10</sub>
+
+### [Ingress MU Calculator](https://mu.investigatexm.com/)
+
+A calculator that computes the Mind Units of a control field from three portal coordinates, with a public API for the same calculation.
+
+**Tags:** `mu` · `calculator` · `fielding` · `api`
+
+**Links:** [Website](https://mu.investigatexm.com/) · [API](https://mu.investigatexm.com/api.html)
+
+
+### [Ingress MU Heatmap](https://reirei0000.github.io/ingress-mu-heatmap/)
+
+An interactive global S2-cell MU density heatmap built from population data, with a control-field cell calculator for estimating field value.
+
+**Tags:** `mu` · `heatmap` · `fielding` · `s2`
+
+**Links:** [Website](https://reirei0000.github.io/ingress-mu-heatmap/)
+
 
 ## Personal Data
 
@@ -424,7 +451,7 @@ Global Resonator's coverage of Ingress First Saturday (FS) events.
 
 ## Glyphs
 
-_4 projects_
+_5 projects_
 
 ### [Ingress Glyph Tools](https://gm9.github.io/ingress-glyph-tools/)
 
@@ -462,6 +489,15 @@ An Android app that predicts the rest of an Ingress glyph sequence from the glyp
 **Tags:** `glyph` · `android` · `predictor` · `practice`
 
 **Links:** [Google Play](https://play.google.com/store/apps/details?id=com.chibatching.glyphpredictor)
+
+
+### [Glyple](https://reirei0000.github.io/glyple/)
+
+A Wordle-like Ingress glyph game where you guess the glyph sequence in a few attempts.
+
+**Tags:** `glyph` · `game` · `wordle` · `practice`
+
+**Links:** [Website](https://reirei0000.github.io/glyple/) · [Play](https://reirei0000.github.io/glyple/public/)
 
 
 ## Bots & Automation
@@ -570,6 +606,9 @@ Thanks to everyone who helped improve this list. PR authors are shown with their
 ### Added
 
 - **Ingress Agent Profile Studio** — an offline agent-profile customizer with editable medals, missions and stats. Added to *Personal Data*.
+- **Ingress MU Calculator** and **Ingress MU Heatmap** — a control-field MU calculator with API and a global S2-cell MU density map. Added to *Multi-field*.
+- **Glyple** — a Wordle-like Ingress glyph guessing game. Added to *Glyphs*.
+- **Ingress Intel Globe** — a bookmarklet rendering loaded Intel/IITC entities on a 3D globe. Added to *Intel*.
 
 ## [2026-12-14]
 

@@ -106,7 +106,7 @@ Ingress 玩法社区指南：占领传送门、建造控制场、加入 Resistan
 
 ## Intel
 
-_3 个项目_
+_4 个项目_
 
 ### [IITC (Community Edition)](https://iitc.app/)
 
@@ -136,9 +136,18 @@ IITC（Ingress Intel Total Conversion）的第三方安卓应用，在移动设�
 **链接:** [网站](https://iitcnext.homans.world/)
 
 
+### [Ingress Intel Globe](https://reirei0000.github.io/intel-globe/)
+
+书签工具，将 Intel 地图或 IITC 已加载的传送门、连线与控制场以大圆航线渲染到 3D Mapbox 地球仪上。
+
+**标签:** `intel` · `iitc` · `globe` · `visualization` · `3d`
+
+**链接:** [网站](https://reirei0000.github.io/intel-globe/)
+
+
 ## 多重
 
-_2 个项目_
+_4 个项目_
 
 ### [Ingress Maxfield](https://www.ingress-maxfield.com/)
 
@@ -159,6 +168,24 @@ link与field策略生成器：为一组传送门和协作特工近似计算最�
 **链接:** [下载](https://github.com/XClear0/Maxfield-Link-Overlay/releases) · [GitHub](https://github.com/XClear0/Maxfield-Link-Overlay)
 
 <sub>最新提交 2026-12-10</sub>
+
+### [Ingress MU Calculator](https://mu.investigatexm.com/)
+
+根据三个传送门坐标计算控制场 Mind Units 的计算器，并提供相同算法的公开 API。
+
+**标签:** `mu` · `calculator` · `fielding` · `api`
+
+**链接:** [网站](https://mu.investigatexm.com/) · [API](https://mu.investigatexm.com/api.html)
+
+
+### [Ingress MU Heatmap](https://reirei0000.github.io/ingress-mu-heatmap/)
+
+基于人口数据的全球 S2 单元 MU 密度交互热力图，附控制场单元计算器用于估算场地价值。
+
+**标签:** `mu` · `heatmap` · `fielding` · `s2`
+
+**链接:** [网站](https://reirei0000.github.io/ingress-mu-heatmap/)
+
 
 ## 个人数据
 
@@ -424,7 +451,7 @@ Global Resonator 的 Ingress First Saturday（FS）活动资讯站。
 
 ## 画图
 
-_4 个项目_
+_5 个项目_
 
 ### [Ingress Glyph Tools](https://gm9.github.io/ingress-glyph-tools/)
 
@@ -462,6 +489,15 @@ iOS 工具，在每次入侵后读取物品面板、统计获得的物资并保�
 **标签:** `glyph` · `android` · `predictor` · `practice`
 
 **链接:** [应用商店](https://play.google.com/store/apps/details?id=com.chibatching.glyphpredictor)
+
+
+### [Glyple](https://reirei0000.github.io/glyple/)
+
+类似 Wordle 的 Ingress 图纹猜谜游戏，在有限次数内猜出图纹序列。
+
+**标签:** `glyph` · `game` · `wordle` · `practice`
+
+**链接:** [网站](https://reirei0000.github.io/glyple/) · [开始游戏](https://reirei0000.github.io/glyple/public/)
 
 
 ## 机器人与自动化
@@ -570,6 +606,9 @@ Ingress AMA 问答存档，收录 41 场活动、2910 个问题，可按活动�
 ### 新增
 
 - **Ingress Agent Profile Studio** —— 离线特工档案定制器，可编辑勋章、任务与各项数据。加入 *个人数据*。
+- **Ingress MU Calculator** 与 **Ingress MU Heatmap** —— 控制场 MU 计算器（含 API）与全球 S2 单元 MU 密度地图。加入 *多重*。
+- **Glyple** —— 类似 Wordle 的 Ingress 图纹猜谜游戏。加入 *画图*。
+- **Ingress Intel Globe** —— 把已加载的 Intel/IITC 实体渲染到 3D 地球仪的书签工具。加入 *Intel*。
 
 ## [2026-12-14]
 

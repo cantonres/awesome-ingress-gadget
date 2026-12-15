@@ -46,8 +46,11 @@ The asset will then be removed from `assets/`, `docs/assets/` and the generated 
 | `assets/iitc.png` | IITC (Community Edition) | [site](https://iitc.app/) | Identifying use only; licence not confirmed |
 | `assets/softspot.ico` | Softspot Ingress | [site](https://softspot.nl/ingress/) | Identifying use only; licence not confirmed |
 | `assets/iitc-next.ico` | IITC Next | [site](https://iitcnext.homans.world/) | Identifying use only; licence not confirmed |
+| `assets/intel-globe.svg` | Ingress Intel Globe | [site](https://reirei0000.github.io/intel-globe/) | Text placeholder drawn for this list (MIT) |
 | `assets/ingress-maxfield.ico` | Ingress Maxfield | [site](https://www.ingress-maxfield.com/) | Identifying use only; licence not confirmed |
 | `assets/maxfield-link-overlay.png` | Maxfield Link Overlay | [site](https://github.com/XClear0/Maxfield-Link-Overlay/releases) | Identifying use only; licence not confirmed |
+| `assets/mu-calculator.svg` | Ingress MU Calculator | [site](https://mu.investigatexm.com/) | Text placeholder drawn for this list (MIT) |
+| `assets/mu-heatmap.svg` | Ingress MU Heatmap | [site](https://reirei0000.github.io/ingress-mu-heatmap/) | Text placeholder drawn for this list (MIT) |
 | `assets/agentrank.png` | AgentRank | [site](https://agentrank.cradlelabs.com/) | Identifying use only; licence not confirmed |
 | `assets/ingress-ranking.png` | Ingress Agent Ranking | [site](https://www.luizcasara.com/ingress/ranking) | Identifying use only; licence not confirmed |
 | `assets/agent-stats.png` | Agent Stats | [site](https://www.agent-stats.com/) | Identifying use only; licence not confirmed |
@@ -77,6 +80,7 @@ The asset will then be removed from `assets/`, `docs/assets/` and the generated 
 | `assets/glyphtionary.ico` | The Glyphtionary | [site](http://glyphtionary.com/) | Identifying use only; licence not confirmed |
 | `assets/dynamic-glyph.png` | Dynamic Glyph | [site](https://glyph.szres.org/) | Identifying use only; licence not confirmed |
 | `assets/glyph-predictor.webp` | Glyph Predictor | [site](https://play.google.com/store/apps/details?id=com.chibatching.glyphpredictor) | Official app icon from the Google Play listing, used for identification only |
+| `assets/glyple.svg` | Glyple | [site](https://reirei0000.github.io/glyple/) | Text placeholder drawn for this list (MIT) |
 | `assets/xm-gatekeeper.jpg` | XM Gatekeeper | [site](https://github.com/g0ddag/xm-gatekeeper) | Identifying use only; licence not confirmed |
 | `assets/ing-recaptcha.png` | ING-reCAPTCHA | [site](https://github.com/szres/ING-reCAPTCHA) | Identifying use only; licence not confirmed |
 | `assets/canton-cards.png` | Canton Cards | [site](https://cantonres.com/canton-ingress-cards/) | Identifying use only; licence not confirmed |
@@ -94,7 +98,7 @@ The asset will then be removed from `assets/`, `docs/assets/` and the generated 
 
 ## Notes / 说明
 
-- 56 assets are listed. 46 of them are shown as identifying use only: no licence for the artwork itself has been confirmed with the owner.
+- 60 assets are listed. 46 of them are shown as identifying use only: no licence for the artwork itself has been confirmed with the owner.
 - Several icons are a project's own favicon or Open Graph image. Where the source site states a licence or usage terms for its artwork, those terms govern; this table does not override them.
 - `smurfling-guide.ico` is the generic favicon that the site itself declares as its icon.
 - **For contributors:** when a pull request adds or replaces an image, add or update its row here in the same pull request, with the source URL. The pull request check does not verify this table automatically.

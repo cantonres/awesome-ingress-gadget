@@ -273,6 +273,30 @@
               "url": "https://iitcnext.homans.world/"
             }
           ]
+        },
+        {
+          "name": "Ingress Intel Globe",
+          "url": "https://reirei0000.github.io/intel-globe/",
+          "description": "A bookmarklet that renders loaded Intel Map or IITC portals, links and fields on a 3D Mapbox globe with great-circle geodesics.",
+          "description_zh": "书签工具，将 Intel 地图或 IITC 已加载的传送门、连线与控制场以大圆航线渲染到 3D Mapbox 地球仪上。",
+          "tags": [
+            "intel",
+            "iitc",
+            "globe",
+            "visualization",
+            "3d"
+          ],
+          "image": "assets/intel-globe.svg",
+          "added": "2026-12-15",
+          "updated": null,
+          "maintainedBy": null,
+          "links": [
+            {
+              "label": "Website",
+              "label_zh": "网站",
+              "url": "https://reirei0000.github.io/intel-globe/"
+            }
+          ]
         }
       ]
     },
@@ -332,6 +356,56 @@
             {
               "label": "GitHub",
               "url": "https://github.com/XClear0/Maxfield-Link-Overlay"
+            }
+          ]
+        },
+        {
+          "name": "Ingress MU Calculator",
+          "url": "https://mu.investigatexm.com/",
+          "description": "A calculator that computes the Mind Units of a control field from three portal coordinates, with a public API for the same calculation.",
+          "description_zh": "根据三个传送门坐标计算控制场 Mind Units 的计算器，并提供相同算法的公开 API。",
+          "tags": [
+            "mu",
+            "calculator",
+            "fielding",
+            "api"
+          ],
+          "image": "assets/mu-calculator.svg",
+          "added": "2026-12-15",
+          "updated": null,
+          "maintainedBy": null,
+          "links": [
+            {
+              "label": "Website",
+              "label_zh": "网站",
+              "url": "https://mu.investigatexm.com/"
+            },
+            {
+              "label": "API",
+              "url": "https://mu.investigatexm.com/api.html"
+            }
+          ]
+        },
+        {
+          "name": "Ingress MU Heatmap",
+          "url": "https://reirei0000.github.io/ingress-mu-heatmap/",
+          "description": "An interactive global S2-cell MU density heatmap built from population data, with a control-field cell calculator for estimating field value.",
+          "description_zh": "基于人口数据的全球 S2 单元 MU 密度交互热力图，附控制场单元计算器用于估算场地价值。",
+          "tags": [
+            "mu",
+            "heatmap",
+            "fielding",
+            "s2"
+          ],
+          "image": "assets/mu-heatmap.svg",
+          "added": "2026-12-15",
+          "updated": null,
+          "maintainedBy": null,
+          "links": [
+            {
+              "label": "Website",
+              "label_zh": "网站",
+              "url": "https://reirei0000.github.io/ingress-mu-heatmap/"
             }
           ]
         }
@@ -1078,6 +1152,34 @@
               "label": "Google Play",
               "label_zh": "应用商店",
               "url": "https://play.google.com/store/apps/details?id=com.chibatching.glyphpredictor"
+            }
+          ]
+        },
+        {
+          "name": "Glyple",
+          "url": "https://reirei0000.github.io/glyple/",
+          "description": "A Wordle-like Ingress glyph game where you guess the glyph sequence in a few attempts.",
+          "description_zh": "类似 Wordle 的 Ingress 图纹猜谜游戏，在有限次数内猜出图纹序列。",
+          "tags": [
+            "glyph",
+            "game",
+            "wordle",
+            "practice"
+          ],
+          "image": "assets/glyple.svg",
+          "added": "2026-12-15",
+          "updated": null,
+          "maintainedBy": null,
+          "links": [
+            {
+              "label": "Website",
+              "label_zh": "网站",
+              "url": "https://reirei0000.github.io/glyple/"
+            },
+            {
+              "label": "Play",
+              "label_zh": "开始游戏",
+              "url": "https://reirei0000.github.io/glyple/public/"
             }
           ]
         }
