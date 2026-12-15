@@ -480,6 +480,29 @@
               "url": "https://cantonres.com/ingress-skills-graph/"
             }
           ]
+        },
+        {
+          "name": "Ingress Agent Profile Studio",
+          "url": "https://profile.niantic.club/",
+          "description": "A 100% offline Ingress agent profile customizer supporting Ingress Prime and Scanner REDACTED, with editable medals, missions, 3D avatars and all 13 stat categories.",
+          "description_zh": "完全离线的 Ingress 特工档案定制器，支持 Ingress Prime 与 Scanner REDACTED，可编辑勋章、任务、3D 头像及全部 13 类数据。",
+          "tags": [
+            "profile",
+            "stats",
+            "customizer",
+            "offline"
+          ],
+          "image": "assets/agent-profile-studio.svg",
+          "added": "2026-12-15",
+          "updated": null,
+          "maintainedBy": null,
+          "links": [
+            {
+              "label": "Website",
+              "label_zh": "网站",
+              "url": "https://profile.niantic.club/"
+            }
+          ]
         }
       ]
     },

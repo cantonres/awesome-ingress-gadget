@@ -121,6 +121,12 @@ function stageAssets() {
 
 const CHANGELOG = {
   en: [
+    '## [2026-12-15]',
+    '',
+    '### Added',
+    '',
+    '- **Ingress Agent Profile Studio** — an offline agent-profile customizer with editable medals, missions and stats. Added to *Personal Data*.',
+    '',
     '## [2026-12-14]',
     '',
     '### Added',
@@ -200,6 +206,12 @@ const CHANGELOG = {
     '- **Initial public release** of the list: a curated set of Ingress gadgets, tools, and resources, with English and Chinese READMEs and a project website. Search and tag filtering were available from the start.'
   ].join('\n'),
   zh: [
+    '## [2026-12-15]',
+    '',
+    '### 新增',
+    '',
+    '- **Ingress Agent Profile Studio** —— 离线特工档案定制器，可编辑勋章、任务与各项数据。加入 *个人数据*。',
+    '',
     '## [2026-12-14]',
     '',
     '### 新增',

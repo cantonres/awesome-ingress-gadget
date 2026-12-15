@@ -162,7 +162,7 @@ An Android overlay app that imports Maxfield plans and shows the current link's 
 
 ## Personal Data
 
-_6 projects_
+_7 projects_
 
 ### [AgentRank](https://agentrank.cradlelabs.com/)
 
@@ -218,6 +218,15 @@ A hexagonal Ingress skills graph generator — paste your agent profile or custo
 **Tags:** `skills` · `hexagon` · `generator` · `visualization` · `profile`
 
 **Links:** [Website](https://cantonres.com/ingress-skills-graph/)
+
+
+### [Ingress Agent Profile Studio](https://profile.niantic.club/)
+
+A 100% offline Ingress agent profile customizer supporting Ingress Prime and Scanner REDACTED, with editable medals, missions, 3D avatars and all 13 stat categories.
+
+**Tags:** `profile` · `stats` · `customizer` · `offline`
+
+**Links:** [Website](https://profile.niantic.club/)
 
 
 ## Badges & Achievements
@@ -555,6 +564,12 @@ Thanks to everyone who helped improve this list. PR authors are shown with their
 - <img src="https://github.com/XClear0.png?size=48" width="32" height="32" alt="@XClear0"> [@XClear0](https://github.com/XClear0)
 
 ## Changelog
+
+## [2026-12-15]
+
+### Added
+
+- **Ingress Agent Profile Studio** — an offline agent-profile customizer with editable medals, missions and stats. Added to *Personal Data*.
 
 ## [2026-12-14]
 

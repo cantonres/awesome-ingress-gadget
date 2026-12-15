@@ -164,7 +164,7 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
       </div>
     </div>
     <label class="search-label" for="search" data-en="Search projects" data-zh="搜索项目">Search projects</label>
-    <input id="search" class="search" type="search" data-ph-en="Search 48 projects…" data-ph-zh="搜索 48 个项目…" placeholder="Search 48 projects…" aria-label="Search">
+    <input id="search" class="search" type="search" data-ph-en="Search 49 projects…" data-ph-zh="搜索 49 个项目…" placeholder="Search 49 projects…" aria-label="Search">
     <p class="toc-title" data-en="Contents" data-zh="目录">Contents</p>
     <nav class="toc">
         <a href="#resources-tutorials" data-section="resources-tutorials" data-en="Resources &amp; Tutorials" data-zh="资料与教程">Resources &amp; Tutorials</a>
@@ -205,7 +205,7 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
         <a class="active" href="#lang=en&view=projects" data-view-href="projects" data-view="projects" role="tab" aria-selected="true"><span data-en="Projects" data-zh="项目">Projects</span></a>
         <a href="#lang=en&view=communities" data-view-href="communities" data-view="communities" role="tab" aria-selected="false"><span data-en="Regional Communities" data-zh="地区社群">Regional Communities</span></a>
       </div>
-      <p id="view-sub" data-en="48 curated projects across 15 categories." data-zh="共 48 个项目，15 个分类。">48 curated projects across 15 categories.</p>
+      <p id="view-sub" data-en="49 curated projects across 15 categories." data-zh="共 49 个项目，15 个分类。">49 curated projects across 15 categories.</p>
     </div>
     <div id="projects-view" class="projects-view">
     <section class="category" id="resources-tutorials">
@@ -371,7 +371,7 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
   </div>
 </section>
 <section class="category" id="personal-data">
-  <div class="category-head"><h2 data-en="Personal Data" data-zh="个人数据">Personal Data</h2><span class="count">6</span></div>
+  <div class="category-head"><h2 data-en="Personal Data" data-zh="个人数据">Personal Data</h2><span class="count">7</span></div>
   <div class="cards">
 <article class="card" data-search="agentrank an unofficial community leaderboard for competitive ingress agents, with stats upload and global rankings. 非官方 ingress 特工竞技排行榜，支持上传数据、全球排名与城市/阵营对比。 ranking leaderboard stats">
   <img class="card-img" src="assets/agentrank.png" alt="AgentRank" loading="lazy">
@@ -441,6 +441,17 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
     <div class="card-links"><a href="https://cantonres.com/ingress-skills-graph/" target="_blank" rel="noopener"><span data-en="Website" data-zh="网站">Website</span> ↗</a></div>
     <p class="card-desc" data-en="A hexagonal Ingress skills graph generator — paste your agent profile or customize the axes, then export a transparent high-resolution PNG." data-zh="Ingress 六边形技能图生成器——粘贴特工资料或自定义轴，导出透明高清 PNG。">A hexagonal Ingress skills graph generator — paste your agent profile or customize the axes, then export a transparent high-resolution PNG.</p>
     <div class="card-tags"><button type="button" class="tag" data-tag="skills" title="Filter by skills">skills</button><button type="button" class="tag" data-tag="hexagon" title="Filter by hexagon">hexagon</button><button type="button" class="tag" data-tag="generator" title="Filter by generator">generator</button><button type="button" class="tag" data-tag="visualization" title="Filter by visualization">visualization</button><button type="button" class="tag" data-tag="profile" title="Filter by profile">profile</button></div>
+  </div>
+</article>
+<article class="card" data-search="ingress agent profile studio a 100% offline ingress agent profile customizer supporting ingress prime and scanner redacted, with editable medals, missions, 3d avatars and all 13 stat categories. 完全离线的 ingress 特工档案定制器，支持 ingress prime 与 scanner redacted，可编辑勋章、任务、3d 头像及全部 13 类数据。 profile stats customizer offline">
+  <img class="card-img" src="assets/agent-profile-studio.svg" alt="Ingress Agent Profile Studio" loading="lazy">
+  <div class="card-body">
+    <div class="card-head">
+      <h3><a href="https://profile.niantic.club/" target="_blank" rel="noopener">Ingress Agent Profile Studio</a></h3>
+    </div>
+    <div class="card-links"><a href="https://profile.niantic.club/" target="_blank" rel="noopener"><span data-en="Website" data-zh="网站">Website</span> ↗</a></div>
+    <p class="card-desc" data-en="A 100% offline Ingress agent profile customizer supporting Ingress Prime and Scanner REDACTED, with editable medals, missions, 3D avatars and all 13 stat categories." data-zh="完全离线的 Ingress 特工档案定制器，支持 Ingress Prime 与 Scanner REDACTED，可编辑勋章、任务、3D 头像及全部 13 类数据。">A 100% offline Ingress agent profile customizer supporting Ingress Prime and Scanner REDACTED, with editable medals, missions, 3D avatars and all 13 stat categories.</p>
+    <div class="card-tags"><button type="button" class="tag" data-tag="profile" title="Filter by profile">profile</button><button type="button" class="tag" data-tag="stats" title="Filter by stats">stats</button><button type="button" class="tag" data-tag="customizer" title="Filter by customizer">customizer</button><button type="button" class="tag" data-tag="offline" title="Filter by offline">offline</button></div>
   </div>
 </article>
   </div>
@@ -1082,8 +1093,8 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
       map.invalidateSize();
     } else {
       viewSub.textContent = document.documentElement.lang === 'zh-CN'
-        ? '共 ' + 48 + ' 个项目，' + 15 + ' 个分类。'
-        : 48 + ' curated projects across ' + 15 + ' categories.';
+        ? '共 ' + 49 + ' 个项目，' + 15 + ' 个分类。'
+        : 49 + ' curated projects across ' + 15 + ' categories.';
     }
     if(updateHash){
       writeHash(document.documentElement.lang === 'zh-CN' ? 'zh' : 'en', parseHash().section, view);
@@ -1108,7 +1119,7 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
     var isCommunities = communitiesView.classList.contains('active');
     viewSub.textContent = isCommunities
       ? (lang === 'zh' ? '地图上的 Ingress 玩家社群。' : 'Ingress player communities on the map.')
-      : (lang === 'zh' ? '共 ' + 48 + ' 个项目，' + 15 + ' 个分类。' : 48 + ' curated projects across ' + 15 + ' categories.');
+      : (lang === 'zh' ? '共 ' + 49 + ' 个项目，' + 15 + ' 个分类。' : 49 + ' curated projects across ' + 15 + ' categories.');
     communityMarkers.forEach(function(marker){
       if(marker.isPopupOpen()) marker.getPopup().update();
     });

@@ -162,7 +162,7 @@ link与field策略生成器：为一组传送门和协作特工近似计算最�
 
 ## 个人数据
 
-_6 个项目_
+_7 个项目_
 
 ### [AgentRank](https://agentrank.cradlelabs.com/)
 
@@ -218,6 +218,15 @@ Ingress 六边形技能图生成器——粘贴特工资料或自定义轴，导
 **标签:** `skills` · `hexagon` · `generator` · `visualization` · `profile`
 
 **链接:** [网站](https://cantonres.com/ingress-skills-graph/)
+
+
+### [Ingress Agent Profile Studio](https://profile.niantic.club/)
+
+完全离线的 Ingress 特工档案定制器，支持 Ingress Prime 与 Scanner REDACTED，可编辑勋章、任务、3D 头像及全部 13 类数据。
+
+**标签:** `profile` · `stats` · `customizer` · `offline`
+
+**链接:** [网站](https://profile.niantic.club/)
 
 
 ## 徽章与成就
@@ -555,6 +564,12 @@ Ingress AMA 问答存档，收录 41 场活动、2910 个问题，可按活动�
 - <img src="https://github.com/XClear0.png?size=48" width="32" height="32" alt="@XClear0"> [@XClear0](https://github.com/XClear0)
 
 ## 更新日志
+
+## [2026-12-15]
+
+### 新增
+
+- **Ingress Agent Profile Studio** —— 离线特工档案定制器，可编辑勋章、任务与各项数据。加入 *个人数据*。
 
 ## [2026-12-14]
 

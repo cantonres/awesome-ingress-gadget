@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" role="img" aria-label="Ingress Agent Profile Studio">
+  <rect width="24" height="24" rx="4" fill="#07101a"/>
+  <polygon points="12,1.8 21,6.9 21,17.1 12,22.2 3,17.1 3,6.9" fill="none" stroke="#60e2f5" stroke-width="2"/>
+  <polygon points="12,6.2 17,14.8 7,14.8" fill="none" stroke="#60e2f5" stroke-width="1.8"/>
+</svg>
