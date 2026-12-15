@@ -130,6 +130,25 @@ function stageAssets() {
   return { copied, removed };
 }
 
+// Emoji shown before each category in the sidebar table of contents.
+const CATEGORY_EMOJI = {
+  'resources-tutorials': '📚',
+  intel: '🛰️',
+  'multi-field': '🔺',
+  'personal-data': '📊',
+  'badges-achievements': '🏅',
+  'mission-banners': '🧩',
+  'events-mission-day': '📍',
+  'events-anomaly': '⚡',
+  'events-shard-event': '💎',
+  'events-first-saturday': '📅',
+  glyphs: '🔷',
+  'bots-automation': '🤖',
+  collections: '🗂️',
+  puzzles: '🔐',
+  archives: '🗄️'
+};
+
 const CHANGELOG = {
   en: [
     '## [2026-12-15]',
@@ -138,6 +157,11 @@ const CHANGELOG = {
     '',
     '- **An RSS feed** (`feed.xml`) with one entry per project, dated by the project’s first commit time (UTC) and sorted newest first. The site advertises it for feed-reader autodiscovery and links to it in the sidebar.',
     '- **A tag cloud** in the header, right-aligned beside the view tabs, sized by frequency, randomly reordered on every page load, and wired to the existing tag filter.',
+    '- **Sidebar table of contents** now shows a category emoji and a count badge for each category.',
+    '- **A third PRIME theme** (violet, from the Ingress Prime logo) is now the default, alongside ENL and RES.',
+    '- **Zaso Items** — a collection of Ingress graphics, a banner cropper and IITC plugins. Added to *Resources & Tutorials*.',
+    '- **Ingress Wiki (wiki.gg)** — a community-written Ingress encyclopedia. Added to *Resources & Tutorials*; the existing Ingress Wiki was renamed to *Ingress Wiki (docs)* to distinguish the two.',
+    '- **Ultimate Mission Maker** now links to both its tutorial blog and its original documentation/download site.',
     '- **Ingress Agent Profile Studio** — an offline agent-profile customizer with editable medals, missions and stats. Added to *Personal Data*.',
     '- **Ingress MU Calculator** and **Ingress MU Heatmap** — a control-field MU calculator with API and a global S2-cell MU density map. Added to *Multi-field*.',
     '- **Glyple** — a Wordle-like Ingress glyph guessing game. Added to *Glyphs*.',
@@ -232,6 +256,11 @@ const CHANGELOG = {
     '',
     '- **RSS Feed**（`feed.xml`）：每个项目一条，发布时间取该项目首次提交的 commit 时间（换算为 UTC），按时间倒序。页面支持阅读器自动发现，侧栏提供链接。',
     '- **顶栏标签云**：位于视图标签右侧、靠右对齐，字号按频次缩放，每次刷新随机排序，点击复用现有标签过滤。',
+    '- **侧栏目录**：每个类别加 emoji 前缀，并在类别名后显示该类的条目数徽章。',
+    '- **新增第三种 PRIME 主题**（取自 Ingress Prime logo 的紫色），作为默认主题与 ENL、RES 并列。',
+    '- **Zaso Items** —— Ingress 图形素材、拼图裁切工具与 IITC 插件合集。加入 *资料与教程*。',
+    '- **Ingress Wiki (wiki.gg)** —— wiki.gg 上的社区 Ingress 百科。加入 *资料与教程*；同名旧站改名为 *Ingress Wiki (docs)* 以示区分。',
+    '- **Ultimate Mission Maker** 卡片现同时链接教程主站与原始文档/下载站。',
     '- **Ingress Agent Profile Studio** —— 离线特工档案定制器，可编辑勋章、任务与各项数据。加入 *个人数据*。',
     '- **Ingress MU Calculator** 与 **Ingress MU Heatmap** —— 控制场 MU 计算器（含 API）与全球 S2 单元 MU 密度地图。加入 *多重*。',
     '- **Glyple** —— 类似 Wordle 的 Ingress 图纹猜谜游戏。加入 *画图*。',
@@ -648,7 +677,8 @@ function buildTocHtml() {
   return categories
     .map((category) => {
       const id = slugify(category.title);
-      return `<a href="#${id}" data-section="${id}" ${biAttr(category.title, category.title_zh)}>${escapeHtml(category.title)}</a>`;
+      const emoji = CATEGORY_EMOJI[category.id] || '•';
+      return `<a href="#${id}" data-section="${id}"><span class="toc-emoji" aria-hidden="true">${emoji}</span><span class="toc-label" ${biAttr(category.title, category.title_zh)}>${escapeHtml(category.title)}</span><span class="toc-count" aria-label="${category.items.length}">${category.items.length}</span></a>`;
     })
     .join('\n        ');
 }
@@ -661,7 +691,7 @@ function buildHtml() {
   const siteUrl = safeUrl(data.meta.site);
   const ogImage = new URL('assets/og-image.png', siteUrl).href;
   return `<!DOCTYPE html>
-<html lang="en" data-faction="enl" data-theme="dark">
+<html lang="en" data-faction="prime" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -691,8 +721,9 @@ function buildHtml() {
 <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
 <script src="vendor/leaflet/leaflet.js"></script>
 <style>
-:root{--font-display:"Sora",system-ui,sans-serif;--font-text:"Figtree",system-ui,sans-serif;--font-mono:"Martian Mono",ui-monospace,Menlo,monospace;--accent-rgb:58,212,90;--sub-rgb:9,145,253;--tag-bg:rgba(var(--accent-rgb),.12);--tag-fg:var(--accent);--own-bg:rgba(245,215,110,.14);--own-fg:#f5d76e;--shadow:0 1px 2px rgba(0,0,0,.22),0 12px 32px rgba(0,0,0,.22)}
-/* Faction: ENL green-led, RES blue-led */
+:root{--font-display:"Sora",system-ui,sans-serif;--font-text:"Figtree",system-ui,sans-serif;--font-mono:"Martian Mono",ui-monospace,Menlo,monospace;--accent:#6b3a9e;--accent-rgb:107,58,158;--sub:#b388d9;--sub-rgb:179,136,217;--tag-bg:rgba(var(--accent-rgb),.12);--tag-fg:var(--accent);--own-bg:rgba(245,215,110,.14);--own-fg:#f5d76e;--shadow:0 1px 2px rgba(0,0,0,.22),0 12px 32px rgba(0,0,0,.22)}
+/* Faction/theme accent: PRIME violet (from the Ingress Prime logo gradient), ENL green-led, RES blue-led */
+html[data-faction="prime"]{--accent:#6b3a9e;--accent-rgb:107,58,158;--sub:#b388d9;--sub-rgb:179,136,217}
 html[data-faction="enl"]{--accent:#3ad45a;--accent-rgb:58,212,90;--sub:#0991fd;--sub-rgb:9,145,253}
 html[data-faction="res"]{--accent:#0991fd;--accent-rgb:9,145,253;--sub:#3ad45a;--sub-rgb:58,212,90}
 /* Theme: dark / light */
@@ -745,6 +776,7 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
 .pref-switch button{border:none;background:var(--surface);color:var(--muted);font-family:var(--font-mono);font-size:11px;padding:4px 10px;cursor:pointer;transition:background .15s ease,color .15s ease}
 .pref-switch button:hover{background:var(--border);color:var(--fg)}
 .pref-switch button.active{background:var(--accent);color:var(--accent-ink);font-weight:500}
+#faction-switch button[data-faction="prime"].active{background:#6b3a9e;color:#ffffff}
 #faction-switch button[data-faction="enl"].active{background:#3ad45a;color:#0f0f0f}
 #faction-switch button[data-faction="res"].active{background:#0991fd;color:#ffffff}
 .search{width:100%;padding:9px 12px;border:1px solid var(--border);border-radius:6px;font-size:13px;background:var(--bg);color:var(--fg);margin-bottom:20px;font-family:inherit}
@@ -752,8 +784,11 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
 .search:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-color:var(--accent)}
 .toc-title{font-family:var(--font-mono);font-size:11px;font-weight:500;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:0 0 8px}
 .toc{display:flex;flex-direction:column}
-.toc a{padding:6px 8px;border-radius:6px;color:var(--fg);font-size:13px;transition:background .15s ease,color .15s ease}
+.toc a{padding:6px 8px;border-radius:6px;color:var(--fg);font-size:13px;transition:background .15s ease,color .15s ease;display:flex;align-items:center;gap:8px}
 .toc a:hover{background:var(--surface);color:var(--accent);text-decoration:none}
+.toc-emoji{flex:0 0 auto;font-size:14px;line-height:1}
+.toc-label{flex:1 1 auto;min-width:0;overflow-wrap:anywhere}
+.toc-count{flex:0 0 auto;font-family:var(--font-mono);font-size:10px;line-height:1;color:var(--muted);background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:2px 6px;min-width:20px;text-align:center}
 .contribute-cta{display:grid;grid-template-columns:28px minmax(0,1fr) 16px;align-items:center;gap:8px;margin-top:22px;padding:12px;border:1px solid var(--accent);border-radius:8px;background:radial-gradient(ellipse at 0% 0%,rgba(var(--accent-rgb),.16),transparent 70%),var(--surface);color:var(--fg);transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease}
 .contribute-cta:hover{transform:translateY(-2px);border-color:var(--sub);box-shadow:var(--shadow);text-decoration:none}
 .contribute-icon{font-size:20px;color:var(--accent);text-align:center;line-height:1}
@@ -820,13 +855,13 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
       <button type="button" data-lang="en">English</button>
       <button type="button" data-lang="zh">中文</button>
     </div>
-    <div class="pref-row">
-      <span class="pref-label" ${biAttr('Faction', '阵营')}>Faction</span>
-      <div class="pref-switch" id="faction-switch" role="group" aria-label="Faction theme">
-        <button type="button" data-faction="enl" class="active" title="Enlightened">ENL</button>
+      <div class="pref-row">
+      <div class="pref-switch" id="faction-switch" role="group" aria-label="Accent colour">
+        <button type="button" data-faction="prime" class="active" title="Ingress Prime">PRIME</button>
+        <button type="button" data-faction="enl" title="Enlightened">ENL</button>
         <button type="button" data-faction="res" title="Resistance">RES</button>
       </div>
-      <span class="pref-label" ${biAttr('Theme', '主题')}>Theme</span>
+      <span class="pref-label" ${biAttr('Theme colour', '主题色')}>Theme colour</span>
       <div class="pref-switch" id="theme-switch" role="group" aria-label="Color theme">
         <button type="button" data-theme="dark" class="active" title="Dark">Dark</button>
         <button type="button" data-theme="light" title="Light">Light</button>
@@ -1178,10 +1213,10 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
     try { localStorage.setItem('iag-prefs', JSON.stringify({ faction: faction, theme: theme })); } catch(e) {}
   }
   factionBtns.forEach(function(b){ b.addEventListener('click', function(){ applyPrefs(b.getAttribute('data-faction'), document.documentElement.getAttribute('data-theme') || 'dark'); }); });
-  themeBtns.forEach(function(b){ b.addEventListener('click', function(){ applyPrefs(document.documentElement.getAttribute('data-faction') || 'enl', b.getAttribute('data-theme')); }); });
+  themeBtns.forEach(function(b){ b.addEventListener('click', function(){ applyPrefs(document.documentElement.getAttribute('data-faction') || 'prime', b.getAttribute('data-theme')); }); });
   try {
     var saved = JSON.parse(localStorage.getItem('iag-prefs') || '{}');
-    applyPrefs(saved.faction || 'enl', saved.theme || 'dark');
+    applyPrefs(saved.faction || 'prime', saved.theme || 'dark');
   } catch(e) {}
 })();
 </script>

@@ -29,7 +29,7 @@ A curated collection of gadgets, tools, and resources for the Ingress community.
 
 ## Resources & Tutorials
 
-_8 projects_
+_10 projects_
 
 ### [Ingress.Tools](https://ingress.tools/)
 
@@ -50,13 +50,13 @@ A comprehensive collection of Ingress resources, badges, media, and tools.
 
 <sub>commit 2026-12-02</sub>
 
-### [Ingress Wiki](https://ingress.wiki/)
+### [Ingress Wiki (docs)](https://ingress.wiki/)
 
-An open, community-maintained wiki for Ingress agents.
+An open, community-maintained Ingress documentation site built on Starlight, with starter guides and a public GitHub repository.
 
 **Tags:** `wiki` · `reference` · `community`
 
-**Links:** [Website](https://ingress.wiki/)
+**Links:** [Website](https://ingress.wiki/) · [GitHub](https://github.com/ingress-wiki/IngressWiki)
 
 
 ### [Ingress Wiki (Fandom)](https://ingress.fandom.com/wiki/Main_Page)
@@ -102,6 +102,24 @@ An encyclopedia-style Ingress guide covering the scanner, hacking, links, fields
 **Tags:** `guide` · `wiki` · `encyclopedia` · `terminology` · `multilingual`
 
 **Links:** [Website](https://smurfling.guide/)
+
+
+### [Zaso Items](https://www.giacintogarcea.com/ingress/items/)
+
+Zaso's Ingress creations: a mission banner cropper, sticker and wallpaper graphics, and a large collection of IITC plugins.
+
+**Tags:** `resources` · `iitc` · `plugin` · `graphics` · `banners`
+
+**Links:** [Website](https://www.giacintogarcea.com/ingress/items/)
+
+
+### [Ingress Wiki (wiki.gg)](https://ingress.wiki.gg/)
+
+A community-written Ingress encyclopedia on wiki.gg, with 331 articles covering the game, portals, characters and lore, open for anyone to edit.
+
+**Tags:** `wiki` · `reference` · `encyclopedia` · `community`
+
+**Links:** [Website](https://ingress.wiki.gg/)
 
 
 ## Intel
@@ -332,11 +350,11 @@ A modified mission banner cropper with correct Ingress Prime badge spacing and e
 
 ### [Ultimate Mission Maker](https://umm.vashiru.tech/)
 
-An IITC plugin for designing Ingress mission banners and exporting JSON that the Niantic MAT can import to fill in missions, avoiding the flaws of MAT's own map.
+An IITC plugin for designing Ingress mission banners and exporting JSON that the Niantic MAT can import to fill in missions, avoiding the flaws of MAT's own map. The main site is a tutorial blog; the original documentation and plugin download remain on a companion site.
 
 **Tags:** `missions` · `banners` · `iitc` · `plugin` · `design`
 
-**Links:** [Website](https://umm.vashiru.tech/)
+**Links:** [Website](https://umm.vashiru.tech/) · [Docs & download](https://umm.8bitnoise.rocks/)
 
 
 ## Events: Mission Day
@@ -607,6 +625,11 @@ Thanks to everyone who helped improve this list. PR authors are shown with their
 
 - **An RSS feed** (`feed.xml`) with one entry per project, dated by the project’s first commit time (UTC) and sorted newest first. The site advertises it for feed-reader autodiscovery and links to it in the sidebar.
 - **A tag cloud** in the header, right-aligned beside the view tabs, sized by frequency, randomly reordered on every page load, and wired to the existing tag filter.
+- **Sidebar table of contents** now shows a category emoji and a count badge for each category.
+- **A third PRIME theme** (violet, from the Ingress Prime logo) is now the default, alongside ENL and RES.
+- **Zaso Items** — a collection of Ingress graphics, a banner cropper and IITC plugins. Added to *Resources & Tutorials*.
+- **Ingress Wiki (wiki.gg)** — a community-written Ingress encyclopedia. Added to *Resources & Tutorials*; the existing Ingress Wiki was renamed to *Ingress Wiki (docs)* to distinguish the two.
+- **Ultimate Mission Maker** now links to both its tutorial blog and its original documentation/download site.
 - **Ingress Agent Profile Studio** — an offline agent-profile customizer with editable medals, missions and stats. Added to *Personal Data*.
 - **Ingress MU Calculator** and **Ingress MU Heatmap** — a control-field MU calculator with API and a global S2-cell MU density map. Added to *Multi-field*.
 - **Glyple** — a Wordle-like Ingress glyph guessing game. Added to *Glyphs*.

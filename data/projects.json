@@ -59,10 +59,10 @@
           ]
         },
         {
-          "name": "Ingress Wiki",
+          "name": "Ingress Wiki (docs)",
           "url": "https://ingress.wiki/",
-          "description": "An open, community-maintained wiki for Ingress agents.",
-          "description_zh": "开放、由玩家社区维护的 Ingress 维基。",
+          "description": "An open, community-maintained Ingress documentation site built on Starlight, with starter guides and a public GitHub repository.",
+          "description_zh": "基于 Starlight 构建的开放社区 Ingress 文档站，提供入门指南，源码在公开 GitHub 仓库。",
           "tags": [
             "wiki",
             "reference",
@@ -77,6 +77,10 @@
               "label": "Website",
               "label_zh": "网站",
               "url": "https://ingress.wiki/"
+            },
+            {
+              "label": "GitHub",
+              "url": "https://github.com/ingress-wiki/IngressWiki"
             }
           ]
         },
@@ -191,6 +195,53 @@
               "label": "Website",
               "label_zh": "网站",
               "url": "https://smurfling.guide/"
+            }
+          ]
+        },
+        {
+          "name": "Zaso Items",
+          "url": "https://www.giacintogarcea.com/ingress/items/",
+          "description": "Zaso's Ingress creations: a mission banner cropper, sticker and wallpaper graphics, and a large collection of IITC plugins.",
+          "description_zh": "Zaso 的 Ingress 创作合集：任务拼图裁切工具、贴纸与壁纸图形，以及大量 IITC 插件。",
+          "tags": [
+            "resources",
+            "iitc",
+            "plugin",
+            "graphics",
+            "banners"
+          ],
+          "image": "assets/zaso-items.png",
+          "added": "2026-12-15",
+          "updated": null,
+          "maintainedBy": null,
+          "links": [
+            {
+              "label": "Website",
+              "label_zh": "网站",
+              "url": "https://www.giacintogarcea.com/ingress/items/"
+            }
+          ]
+        },
+        {
+          "name": "Ingress Wiki (wiki.gg)",
+          "url": "https://ingress.wiki.gg/",
+          "description": "A community-written Ingress encyclopedia on wiki.gg, with 331 articles covering the game, portals, characters and lore, open for anyone to edit.",
+          "description_zh": "wiki.gg 上的社区 Ingress 百科，331 篇条目涵盖游戏机制、传送门、人物与背景故事，人人可编辑。",
+          "tags": [
+            "wiki",
+            "reference",
+            "encyclopedia",
+            "community"
+          ],
+          "image": "assets/ingress-wiki.gg.png",
+          "added": "2026-12-15",
+          "updated": null,
+          "maintainedBy": null,
+          "links": [
+            {
+              "label": "Website",
+              "label_zh": "网站",
+              "url": "https://ingress.wiki.gg/"
             }
           ]
         }
@@ -757,8 +808,8 @@
         {
           "name": "Ultimate Mission Maker",
           "url": "https://umm.vashiru.tech/",
-          "description": "An IITC plugin for designing Ingress mission banners and exporting JSON that the Niantic MAT can import to fill in missions, avoiding the flaws of MAT's own map.",
-          "description_zh": "IITC 插件，用于设计 Ingress 任务拼图并导出 JSON，可导入 Niantic MAT 自动填充任务，避开 MAT 自带地图的缺陷。",
+          "description": "An IITC plugin for designing Ingress mission banners and exporting JSON that the Niantic MAT can import to fill in missions, avoiding the flaws of MAT's own map. The main site is a tutorial blog; the original documentation and plugin download remain on a companion site.",
+          "description_zh": "IITC 插件，用于设计 Ingress 任务拼图并导出 JSON，可导入 Niantic MAT 自动填充任务，避开 MAT 自带地图的缺陷。主站为教程博客，原始文档与插件下载仍在配套的镜像站。",
           "tags": [
             "missions",
             "banners",
@@ -773,8 +824,13 @@
           "links": [
             {
               "label": "Website",
-              "label_zh": "网站",
+              "label_zh": "主站",
               "url": "https://umm.vashiru.tech/"
+            },
+            {
+              "label": "Docs & download",
+              "label_zh": "文档与下载",
+              "url": "https://umm.8bitnoise.rocks/"
             }
           ]
         }

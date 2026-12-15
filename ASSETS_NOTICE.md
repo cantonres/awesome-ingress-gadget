@@ -37,12 +37,14 @@ The asset will then be removed from `assets/`, `docs/assets/` and the generated 
 
 | `assets/ingress-tools.png` | Ingress.Tools | [site](https://ingress.tools/) | Identifying use only; licence not confirmed |
 | `assets/ingress-plus.png` | Ingress Plus | [site](https://ingress.plus/) | Identifying use only; licence not confirmed |
-| `assets/ingress-wiki.svg` | Ingress Wiki | [site](https://ingress.wiki/) | Identifying use only; licence not confirmed |
+| `assets/ingress-wiki.svg` | Ingress Wiki (docs) | [site](https://ingress.wiki/) | Identifying use only; licence not confirmed |
 | `assets/ingress-fandom.webp` | Ingress Wiki (Fandom) | [site](https://ingress.fandom.com/wiki/Main_Page) | Identifying use only; licence not confirmed |
 | `assets/ingressindex.jpg` | Ingress Index | [site](https://t.me/s/ingressindex) | Identifying use only; licence not confirmed |
 | `assets/ingress-guide.svg` | Ingress Guide | [site](https://ingress.guide/) | Identifying use only; licence not confirmed |
 | `assets/ingressgame.svg` | Ingress Game | [site](https://ingressgame.com/) | Identifying use only; licence not confirmed |
 | `assets/smurfling-guide.ico` | Smurfling.Guide | [site](https://smurfling.guide/) | Identifying use only; licence not confirmed |
+| `assets/zaso-items.png` | Zaso Items | [site](https://www.giacintogarcea.com/ingress/items/) | Site icon from giacintogarcea.com, used for identification only |
+| `assets/ingress-wiki.gg.png` | Ingress Wiki (wiki.gg) | [site](https://ingress.wiki.gg/) | Site favicon from ingress.wiki.gg, used for identification only |
 | `assets/iitc.png` | IITC (Community Edition) | [site](https://iitc.app/) | Identifying use only; licence not confirmed |
 | `assets/softspot.ico` | Softspot Ingress | [site](https://softspot.nl/ingress/) | Identifying use only; licence not confirmed |
 | `assets/iitc-next.ico` | IITC Next | [site](https://iitcnext.homans.world/) | Identifying use only; licence not confirmed |
@@ -98,7 +100,7 @@ The asset will then be removed from `assets/`, `docs/assets/` and the generated 
 
 ## Notes / 说明
 
-- 60 assets are listed. 46 of them are shown as identifying use only: no licence for the artwork itself has been confirmed with the owner.
+- 62 assets are listed. 46 of them are shown as identifying use only: no licence for the artwork itself has been confirmed with the owner.
 - Several icons are a project's own favicon or Open Graph image. Where the source site states a licence or usage terms for its artwork, those terms govern; this table does not override them.
 - `smurfling-guide.ico` is the generic favicon that the site itself declares as its icon.
 - **For contributors:** when a pull request adds or replaces an image, add or update its row here in the same pull request, with the source URL. The pull request check does not verify this table automatically.

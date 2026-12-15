@@ -29,7 +29,7 @@
 
 ## 资料与教程
 
-_8 个项目_
+_10 个项目_
 
 ### [Ingress.Tools](https://ingress.tools/)
 
@@ -50,13 +50,13 @@ Ingress 资源、徽章、媒体与工具的综合性集合。
 
 <sub>最新提交 2026-12-02</sub>
 
-### [Ingress Wiki](https://ingress.wiki/)
+### [Ingress Wiki (docs)](https://ingress.wiki/)
 
-开放、由玩家社区维护的 Ingress 维基。
+基于 Starlight 构建的开放社区 Ingress 文档站，提供入门指南，源码在公开 GitHub 仓库。
 
 **标签:** `wiki` · `reference` · `community`
 
-**链接:** [网站](https://ingress.wiki/)
+**链接:** [网站](https://ingress.wiki/) · [GitHub](https://github.com/ingress-wiki/IngressWiki)
 
 
 ### [Ingress Wiki (Fandom)](https://ingress.fandom.com/wiki/Main_Page)
@@ -102,6 +102,24 @@ Ingress 玩法社区指南：占领传送门、建造控制场、加入 Resistan
 **标签:** `guide` · `wiki` · `encyclopedia` · `terminology` · `multilingual`
 
 **链接:** [网站](https://smurfling.guide/)
+
+
+### [Zaso Items](https://www.giacintogarcea.com/ingress/items/)
+
+Zaso 的 Ingress 创作合集：任务拼图裁切工具、贴纸与壁纸图形，以及大量 IITC 插件。
+
+**标签:** `resources` · `iitc` · `plugin` · `graphics` · `banners`
+
+**链接:** [网站](https://www.giacintogarcea.com/ingress/items/)
+
+
+### [Ingress Wiki (wiki.gg)](https://ingress.wiki.gg/)
+
+wiki.gg 上的社区 Ingress 百科，331 篇条目涵盖游戏机制、传送门、人物与背景故事，人人可编辑。
+
+**标签:** `wiki` · `reference` · `encyclopedia` · `community`
+
+**链接:** [网站](https://ingress.wiki.gg/)
 
 
 ## Intel
@@ -332,11 +350,11 @@ _5 个项目_
 
 ### [Ultimate Mission Maker](https://umm.vashiru.tech/)
 
-IITC 插件，用于设计 Ingress 任务拼图并导出 JSON，可导入 Niantic MAT 自动填充任务，避开 MAT 自带地图的缺陷。
+IITC 插件，用于设计 Ingress 任务拼图并导出 JSON，可导入 Niantic MAT 自动填充任务，避开 MAT 自带地图的缺陷。主站为教程博客，原始文档与插件下载仍在配套的镜像站。
 
 **标签:** `missions` · `banners` · `iitc` · `plugin` · `design`
 
-**链接:** [网站](https://umm.vashiru.tech/)
+**链接:** [主站](https://umm.vashiru.tech/) · [文档与下载](https://umm.8bitnoise.rocks/)
 
 
 ## 活动：任务日
@@ -607,6 +625,11 @@ Ingress AMA 问答存档，收录 41 场活动、2910 个问题，可按活动�
 
 - **RSS Feed**（`feed.xml`）：每个项目一条，发布时间取该项目首次提交的 commit 时间（换算为 UTC），按时间倒序。页面支持阅读器自动发现，侧栏提供链接。
 - **顶栏标签云**：位于视图标签右侧、靠右对齐，字号按频次缩放，每次刷新随机排序，点击复用现有标签过滤。
+- **侧栏目录**：每个类别加 emoji 前缀，并在类别名后显示该类的条目数徽章。
+- **新增第三种 PRIME 主题**（取自 Ingress Prime logo 的紫色），作为默认主题与 ENL、RES 并列。
+- **Zaso Items** —— Ingress 图形素材、拼图裁切工具与 IITC 插件合集。加入 *资料与教程*。
+- **Ingress Wiki (wiki.gg)** —— wiki.gg 上的社区 Ingress 百科。加入 *资料与教程*；同名旧站改名为 *Ingress Wiki (docs)* 以示区分。
+- **Ultimate Mission Maker** 卡片现同时链接教程主站与原始文档/下载站。
 - **Ingress Agent Profile Studio** —— 离线特工档案定制器，可编辑勋章、任务与各项数据。加入 *个人数据*。
 - **Ingress MU Calculator** 与 **Ingress MU Heatmap** —— 控制场 MU 计算器（含 API）与全球 S2 单元 MU 密度地图。加入 *多重*。
 - **Glyple** —— 类似 Wordle 的 Ingress 图纹猜谜游戏。加入 *画图*。
