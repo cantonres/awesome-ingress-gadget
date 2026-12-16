@@ -62,7 +62,7 @@ jobs:
               fi
               node scripts/build.mjs
             fi
-            git add -A data/projects.json README.md README_zh.md docs/index.html docs/feed.xml docs/assets
+            git add -A data/projects.json README.md README_zh.md docs/index.html docs/feed.xml docs/feed_en.xml docs/assets
             if git diff --cached --quiet; then
               echo 'No changes to commit.'
               exit 0

@@ -12,6 +12,7 @@
 - [Intel](#intel)
 - [多重](#多重)
 - [个人数据](#个人数据)
+- [计算与规划](#计算与规划)
 - [徽章与成就](#徽章与成就)
 - [拼图任务](#拼图任务)
 - [活动：任务日](#活动任务日)
@@ -23,6 +24,9 @@
 - [藏品](#藏品)
 - [解谜](#解谜)
 - [存档](#存档)
+- [动画与漫画](#动画与漫画)
+- [爱好与社交](#爱好与社交)
+- [其它](#其它)
 - [贡献者](#贡献者)
 
 ---
@@ -208,7 +212,7 @@ link与field策略生成器：为一组传送门和协作特工近似计算最�
 
 ## 个人数据
 
-_7 个项目_
+_6 个项目_
 
 ### [AgentRank](https://agentrank.cradlelabs.com/)
 
@@ -247,16 +251,6 @@ _7 个项目_
 
 <sub>最新提交 2026-11-15</sub>
 
-### [Ingress AP Round](https://nigh.github.io/ingress-ap-round/)
-
-规划工具，计算要达成指定 AP 目标需要执行哪些游戏操作。
-
-**标签:** `ap` · `planner` · `calculator`
-
-**链接:** [网站](https://nigh.github.io/ingress-ap-round/) · [GitHub](https://github.com/Nigh/ingress-ap-round)
-
-<sub>最新提交 2026-08-07</sub>
-
 ### [Ingress Skills Graph](https://cantonres.com/ingress-skills-graph/) *(维护者 [cantonres](https://github.com/cantonres))*
 
 Ingress 六边形技能图生成器——粘贴特工资料或自定义轴，导出透明高清 PNG。
@@ -273,6 +267,38 @@ Ingress 六边形技能图生成器——粘贴特工资料或自定义轴，导
 **标签:** `profile` · `stats` · `customizer` · `offline`
 
 **链接:** [网站](https://profile.niantic.club/)
+
+
+## 计算与规划
+
+_3 个项目_
+
+### [Ingress AP Round](https://nigh.github.io/ingress-ap-round/)
+
+规划工具，计算要达成指定 AP 目标需要执行哪些游戏操作。
+
+**标签:** `ap` · `planner` · `calculator`
+
+**链接:** [网站](https://nigh.github.io/ingress-ap-round/) · [GitHub](https://github.com/Nigh/ingress-ap-round)
+
+<sub>最新提交 2026-08-07</sub>
+
+### [Ingress Maths](https://whres.net/page/IngressMaths.html)
+
+根据传送门上部署的 Resonator、Link Amp、Heat Sink 与 Multi-hack 计算连线距离、冷却时间与入侵次数的工具。
+
+**标签:** `calculator` · `planning` · `tool`
+
+**链接:** [网站](https://whres.net/page/IngressMaths.html)
+
+
+### [VRBB L8 Maximizer](https://xelminoe.github.io/VRBB-L8-Maximizer/)
+
+辅助规划在极稀有战斗信标（VRBB）机制下把 L8 谐振器铺满的工具——例如帮助同阵营三名特工在 15 分钟内建起 L8 传送门。
+
+**标签:** `calculator` · `planning` · `tool`
+
+**链接:** [网站](https://xelminoe.github.io/VRBB-L8-Maximizer/) · [GitHub](https://github.com/Xelminoe/VRBB-L8-Maximizer)
 
 
 ## 徽章与成就
@@ -360,7 +386,7 @@ IITC 插件，用于设计 Ingress 任务拼图并导出 JSON，可导入 Nianti
 
 ## 活动：任务日
 
-_5 个项目_
+_6 个项目_
 
 ### [MD Atlas](https://md-atlas.reiinoki.dpdns.org/)
 
@@ -408,6 +434,15 @@ Ingress Mission Day 探索工具，提供地图、档案与日历视图。
 **链接:** [网站](https://szres.github.io/MDtrace-Data/) · [GitHub](https://github.com/szres/MDtrace-Data)
 
 <sub>最新提交 2026-12-07</sub>
+
+### [Mission Day Info](https://missionday.info/)
+
+按季度整理的 Ingress Mission Day 时间表，列出即将举行与往期的任务日日期及举办城市。
+
+**标签:** `events` · `mission-day` · `calendar`
+
+**链接:** [网站](https://missionday.info/)
+
 
 ## 活动：异常
 
@@ -465,7 +500,7 @@ Global Resonator 的 Ingress First Saturday（FS）活动资讯站。
 
 **标签:** `events` · `first-saturday` · `community`
 
-**链接:** [网站](https://globalresonator.com/ifs/)
+**链接:** [网站](https://globalresonator.com/ifs/) · [镜像](https://cluelessness.net/ifs/events/)
 
 
 ## 画图
@@ -521,7 +556,7 @@ iOS 工具，在每次入侵后读取物品面板、统计获得的物资并保�
 
 ## 机器人与自动化
 
-_2 个项目_
+_5 个项目_
 
 ### [XM Gatekeeper](https://github.com/g0ddag/xm-gatekeeper)
 
@@ -543,9 +578,36 @@ _2 个项目_
 
 <sub>最新提交 2026-11-14</sub>
 
+### [PortalMapBot](https://011842.xyz)
+
+用于查询 Ingress 传送门的 Telegram 机器人——支持按名称、Intel 链接、坐标或 GUID 行内搜索，并可在群聊中自动解析 Intel 链接；附带 PortalFinder 用户脚本。
+
+**标签:** `telegram` · `bot` · `portal` · `intel`
+
+**链接:** [网站](https://011842.xyz) · [Telegram](https://t.me/PortalMapBot)
+
+
+### [AgentMetBot](https://metbotdocs.pages.dev/)
+
+AgentMetBot 的使用文档。这是一个用于 Ingress 特工线下见面（面基）的 Telegram 机器人：在群组中用 /met 确认面基、积累积分与成就、查看排行榜。提供中、英、日三语文档。
+
+**标签:** `telegram` · `bot` · `community` · `meetup`
+
+**链接:** [中文文档](https://metbotdocs.pages.dev/) · [英文文档](https://metbotdocs.pages.dev/en/) · [Telegram](https://t.me/AgentMetBot)
+
+
+### [Ingress Sojourner Reminder](https://github.com/Konano/IngressSojournerReminder)
+
+Telegram 机器人，每天提醒 Ingress 玩家入侵（hack），帮助保持 Sojourner 连续天数。
+
+**标签:** `telegram` · `bot` · `reminder` · `sojourner`
+
+**链接:** [GitHub](https://github.com/Konano/IngressSojournerReminder) · [Telegram](https://t.me/sojourner_reminder_bot)
+
+
 ## 藏品
 
-_2 个项目_
+_3 个项目_
 
 ### [Canton Cards](https://cantonres.com/canton-ingress-cards/) *(维护者 [cantonres](https://github.com/cantonres))*
 
@@ -564,6 +626,15 @@ Ingress 实体周边与收藏卡数据库。
 **标签:** `swag` · `cards` · `merchandise`
 
 **链接:** [网站](https://www.ingress-swag.com/)
+
+
+### [BioCard 模板存档](https://whres.net/page/bio%E5%8D%A1%E6%A8%A1%E6%9D%BF%E5%AD%98%E6%A1%A3)
+
+武汉抵抗军整理的 Ingress BioCard 模板存档（2018–2019 年 PSD 源文件及配套字体）。
+
+**标签:** `biocards` · `template` · `archive` · `graphics`
+
+**链接:** [网站](https://whres.net/page/bio%E5%8D%A1%E6%A8%A1%E6%9D%BF%E5%AD%98%E6%A1%A3)
 
 
 ## 解谜
@@ -602,6 +673,63 @@ Ingress AMA 问答存档，收录 41 场活动、2910 个问题，可按活动�
 **链接:** [网站](https://17173mdc.archive.othing.xyz/)
 
 
+## 动画与漫画
+
+_2 个项目_
+
+### [Ingress: the Animation](https://www.bilibili.com/video/BV1Yt411q76b/)
+
+2018 年 Netflix 推出的 Ingress 动画版，B 站中字 1080P 视频。
+
+**标签:** `anime` · `video` · `media`
+
+**链接:** [网站](https://www.bilibili.com/video/BV1Yt411q76b/)
+
+
+### [Ingress GO](https://ingress-go.tumblr.com/)
+
+hybridjunkie 创作的 Ingress 玩家同人网络漫画——灵感来自真实故事，充满 XM、剧情与蓝军（smurf）的眼泪。
+
+**标签:** `comic` · `webcomic` · `media` · `fan-art`
+
+**链接:** [网站](https://ingress-go.tumblr.com/) · [镜像](https://m.webtoons.com/en/canvas/ingress-go/list?title_no=24495&webtoon-platform-redirect=true)
+
+
+## 爱好与社交
+
+_1 个项目_
+
+### [Rules of Beergress](https://pastebin.com/raw/19BEEeU3)
+
+Beergress Telegram 频道的群规：不许聊天，只发啤酒照片——违反者要请所有在现实中见到你的人喝啤酒。另附 Wall of Shame 与频道轶事。
+
+**标签:** `telegram` · `community` · `rules`
+
+**链接:** [网站](https://pastebin.com/raw/19BEEeU3) · [Telegram](https://t.me/Beergress)
+
+
+## 其它
+
+_2 个项目_
+
+### [中国奇异物质研究所](https://nia.ac.cn/)
+
+《奈安提克计划》世界观下的「中国奇异物质研究所」网站，发布虚构的科研动态、项目进展与会议通知，由电子科技大学 Ingress 社群维护。
+
+**标签:** `lore` · `community` · `china`
+
+**链接:** [网站](https://nia.ac.cn/) · [GitHub](https://github.com/UESTC-Ingress)
+
+
+### [Niantic Project](http://www.nianticproject.com/)
+
+最初的 Niantic Project 调查档案站，收录 2012–2013 年的世界观调查记录（如 The Niantic Calamity、The Sphere of Weirdness 等）。
+
+**标签:** `lore` · `archive` · `history`
+
+**链接:** [网站](http://www.nianticproject.com/)
+
+
 ## 贡献者
 
 感谢所有帮助改进这份清单的人。提交 PR 的贡献者展示其 GitHub 头像；其他通过联系维护者贡献条目或图标的朋友也列在下方。
@@ -619,6 +747,30 @@ Ingress AMA 问答存档，收录 41 场活动、2910 个问题，可按活动�
 - <img src="https://github.com/XClear0.png?size=48" width="32" height="32" alt="@XClear0"> [@XClear0](https://github.com/XClear0)
 
 ## 更新日志
+
+## [2026-12-16]
+
+### 新增
+
+- **PortalMapBot** —— 查询 Ingress 传送门的 Telegram 机器人。加入 *机器人与自动化*。
+- **AgentMetBot** —— 记录 Ingress 特工线下见面（面基）的 Telegram 机器人文档。加入 *机器人与自动化*。
+- **Ingress Sojourner Reminder** —— 每天提醒入侵的 Telegram 机器人。加入 *机器人与自动化*。
+- **中国奇异物质研究所** —— 《奈安提克计划》世界观下的虚构研究机构网站。加入 *其它*。
+- **Niantic Project** —— 最初的 2012–2013 年调查档案站。加入 *其它*。
+- **Mission Day Info** —— 按时间整理的往期与即将举行的任务日列表。加入 *活动：任务日*。
+- **Ingress Maths** —— 传送门连线距离、冷却与入侵次数计算器。加入 *计算与规划*。
+- **VRBB L8 Maximizer** —— 极稀有战斗信标机制下 L8 谐振器布局规划工具。加入 *计算与规划*。
+- **BioCard 模板存档** —— 武汉抵抗军的 BioCard 模板与字体存档。加入 *藏品*。
+- **IngressFS** 卡片增加活动地图镜像链接。
+- **Rules of Beergress** —— Beergress Telegram 频道的群规。加入 *爱好与社交*。
+- **Ingress: the Animation** —— 2018 年 Netflix 出品的 Ingress 动画，附 B 站中字视频。加入 *动画与漫画*。
+- **Ingress GO** —— Ingress 玩家同人网络漫画，附 Webtoons 镜像链接。加入 *动画与漫画*。
+
+### 变更
+
+- **新增四个分类**：*计算与规划*、*其它*、*动画与漫画*、*爱好与社交*。
+- **Ingress AP Round** 从 *个人数据* 移入 *计算与规划*。
+- **双语 RSS**：`feed.xml` 改为中文版，新增 `feed_en.xml` 英文版；侧栏 RSS 链接随界面语言切换。
 
 ## [2026-12-15]
 

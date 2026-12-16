@@ -12,6 +12,7 @@ A curated collection of gadgets, tools, and resources for the Ingress community.
 - [Intel](#intel)
 - [Multi-field](#multi-field)
 - [Personal Data](#personal-data)
+- [Calculators & Planning](#calculators--planning)
 - [Badges & Achievements](#badges--achievements)
 - [Mission Banners](#mission-banners)
 - [Events: Mission Day](#events-mission-day)
@@ -23,6 +24,9 @@ A curated collection of gadgets, tools, and resources for the Ingress community.
 - [Collections](#collections)
 - [Puzzles](#puzzles)
 - [Archives](#archives)
+- [Anime & Comics](#anime--comics)
+- [Hobbies & Social](#hobbies--social)
+- [Other](#other)
 - [Contributors](#contributors)
 
 ---
@@ -208,7 +212,7 @@ An interactive global S2-cell MU density heatmap built from population data, wit
 
 ## Personal Data
 
-_7 projects_
+_6 projects_
 
 ### [AgentRank](https://agentrank.cradlelabs.com/)
 
@@ -247,16 +251,6 @@ An interactive, local-first visualization of personal Ingress GDPR exports with 
 
 <sub>commit 2026-11-15</sub>
 
-### [Ingress AP Round](https://nigh.github.io/ingress-ap-round/)
-
-A planner that calculates which in-game actions hit an exact AP target for a farm session.
-
-**Tags:** `ap` · `planner` · `calculator`
-
-**Links:** [Website](https://nigh.github.io/ingress-ap-round/) · [GitHub](https://github.com/Nigh/ingress-ap-round)
-
-<sub>commit 2026-08-07</sub>
-
 ### [Ingress Skills Graph](https://cantonres.com/ingress-skills-graph/) *(maintained by [cantonres](https://github.com/cantonres))*
 
 A hexagonal Ingress skills graph generator — paste your agent profile or customize the axes, then export a transparent high-resolution PNG.
@@ -273,6 +267,38 @@ A 100% offline Ingress agent profile customizer supporting Ingress Prime and Sca
 **Tags:** `profile` · `stats` · `customizer` · `offline`
 
 **Links:** [Website](https://profile.niantic.club/)
+
+
+## Calculators & Planning
+
+_3 projects_
+
+### [Ingress AP Round](https://nigh.github.io/ingress-ap-round/)
+
+A planner that calculates which in-game actions hit an exact AP target for a farm session.
+
+**Tags:** `ap` · `planner` · `calculator`
+
+**Links:** [Website](https://nigh.github.io/ingress-ap-round/) · [GitHub](https://github.com/Nigh/ingress-ap-round)
+
+<sub>commit 2026-08-07</sub>
+
+### [Ingress Maths](https://whres.net/page/IngressMaths.html)
+
+A calculator for portal link range, cooldown and hack count based on the resonators, Link Amps, Heat Sinks and Multi-hacks deployed on a portal.
+
+**Tags:** `calculator` · `planning` · `tool`
+
+**Links:** [Website](https://whres.net/page/IngressMaths.html)
+
+
+### [VRBB L8 Maximizer](https://xelminoe.github.io/VRBB-L8-Maximizer/)
+
+A planning tool for maximising L8 resonator placement under Very Rare Battle Beacon (VRBB) mechanics — for example helping three agents of the same faction build an L8 portal in 15 minutes.
+
+**Tags:** `calculator` · `planning` · `tool`
+
+**Links:** [Website](https://xelminoe.github.io/VRBB-L8-Maximizer/) · [GitHub](https://github.com/Xelminoe/VRBB-L8-Maximizer)
 
 
 ## Badges & Achievements
@@ -360,7 +386,7 @@ An IITC plugin for designing Ingress mission banners and exporting JSON that the
 
 ## Events: Mission Day
 
-_5 projects_
+_6 projects_
 
 ### [MD Atlas](https://md-atlas.reiinoki.dpdns.org/)
 
@@ -408,6 +434,15 @@ A static dashboard tracking Ingress Mission Day completions, ratings, pace, map 
 **Links:** [Website](https://szres.github.io/MDtrace-Data/) · [GitHub](https://github.com/szres/MDtrace-Data)
 
 <sub>commit 2026-12-07</sub>
+
+### [Mission Day Info](https://missionday.info/)
+
+A chronological list of upcoming and past Ingress Mission Days, grouped by quarter with dates and host cities.
+
+**Tags:** `events` · `mission-day` · `calendar`
+
+**Links:** [Website](https://missionday.info/)
+
 
 ## Events: Anomaly
 
@@ -465,7 +500,7 @@ Global Resonator's coverage of Ingress First Saturday (FS) events.
 
 **Tags:** `events` · `first-saturday` · `community`
 
-**Links:** [Website](https://globalresonator.com/ifs/)
+**Links:** [Website](https://globalresonator.com/ifs/) · [Mirror](https://cluelessness.net/ifs/events/)
 
 
 ## Glyphs
@@ -521,7 +556,7 @@ A Wordle-like Ingress glyph game where you guess the glyph sequence in a few att
 
 ## Bots & Automation
 
-_2 projects_
+_5 projects_
 
 ### [XM Gatekeeper](https://github.com/g0ddag/xm-gatekeeper)
 
@@ -543,9 +578,36 @@ A Telegram bot for Ingress groups that verifies new members with an image challe
 
 <sub>commit 2026-11-14</sub>
 
+### [PortalMapBot](https://011842.xyz)
+
+A Telegram bot for looking up Ingress portals — inline search by title, Intel link, coordinates or GUID, plus automatic Intel-link resolution in group chats. Ships with the PortalFinder userscript.
+
+**Tags:** `telegram` · `bot` · `portal` · `intel`
+
+**Links:** [Website](https://011842.xyz) · [Telegram](https://t.me/PortalMapBot)
+
+
+### [AgentMetBot](https://metbotdocs.pages.dev/)
+
+Documentation for AgentMetBot, a Telegram bot for Ingress agent meetups: confirm a meetup with /met in a group, earn points and achievements, and see the leaderboard. Docs are available in Chinese, English and Japanese.
+
+**Tags:** `telegram` · `bot` · `community` · `meetup`
+
+**Links:** [Docs (Chinese)](https://metbotdocs.pages.dev/) · [Docs (English)](https://metbotdocs.pages.dev/en/) · [Telegram](https://t.me/AgentMetBot)
+
+
+### [Ingress Sojourner Reminder](https://github.com/Konano/IngressSojournerReminder)
+
+A Telegram bot that reminds Ingress players to hack daily, helping them keep their Sojourner streak.
+
+**Tags:** `telegram` · `bot` · `reminder` · `sojourner`
+
+**Links:** [GitHub](https://github.com/Konano/IngressSojournerReminder) · [Telegram](https://t.me/sojourner_reminder_bot)
+
+
 ## Collections
 
-_2 projects_
+_3 projects_
 
 ### [Canton Cards](https://cantonres.com/canton-ingress-cards/) *(maintained by [cantonres](https://github.com/cantonres))*
 
@@ -564,6 +626,15 @@ A database of Ingress physical merchandise and collectible cards.
 **Tags:** `swag` · `cards` · `merchandise`
 
 **Links:** [Website](https://www.ingress-swag.com/)
+
+
+### [BioCard 模板存档](https://whres.net/page/bio%E5%8D%A1%E6%A8%A1%E6%9D%BF%E5%AD%98%E6%A1%A3)
+
+Resistance Wuhan’s archive of Ingress BioCard template PSDs (2018–2019) and the fonts needed to edit them.
+
+**Tags:** `biocards` · `template` · `archive` · `graphics`
+
+**Links:** [Website](https://whres.net/page/bio%E5%8D%A1%E6%A8%A1%E6%9D%BF%E5%AD%98%E6%A1%A3)
 
 
 ## Puzzles
@@ -602,6 +673,63 @@ An archived collection of Ingress Mission Day events in China, preserving event 
 **Links:** [Website](https://17173mdc.archive.othing.xyz/)
 
 
+## Anime & Comics
+
+_2 projects_
+
+### [Ingress: the Animation](https://www.bilibili.com/video/BV1Yt411q76b/)
+
+The 2018 Netflix anime adaptation of Ingress, uploaded to Bilibili with Chinese subtitles in 1080p.
+
+**Tags:** `anime` · `video` · `media`
+
+**Links:** [Website](https://www.bilibili.com/video/BV1Yt411q76b/)
+
+
+### [Ingress GO](https://ingress-go.tumblr.com/)
+
+A fan webcomic about Ingress players by hybridjunkie — inspired by true stories, full of XM, drama and smurf tears.
+
+**Tags:** `comic` · `webcomic` · `media` · `fan-art`
+
+**Links:** [Website](https://ingress-go.tumblr.com/) · [Mirror](https://m.webtoons.com/en/canvas/ingress-go/list?title_no=24495&webtoon-platform-redirect=true)
+
+
+## Hobbies & Social
+
+_1 project_
+
+### [Rules of Beergress](https://pastebin.com/raw/19BEEeU3)
+
+The house rules of the Beergress Telegram channel: no chat, just pictures of your beer — break the rule and you owe a beer to everyone who catches you. Includes the Wall of Shame and channel trivia.
+
+**Tags:** `telegram` · `community` · `rules`
+
+**Links:** [Website](https://pastebin.com/raw/19BEEeU3) · [Telegram](https://t.me/Beergress)
+
+
+## Other
+
+_2 projects_
+
+### [中国奇异物质研究所](https://nia.ac.cn/)
+
+An in-universe site for the China Institute of Exotic Matter from the Niantic Project (奈安提克计划) storyline, publishing fictional research news, project updates and conference notices. Maintained by the UESTC Ingress community.
+
+**Tags:** `lore` · `community` · `china`
+
+**Links:** [Website](https://nia.ac.cn/) · [GitHub](https://github.com/UESTC-Ingress)
+
+
+### [Niantic Project](http://www.nianticproject.com/)
+
+The original Niantic Project investigation site — an archive of in-universe investigations from 2012–2013 (The Niantic Calamity, The Sphere of Weirdness and more).
+
+**Tags:** `lore` · `archive` · `history`
+
+**Links:** [Website](http://www.nianticproject.com/)
+
+
 ## Contributors
 
 Thanks to everyone who helped improve this list. PR authors are shown with their GitHub avatar; others contributed entries or assets by contacting the maintainer.
@@ -619,6 +747,30 @@ Thanks to everyone who helped improve this list. PR authors are shown with their
 - <img src="https://github.com/XClear0.png?size=48" width="32" height="32" alt="@XClear0"> [@XClear0](https://github.com/XClear0)
 
 ## Changelog
+
+## [2026-12-16]
+
+### Added
+
+- **PortalMapBot** — a Telegram bot for looking up Ingress portals. Added to *Bots & Automation*.
+- **AgentMetBot** — documentation for a Telegram bot that tracks Ingress agent meetups. Added to *Bots & Automation*.
+- **Ingress Sojourner Reminder** — a Telegram bot that reminds players to hack daily. Added to *Bots & Automation*.
+- **中国奇异物质研究所** — an in-universe Niantic Project research institute site. Added to *Other*.
+- **Niantic Project** — the original 2012–2013 investigation archive. Added to *Other*.
+- **Mission Day Info** — a chronological list of past and upcoming Mission Days. Added to *Events: Mission Day*.
+- **Ingress Maths** — a portal range, cooldown and hack calculator. Added to *Calculators & Planning*.
+- **VRBB L8 Maximizer** — a planner for L8 resonator placement under Very Rare Battle Beacon mechanics. Added to *Calculators & Planning*.
+- **BioCard 模板存档** — Resistance Wuhan’s archive of BioCard PSD templates and fonts. Added to *Collections*.
+- **IngressFS** now links to its event-map mirror.
+- **Rules of Beergress** — the house rules of the Beergress Telegram channel. Added to *Hobbies & Social*.
+- **Ingress: the Animation** — the 2018 Netflix anime, with a Chinese-subtitled Bilibili upload. Added to *Anime & Comics*.
+- **Ingress GO** — a fan webcomic about Ingress players, with a Webtoons mirror. Added to *Anime & Comics*.
+
+### Changed
+
+- **Four new categories**: *Calculators & Planning*, *Other*, *Anime & Comics* and *Hobbies & Social*.
+- **Ingress AP Round** moved from *Personal Data* to *Calculators & Planning*.
+- **Bilingual RSS feeds**: `feed.xml` is now the Chinese edition and `feed_en.xml` the English edition; the sidebar RSS link follows the interface language.
 
 ## [2026-12-15]
 

@@ -1,395 +1,479 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Awesome Ingress Gadget</title>
+    <title>Awesome Ingress Gadget（中文）</title>
     <link>https://cantonres.com/awesome-ingress-gadget/</link>
-    <description>A curated collection of gadgets, tools, and resources for the Ingress community.</description>
-    <language>en</language>
+    <description>为 Ingress 玩家社区精选的小玩意儿、工具与资源。</description>
+    <language>zh-CN</language>
     <atom:link href="https://cantonres.com/awesome-ingress-gadget/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>Ingress Wiki (docs) — Resources &amp; Tutorials</title>
+      <title>中国奇异物质研究所 — 其它</title>
+      <link>https://nia.ac.cn/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description>《奈安提克计划》世界观下的「中国奇异物质研究所」网站，发布虚构的科研动态、项目进展与会议通知，由电子科技大学 Ingress 社群维护。</description>
+    </item>
+    <item>
+      <title>AgentMetBot — 机器人与自动化</title>
+      <link>https://metbotdocs.pages.dev/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#agentmetbot</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description>AgentMetBot 的使用文档。这是一个用于 Ingress 特工线下见面（面基）的 Telegram 机器人：在群组中用 /met 确认面基、积累积分与成就、查看排行榜。提供中、英、日三语文档。</description>
+    </item>
+    <item>
+      <title>BioCard 模板存档 — 藏品</title>
+      <link>https://whres.net/page/bio%E5%8D%A1%E6%A8%A1%E6%9D%BF%E5%AD%98%E6%A1%A3</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#biocard</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description>武汉抵抗军整理的 Ingress BioCard 模板存档（2018–2019 年 PSD 源文件及配套字体）。</description>
+    </item>
+    <item>
+      <title>Ingress GO — 动画与漫画</title>
+      <link>https://ingress-go.tumblr.com/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-go</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description>hybridjunkie 创作的 Ingress 玩家同人网络漫画——灵感来自真实故事，充满 XM、剧情与蓝军（smurf）的眼泪。</description>
+    </item>
+    <item>
+      <title>Ingress Maths — 计算与规划</title>
+      <link>https://whres.net/page/IngressMaths.html</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-maths</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description>根据传送门上部署的 Resonator、Link Amp、Heat Sink 与 Multi-hack 计算连线距离、冷却时间与入侵次数的工具。</description>
+    </item>
+    <item>
+      <title>Ingress Sojourner Reminder — 机器人与自动化</title>
+      <link>https://github.com/Konano/IngressSojournerReminder</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-sojourner-reminder</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Telegram 机器人，每天提醒 Ingress 玩家入侵（hack），帮助保持 Sojourner 连续天数。</description>
+    </item>
+    <item>
+      <title>Ingress: the Animation — 动画与漫画</title>
+      <link>https://www.bilibili.com/video/BV1Yt411q76b/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-the-animation</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2018 年 Netflix 推出的 Ingress 动画版，B 站中字 1080P 视频。</description>
+    </item>
+    <item>
+      <title>Mission Day Info — 活动：任务日</title>
+      <link>https://missionday.info/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#mission-day-info</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description>按季度整理的 Ingress Mission Day 时间表，列出即将举行与往期的任务日日期及举办城市。</description>
+    </item>
+    <item>
+      <title>Niantic Project — 其它</title>
+      <link>http://www.nianticproject.com/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#niantic-project</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description>最初的 Niantic Project 调查档案站，收录 2012–2013 年的世界观调查记录（如 The Niantic Calamity、The Sphere of Weirdness 等）。</description>
+    </item>
+    <item>
+      <title>PortalMapBot — 机器人与自动化</title>
+      <link>https://011842.xyz</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#portalmapbot</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description>用于查询 Ingress 传送门的 Telegram 机器人——支持按名称、Intel 链接、坐标或 GUID 行内搜索，并可在群聊中自动解析 Intel 链接；附带 PortalFinder 用户脚本。</description>
+    </item>
+    <item>
+      <title>Rules of Beergress — 爱好与社交</title>
+      <link>https://pastebin.com/raw/19BEEeU3</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#rules-of-beergress</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Beergress Telegram 频道的群规：不许聊天，只发啤酒照片——违反者要请所有在现实中见到你的人喝啤酒。另附 Wall of Shame 与频道轶事。</description>
+    </item>
+    <item>
+      <title>VRBB L8 Maximizer — 计算与规划</title>
+      <link>https://xelminoe.github.io/VRBB-L8-Maximizer/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#vrbb-l8-maximizer</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description>辅助规划在极稀有战斗信标（VRBB）机制下把 L8 谐振器铺满的工具——例如帮助同阵营三名特工在 15 分钟内建起 L8 传送门。</description>
+    </item>
+    <item>
+      <title>Ingress Wiki (docs) — 资料与教程</title>
       <link>https://ingress.wiki/</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-wiki-docs</guid>
       <pubDate>Tue, 15 Dec 2026 12:50:30 GMT</pubDate>
-      <description>An open, community-maintained Ingress documentation site built on Starlight, with starter guides and a public GitHub repository.</description>
+      <description>基于 Starlight 构建的开放社区 Ingress 文档站，提供入门指南，源码在公开 GitHub 仓库。</description>
     </item>
     <item>
-      <title>Ingress Wiki (wiki.gg) — Resources &amp; Tutorials</title>
+      <title>Ingress Wiki (wiki.gg) — 资料与教程</title>
       <link>https://ingress.wiki.gg/</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-wiki-wiki-gg</guid>
       <pubDate>Tue, 15 Dec 2026 12:50:30 GMT</pubDate>
-      <description>A community-written Ingress encyclopedia on wiki.gg, with 331 articles covering the game, portals, characters and lore, open for anyone to edit.</description>
+      <description>wiki.gg 上的社区 Ingress 百科，331 篇条目涵盖游戏机制、传送门、人物与背景故事，人人可编辑。</description>
     </item>
     <item>
-      <title>Zaso Items — Resources &amp; Tutorials</title>
+      <title>Zaso Items — 资料与教程</title>
       <link>https://www.giacintogarcea.com/ingress/items/</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#zaso-items</guid>
       <pubDate>Tue, 15 Dec 2026 12:50:30 GMT</pubDate>
-      <description>Zaso&apos;s Ingress creations: a mission banner cropper, sticker and wallpaper graphics, and a large collection of IITC plugins.</description>
+      <description>Zaso 的 Ingress 创作合集：任务拼图裁切工具、贴纸与壁纸图形，以及大量 IITC 插件。</description>
     </item>
     <item>
-      <title>Glyple — Glyphs</title>
+      <title>Glyple — 画图</title>
       <link>https://reirei0000.github.io/glyple/</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#glyple</guid>
       <pubDate>Tue, 15 Dec 2026 02:02:45 GMT</pubDate>
-      <description>A Wordle-like Ingress glyph game where you guess the glyph sequence in a few attempts.</description>
+      <description>类似 Wordle 的 Ingress 图纹猜谜游戏，在有限次数内猜出图纹序列。</description>
     </item>
     <item>
       <title>Ingress Intel Globe — Intel</title>
       <link>https://reirei0000.github.io/intel-globe/</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-intel-globe</guid>
       <pubDate>Tue, 15 Dec 2026 02:02:45 GMT</pubDate>
-      <description>A bookmarklet that renders loaded Intel Map or IITC portals, links and fields on a 3D Mapbox globe with great-circle geodesics.</description>
+      <description>书签工具，将 Intel 地图或 IITC 已加载的传送门、连线与控制场以大圆航线渲染到 3D Mapbox 地球仪上。</description>
     </item>
     <item>
-      <title>Ingress MU Calculator — Multi-field</title>
+      <title>Ingress MU Calculator — 多重</title>
       <link>https://mu.investigatexm.com/</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-mu-calculator</guid>
       <pubDate>Tue, 15 Dec 2026 02:02:45 GMT</pubDate>
-      <description>A calculator that computes the Mind Units of a control field from three portal coordinates, with a public API for the same calculation.</description>
+      <description>根据三个传送门坐标计算控制场 Mind Units 的计算器，并提供相同算法的公开 API。</description>
     </item>
     <item>
-      <title>Ingress MU Heatmap — Multi-field</title>
+      <title>Ingress MU Heatmap — 多重</title>
       <link>https://reirei0000.github.io/ingress-mu-heatmap/</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-mu-heatmap</guid>
       <pubDate>Tue, 15 Dec 2026 02:02:45 GMT</pubDate>
-      <description>An interactive global S2-cell MU density heatmap built from population data, with a control-field cell calculator for estimating field value.</description>
+      <description>基于人口数据的全球 S2 单元 MU 密度交互热力图，附控制场单元计算器用于估算场地价值。</description>
     </item>
     <item>
-      <title>Ingress Agent Profile Studio — Personal Data</title>
+      <title>Ingress Agent Profile Studio — 个人数据</title>
       <link>https://profile.niantic.club/</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-agent-profile-studio</guid>
       <pubDate>Tue, 15 Dec 2026 00:34:37 GMT</pubDate>
-      <description>A 100% offline Ingress agent profile customizer supporting Ingress Prime and Scanner REDACTED, with editable medals, missions, 3D avatars and all 13 stat categories.</description>
+      <description>完全离线的 Ingress 特工档案定制器，支持 Ingress Prime 与 Scanner REDACTED，可编辑勋章、任务、3D 头像及全部 13 类数据。</description>
     </item>
     <item>
-      <title>Shanghai Mission Day 2026 Guide — Events: Mission Day</title>
+      <title>Shanghai Mission Day 2026 Guide — 活动：任务日</title>
       <link>https://shanghai-md2026-guide.app.workbuddy.host/?sharecode=MEBXKP6X2B</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#shanghai-mission-day-2026-guide</guid>
       <pubDate>Sun, 13 Dec 2026 02:06:36 GMT</pubDate>
-      <description>Route guide for Shanghai Mission Day 2026: six missions along the former residences from Jiaotong University to Jing&apos;an Temple, with an interactive map, transit notes and a night-route option.</description>
+      <description>上海 Mission Day 2026 路线指引：从交通大学到静安寺沿名人故居的六项任务，含交互地图、交通提示与夜刷路线。</description>
     </item>
     <item>
-      <title>Glyph Predictor — Glyphs</title>
+      <title>Glyph Predictor — 画图</title>
       <link>https://play.google.com/store/apps/details?id=com.chibatching.glyphpredictor</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#glyph-predictor</guid>
       <pubDate>Sat, 12 Dec 2026 11:07:26 GMT</pubDate>
-      <description>An Android app that predicts the rest of an Ingress glyph sequence from the glyphs you have entered so far, for practising the glyph mini-game.</description>
+      <description>安卓应用，根据已输入的图纹预测后续 Ingress 图纹序列，用于练习图纹小游戏。</description>
     </item>
     <item>
-      <title>ING-reCAPTCHA — Bots &amp; Automation</title>
+      <title>ING-reCAPTCHA — 机器人与自动化</title>
       <link>https://github.com/szres/ING-reCAPTCHA</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ing-recaptcha</guid>
       <pubDate>Sat, 12 Dec 2026 11:07:26 GMT</pubDate>
-      <description>A Telegram bot for Ingress groups that verifies new members with an image challenge before granting them permission to speak.</description>
+      <description>用于 Ingress 社群的 Telegram 入群验证机器人，新成员需通过图片识别验证才可发言。</description>
     </item>
     <item>
-      <title>Ingress.Tools — Resources &amp; Tutorials</title>
+      <title>Ingress.Tools — 资料与教程</title>
       <link>https://ingress.tools/</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-tools</guid>
       <pubDate>Fri, 11 Dec 2026 15:30:43 GMT</pubDate>
-      <description>A collection of Ingress tools and guides: passcode decoding, key farming and link range calculators, field plans, fielding techniques and anomaly dates.</description>
+      <description>Ingress 工具与指南集合：密文解码、钥匙收集与连线距离计算器、布场方案、连线技巧与异常活动日期。</description>
     </item>
     <item>
-      <title>Maxfield Link Overlay — Multi-field</title>
+      <title>Maxfield Link Overlay — 多重</title>
       <link>https://github.com/XClear0/Maxfield-Link-Overlay/releases</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#maxfield-link-overlay</guid>
       <pubDate>Fri, 11 Dec 2026 15:30:43 GMT</pubDate>
-      <description>An Android overlay app that imports Maxfield plans and shows the current link&apos;s endpoints, assigned agent and remaining keys on top of other apps.</description>
+      <description>安卓悬浮窗应用，导入 Maxfield 规划后在其它应用上方显示当前连线的起终点、负责特工与剩余钥匙数。</description>
     </item>
     <item>
-      <title>Ingress Maxfield — Multi-field</title>
+      <title>Ingress Maxfield — 多重</title>
       <link>https://www.ingress-maxfield.com/</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-maxfield</guid>
       <pubDate>Fri, 11 Dec 2026 12:06:23 GMT</pubDate>
-      <description>A linking and fielding strategy generator: for a set of portals and cooperating agents it approximates the best link order, maximizing AP while minimizing keys per portal and the walking.</description>
+      <description>link与field策略生成器：为一组传送门和协作特工近似计算最优连线顺序，AP最高、单人钥匙需求最少、走路最少。</description>
     </item>
     <item>
-      <title>Ingress Swag Badges — Badges &amp; Achievements</title>
+      <title>Ingress Swag Badges — 徽章与成就</title>
       <link>https://www.ingress-swag.com/badges/</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-swag-badges</guid>
       <pubDate>Fri, 11 Dec 2026 12:06:23 GMT</pubDate>
-      <description>A catalog of Ingress biocards with the badge picture unlocked by each passcode, grouped by character and by anomaly.</description>
+      <description>Ingress 人头卡解锁徽章对照图鉴，按人物与异常活动分组。</description>
     </item>
     <item>
-      <title>Ingress AMA Archive — Archives</title>
+      <title>Ingress AMA Archive — 存档</title>
       <link>https://ingressama.com/</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-ama-archive</guid>
       <pubDate>Fri, 11 Dec 2026 11:47:22 GMT</pubDate>
-      <description>An archive of 41 Ingress AMAs with 2,910 questions, searchable by event.</description>
+      <description>Ingress AMA 问答存档，收录 41 场活动、2910 个问题，可按活动检索。</description>
     </item>
     <item>
-      <title>Ingress Decode Skill — Puzzles</title>
+      <title>Ingress Decode Skill — 解谜</title>
       <link>https://github.com/ReiiNoki/ingress-decode-skill</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-decode-skill</guid>
       <pubDate>Fri, 11 Dec 2026 11:47:22 GMT</pubDate>
-      <description>A skill and reference for decoding Ingress glyph and puzzle challenges, with a beginner decode guide.</description>
+      <description>用于解读 Ingress 图纹与解谜挑战的技能文档与参考资料，含新手解码指南。</description>
     </item>
     <item>
-      <title>Mission Day China Archive — Archives</title>
+      <title>Mission Day China Archive — 存档</title>
       <link>https://17173mdc.archive.othing.xyz/</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#mission-day-china-archive</guid>
       <pubDate>Fri, 11 Dec 2026 11:47:22 GMT</pubDate>
-      <description>An archived collection of Ingress Mission Day events in China, preserving event pages and mission data.</description>
+      <description>中国地区 Ingress 任务日活动的存档，保留活动页面与任务数据。</description>
     </item>
     <item>
       <title>IITC Next — Intel</title>
       <link>https://iitcnext.homans.world/</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#iitc-next</guid>
       <pubDate>Thu, 10 Dec 2026 03:23:47 GMT</pubDate>
-      <description>A third-party Android app for IITC (Ingress Intel Total Conversion), providing an intel map client for mobile devices.</description>
+      <description>IITC（Ingress Intel Total Conversion）的第三方安卓应用，在移动设备上提供情报地图客户端。</description>
     </item>
     <item>
-      <title>Ingress Game — Resources &amp; Tutorials</title>
+      <title>Ingress Game — 资料与教程</title>
       <link>https://ingressgame.com/</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-game</guid>
       <pubDate>Thu, 10 Dec 2026 03:23:47 GMT</pubDate>
-      <description>A community guide to how to play Ingress — capturing portals, building control fields, and joining the Resistance — for Android and iOS.</description>
+      <description>Ingress 玩法社区指南：占领传送门、建造控制场、加入 Resistance，适用于 Android 与 iOS。</description>
     </item>
     <item>
-      <title>Ingress Guide — Resources &amp; Tutorials</title>
+      <title>Ingress Guide — 资料与教程</title>
       <link>https://ingress.guide/</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-guide</guid>
       <pubDate>Thu, 10 Dec 2026 03:23:47 GMT</pubDate>
-      <description>A multilingual beginner-to-advanced guide to playing Ingress.</description>
+      <description>多语言 Ingress 入门到进阶玩法指南。</description>
     </item>
     <item>
-      <title>Ingress Skills Graph — Personal Data</title>
+      <title>Ingress Skills Graph — 个人数据</title>
       <link>https://cantonres.com/ingress-skills-graph/</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-skills-graph</guid>
       <pubDate>Thu, 10 Dec 2026 03:23:47 GMT</pubDate>
-      <description>A hexagonal Ingress skills graph generator — paste your agent profile or customize the axes, then export a transparent high-resolution PNG.</description>
+      <description>Ingress 六边形技能图生成器——粘贴特工资料或自定义轴，导出透明高清 PNG。</description>
     </item>
     <item>
-      <title>Smurfling.Guide — Resources &amp; Tutorials</title>
+      <title>Smurfling.Guide — 资料与教程</title>
       <link>https://smurfling.guide/</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#smurfling-guide</guid>
       <pubDate>Thu, 10 Dec 2026 03:23:47 GMT</pubDate>
-      <description>An encyclopedia-style Ingress guide covering the scanner, hacking, links, fields, equipment, and terminology, in English and Spanish.</description>
+      <description>百科式 Ingress 攻略站，涵盖扫描器、入侵、链接、控制场、装备与术语，支持英文与西语。</description>
     </item>
     <item>
       <title>Softspot Ingress — Intel</title>
       <link>https://softspot.nl/ingress/</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#softspot-ingress</guid>
       <pubDate>Thu, 10 Dec 2026 03:23:47 GMT</pubDate>
-      <description>A collection of Ingress tools and utilities hosted by Softspot, including mission banner cropping and other agent resources.</description>
+      <description>Softspot 提供的 Ingress 工具合集，包括任务拼图裁切等特工资源。</description>
     </item>
     <item>
-      <title>Agent Stats — Personal Data</title>
+      <title>Agent Stats — 个人数据</title>
       <link>https://www.agent-stats.com/</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#agent-stats</guid>
       <pubDate>Thu, 10 Dec 2026 00:43:19 GMT</pubDate>
-      <description>A tool that gives Ingress agents an overview of their in-game statistics and progress.</description>
+      <description>为 Ingress 特工提供游戏统计与成长概览的工具。</description>
     </item>
     <item>
-      <title>AgentRank — Personal Data</title>
+      <title>AgentRank — 个人数据</title>
       <link>https://agentrank.cradlelabs.com/</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#agentrank</guid>
       <pubDate>Thu, 10 Dec 2026 00:43:19 GMT</pubDate>
-      <description>An unofficial community leaderboard for competitive Ingress agents, with stats upload and global rankings.</description>
+      <description>非官方 Ingress 特工竞技排行榜，支持上传数据、全球排名与城市/阵营对比。</description>
     </item>
     <item>
-      <title>Dynamic Glyph — Glyphs</title>
+      <title>Dynamic Glyph — 画图</title>
       <link>https://glyph.szres.org/</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#dynamic-glyph</guid>
       <pubDate>Thu, 10 Dec 2026 00:43:19 GMT</pubDate>
-      <description>An iOS tool that reads item panels after each Ingress hack, counts gear received, and keeps hack statistics.</description>
+      <description>iOS 工具，在每次入侵后读取物品面板、统计获得的物资并保留入侵记录。</description>
     </item>
     <item>
-      <title>Guangzhou Mission Day 2026 — Events: Mission Day</title>
+      <title>Guangzhou Mission Day 2026 — 活动：任务日</title>
       <link>https://gzmd.boki.one/</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#guangzhou-mission-day-2026</guid>
       <pubDate>Thu, 10 Dec 2026 00:43:19 GMT</pubDate>
-      <description>Guide for Guangzhou Mission Day 2026: 24 missions, interactive map, food and transit info.</description>
+      <description>广州 Mission Day 2026 指南：24 个任务、交互地图、美食与交通指引。</description>
     </item>
     <item>
       <title>IITC (Community Edition) — Intel</title>
       <link>https://iitc.app/</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#iitc-community-edition</guid>
       <pubDate>Thu, 10 Dec 2026 00:43:19 GMT</pubDate>
-      <description>Ingress Intel Total Conversion — a browser add-on that extends the Ingress intel map with new features, maintained by the community.</description>
+      <description>Ingress Intel Total Conversion——扩展 Ingress 情报地图的浏览器插件，由社区维护。</description>
     </item>
     <item>
-      <title>Ingress Agent Ranking — Personal Data</title>
+      <title>Ingress Agent Ranking — 个人数据</title>
       <link>https://www.luizcasara.com/ingress/ranking</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-agent-ranking</guid>
       <pubDate>Thu, 10 Dec 2026 00:43:19 GMT</pubDate>
-      <description>A public, live ranking of Ingress agents, comparing stats exports across construction, destruction, exploration, hacking, and links and fields.</description>
+      <description>公开的 Ingress 特工数据实时排行，按建造、摧毁、探索、入侵、连线与控制区域五个维度对比 AP 等统计指标。</description>
     </item>
     <item>
-      <title>Ingress Anomaly Stats — Events: Anomaly</title>
+      <title>Ingress Anomaly Stats — 活动：异常</title>
       <link>https://linktr.ee/ingressanomalystats</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-anomaly-stats</guid>
       <pubDate>Thu, 10 Dec 2026 00:43:19 GMT</pubDate>
-      <description>An archive of Ingress anomalies, with a companion timeline page.</description>
+      <description>Ingress 异常活动档案库。</description>
     </item>
     <item>
-      <title>Ingress AP Round — Personal Data</title>
+      <title>Ingress AP Round — 计算与规划</title>
       <link>https://nigh.github.io/ingress-ap-round/</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-ap-round</guid>
       <pubDate>Thu, 10 Dec 2026 00:43:19 GMT</pubDate>
-      <description>A planner that calculates which in-game actions hit an exact AP target for a farm session.</description>
+      <description>规划工具，计算要达成指定 AP 目标需要执行哪些游戏操作。</description>
     </item>
     <item>
-      <title>Ingress Glyph Tools — Glyphs</title>
+      <title>Ingress Glyph Tools — 画图</title>
       <link>https://gm9.github.io/ingress-glyph-tools/</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-glyph-tools</guid>
       <pubDate>Thu, 10 Dec 2026 00:43:19 GMT</pubDate>
-      <description>A JavaScript library and tools for Ingress Glyph, including an input pad and glyph code generation.</description>
+      <description>Ingress 图纹（Glyph）的 JavaScript 库与工具，提供输入板与图纹码生成。</description>
     </item>
     <item>
-      <title>Ingress Index — Resources &amp; Tutorials</title>
+      <title>Ingress Index — 资料与教程</title>
       <link>https://t.me/s/ingressindex</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-index</guid>
       <pubDate>Thu, 10 Dec 2026 00:43:19 GMT</pubDate>
-      <description>A Telegram channel indexing Ingress tools, bots, and community resources.</description>
+      <description>索引 Ingress 工具、机器人与社区资源的 Telegram 频道。</description>
     </item>
     <item>
-      <title>Ingress Shards Map — Events: Shard Event</title>
+      <title>Ingress Shards Map — 活动：碎片战</title>
       <link>https://ingress-shards.github.io/</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-shards-map</guid>
       <pubDate>Thu, 10 Dec 2026 00:43:19 GMT</pubDate>
-      <description>An interactive Leaflet map of Ingress shard events, tracking shard movements, links, scores, and site statistics across seasons.</description>
+      <description>交互式碎片事件地图，追踪各赛季碎片的移动、连线、得分与站点统计。</description>
     </item>
     <item>
-      <title>Ingress Shards Map (i18n) — Events: Shard Event</title>
+      <title>Ingress Shards Map (i18n) — 活动：碎片战</title>
       <link>https://shards.ingress.observer/</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-shards-map-i18n</guid>
       <pubDate>Thu, 10 Dec 2026 00:43:19 GMT</pubDate>
-      <description>A forked and internationalized build of the Shards Map, with translated interface and community-driven improvements.</description>
+      <description>碎片地图的 fork 改进版，提供多语言界面与社区增量改进。</description>
     </item>
     <item>
-      <title>Ingress Swag — Collections</title>
+      <title>Ingress Swag — 藏品</title>
       <link>https://www.ingress-swag.com/</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-swag</guid>
       <pubDate>Thu, 10 Dec 2026 00:43:19 GMT</pubDate>
-      <description>A database of Ingress physical merchandise and collectible cards.</description>
+      <description>Ingress 实体周边与收藏卡数据库。</description>
     </item>
     <item>
-      <title>Ingress Wiki (Fandom) — Resources &amp; Tutorials</title>
+      <title>Ingress Wiki (Fandom) — 资料与教程</title>
       <link>https://ingress.fandom.com/wiki/Main_Page</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-wiki-fandom</guid>
       <pubDate>Thu, 10 Dec 2026 00:43:19 GMT</pubDate>
-      <description>The Ingress community wiki hosted on Fandom, covering the game&apos;s lore, mechanics and terms.</description>
+      <description>托管于 Fandom 的 Ingress 玩家维基，涵盖游戏背景、机制与术语。</description>
     </item>
     <item>
-      <title>IngressFS — Events: First Saturday</title>
+      <title>IngressFS — 活动：首周六</title>
       <link>https://globalresonator.com/ifs/</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingressfs</guid>
       <pubDate>Thu, 10 Dec 2026 00:43:19 GMT</pubDate>
-      <description>Global Resonator&apos;s coverage of Ingress First Saturday (FS) events.</description>
+      <description>Global Resonator 的 Ingress First Saturday（FS）活动资讯站。</description>
     </item>
     <item>
-      <title>MDTrace — Events: Mission Day</title>
+      <title>MDTrace — 活动：任务日</title>
       <link>https://szres.github.io/MDtrace-Data/</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#mdtrace</guid>
       <pubDate>Thu, 10 Dec 2026 00:43:19 GMT</pubDate>
-      <description>A static dashboard tracking Ingress Mission Day completions, ratings, pace, map and weather, refreshed every five minutes from Ingress Intel.</description>
+      <description>静态面板，每 5 分钟从 Ingress Intel 采集 Mission Day 任务完成数、评分、节奏、地图与天气数据。</description>
     </item>
     <item>
-      <title>Mission Banner Cropper — Mission Banners</title>
+      <title>Mission Banner Cropper — 拼图任务</title>
       <link>https://softspot.nl/ingress/bannercropper/</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#mission-banner-cropper</guid>
       <pubDate>Thu, 10 Dec 2026 00:43:19 GMT</pubDate>
-      <description>A modified mission banner cropper with correct Ingress Prime badge spacing and extra functions.</description>
+      <description>改进版任务拼图裁切工具，修正 Ingress Prime 徽章间距并增加额外功能。</description>
     </item>
     <item>
-      <title>Mission Day Sites — Events: Mission Day</title>
+      <title>Mission Day Sites — 活动：任务日</title>
       <link>https://missionday.site/</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#mission-day-sites</guid>
       <pubDate>Thu, 10 Dec 2026 00:43:19 GMT</pubDate>
-      <description>A directory of past and upcoming Mission Day events by region, quarter and type.</description>
+      <description>按地区、季度与类型整理的历史及即将举办的 Mission Day 活动目录。</description>
     </item>
     <item>
-      <title>OpenBanners — Mission Banners</title>
+      <title>OpenBanners — 拼图任务</title>
       <link>https://www.openbanners.org/</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#openbanners</guid>
       <pubDate>Thu, 10 Dec 2026 00:43:19 GMT</pubDate>
-      <description>An open-source front-end for finding Ingress mission banners by place, planning Mission Days, and walking them with the OpenBanners Overlay.</description>
+      <description>开源前端，可按地点查找 Ingress 拼图、规划 Mission Day，并用 OpenBanners Overlay 实地走访。</description>
     </item>
     <item>
-      <title>The Glyphtionary — Glyphs</title>
+      <title>The Glyphtionary — 画图</title>
       <link>http://glyphtionary.com/</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#the-glyphtionary</guid>
       <pubDate>Thu, 10 Dec 2026 00:43:19 GMT</pubDate>
-      <description>A comprehensive list of Ingress glyphs, updated from in-game reveals and official media.</description>
+      <description>全面的 Ingress 图纹（Glyph）列表，持续收录游戏内外公布的图纹。</description>
     </item>
     <item>
-      <title>Ultimate Mission Maker — Mission Banners</title>
+      <title>Ultimate Mission Maker — 拼图任务</title>
       <link>https://umm.vashiru.tech/</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ultimate-mission-maker</guid>
       <pubDate>Thu, 10 Dec 2026 00:43:19 GMT</pubDate>
-      <description>An IITC plugin for designing Ingress mission banners and exporting JSON that the Niantic MAT can import to fill in missions, avoiding the flaws of MAT&apos;s own map. The main site is a tutorial blog; the original documentation and plugin download remain on a companion site.</description>
+      <description>IITC 插件，用于设计 Ingress 任务拼图并导出 JSON，可导入 Niantic MAT 自动填充任务，避开 MAT 自带地图的缺陷。主站为教程博客，原始文档与插件下载仍在配套的镜像站。</description>
     </item>
     <item>
-      <title>AgentsKit — Events: Anomaly</title>
+      <title>AgentsKit — 活动：异常</title>
       <link>https://agentskit.org/</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#agentskit</guid>
       <pubDate>Sat, 05 Dec 2026 00:52:31 GMT</pubDate>
-      <description>A planner for Ingress seasons with progress tracking, token estimation, and medal tier forecasts.</description>
+      <description>Ingress 赛季规划工具，支持进度跟踪、令牌估算与奖牌等级预测。</description>
     </item>
     <item>
-      <title>BadgeLab — Badges &amp; Achievements</title>
+      <title>BadgeLab — 徽章与成就</title>
       <link>https://badge.vtx.space/</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#badgelab</guid>
       <pubDate>Sat, 05 Dec 2026 00:52:31 GMT</pubDate>
-      <description>An Ingress badge and medal layout simulator with profile planning and screenshot import.</description>
+      <description>Ingress 徽章与奖牌布局模拟器，支持档案规划与截图导入。</description>
     </item>
     <item>
-      <title>Bannergress — Mission Banners</title>
+      <title>Bannergress — 拼图任务</title>
       <link>https://bannergress.com/</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#bannergress</guid>
       <pubDate>Sat, 05 Dec 2026 00:52:31 GMT</pubDate>
-      <description>A community platform for browsing, mapping, and tracking Ingress banner missions.</description>
+      <description>用于浏览、地图标注与追踪 Ingress 拼图任务的社区平台。</description>
     </item>
     <item>
-      <title>Canton Cards — Collections</title>
+      <title>Canton Cards — 藏品</title>
       <link>https://cantonres.com/canton-ingress-cards/</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#canton-cards</guid>
       <pubDate>Sat, 05 Dec 2026 00:52:31 GMT</pubDate>
-      <description>An archive of official and player cards, designed to be forked and adapted to other regions.</description>
+      <description>官方卡与玩家卡的档案库，可被其他地区玩家 fork 后改为本地版本。</description>
     </item>
     <item>
-      <title>Ingress Banner Atlas — Mission Banners</title>
+      <title>Ingress Banner Atlas — 拼图任务</title>
       <link>https://github.com/cantonres/ingress-banner-atlas</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-banner-atlas</guid>
       <pubDate>Sat, 05 Dec 2026 00:52:31 GMT</pubDate>
-      <description>A searchable, filterable map and statistics view of Ingress banner missions.</description>
+      <description>可检索、可筛选的 Ingress 拼图任务地图与统计视图。</description>
     </item>
     <item>
-      <title>Ingress GDPR Personal Data Visualizer — Personal Data</title>
+      <title>Ingress GDPR Personal Data Visualizer — 个人数据</title>
       <link>https://github.com/cantonres/ingress-gdpr-personal-data-visualizer</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-gdpr-personal-data-visualizer</guid>
       <pubDate>Sat, 05 Dec 2026 00:52:31 GMT</pubDate>
-      <description>An interactive, local-first visualization of personal Ingress GDPR exports with maps, heatmaps, and dashboards.</description>
+      <description>交互式、本地优先的个人 Ingress GDPR 数据可视化工具，含地图、热力图与仪表盘。</description>
     </item>
     <item>
-      <title>Ingress Plus — Resources &amp; Tutorials</title>
+      <title>Ingress Plus — 资料与教程</title>
       <link>https://ingress.plus/</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-plus</guid>
       <pubDate>Sat, 05 Dec 2026 00:52:31 GMT</pubDate>
-      <description>A comprehensive collection of Ingress resources, badges, media, and tools.</description>
+      <description>Ingress 资源、徽章、媒体与工具的综合性集合。</description>
     </item>
     <item>
-      <title>Ingress Plus Badges — Badges &amp; Achievements</title>
+      <title>Ingress Plus Badges — 徽章与成就</title>
       <link>https://ingress.plus/badges</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-plus-badges</guid>
       <pubDate>Sat, 05 Dec 2026 00:52:31 GMT</pubDate>
-      <description>A curated catalog of Ingress badges compiled for the player community.</description>
+      <description>为玩家社区整理的 Ingress 徽章目录。</description>
     </item>
     <item>
-      <title>MD Atlas — Events: Mission Day</title>
+      <title>MD Atlas — 活动：任务日</title>
       <link>https://md-atlas.reiinoki.dpdns.org/</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#md-atlas</guid>
       <pubDate>Sat, 05 Dec 2026 00:52:31 GMT</pubDate>
-      <description>An explorer for Ingress Mission Days with a map, archive, and calendar views.</description>
+      <description>Ingress Mission Day 探索工具，提供地图、档案与日历视图。</description>
     </item>
     <item>
-      <title>XM Gatekeeper — Bots &amp; Automation</title>
+      <title>XM Gatekeeper — 机器人与自动化</title>
       <link>https://github.com/g0ddag/xm-gatekeeper</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#xm-gatekeeper</guid>
       <pubDate>Sat, 05 Dec 2026 00:52:31 GMT</pubDate>
-      <description>A Telegram group entry verifier using a Mini App and image question to block spam bots.</description>
+      <description>基于小程序与图片问答的 Telegram 入群验证工具，用于拦截垃圾机器人。</description>
     </item>
   </channel>
 </rss>

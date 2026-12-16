@@ -556,32 +556,6 @@
           ]
         },
         {
-          "name": "Ingress AP Round",
-          "url": "https://nigh.github.io/ingress-ap-round/",
-          "description": "A planner that calculates which in-game actions hit an exact AP target for a farm session.",
-          "description_zh": "规划工具，计算要达成指定 AP 目标需要执行哪些游戏操作。",
-          "tags": [
-            "ap",
-            "planner",
-            "calculator"
-          ],
-          "image": "assets/ap-round.svg",
-          "added": "2026-12-08",
-          "updated": "2026-08-07",
-          "maintainedBy": null,
-          "links": [
-            {
-              "label": "Website",
-              "label_zh": "网站",
-              "url": "https://nigh.github.io/ingress-ap-round/"
-            },
-            {
-              "label": "GitHub",
-              "url": "https://github.com/Nigh/ingress-ap-round"
-            }
-          ]
-        },
-        {
           "name": "Ingress Skills Graph",
           "url": "https://cantonres.com/ingress-skills-graph/",
           "description": "A hexagonal Ingress skills graph generator — paste your agent profile or customize the axes, then export a transparent high-resolution PNG.",
@@ -625,6 +599,87 @@
               "label": "Website",
               "label_zh": "网站",
               "url": "https://profile.niantic.club/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "calculators-planning",
+      "title": "Calculators & Planning",
+      "title_zh": "计算与规划",
+      "items": [
+        {
+          "name": "Ingress AP Round",
+          "url": "https://nigh.github.io/ingress-ap-round/",
+          "description": "A planner that calculates which in-game actions hit an exact AP target for a farm session.",
+          "description_zh": "规划工具，计算要达成指定 AP 目标需要执行哪些游戏操作。",
+          "tags": [
+            "ap",
+            "planner",
+            "calculator"
+          ],
+          "image": "assets/ap-round.svg",
+          "added": "2026-12-08",
+          "updated": "2026-08-07",
+          "maintainedBy": null,
+          "links": [
+            {
+              "label": "Website",
+              "label_zh": "网站",
+              "url": "https://nigh.github.io/ingress-ap-round/"
+            },
+            {
+              "label": "GitHub",
+              "url": "https://github.com/Nigh/ingress-ap-round"
+            }
+          ]
+        },
+        {
+          "name": "Ingress Maths",
+          "url": "https://whres.net/page/IngressMaths.html",
+          "description": "A calculator for portal link range, cooldown and hack count based on the resonators, Link Amps, Heat Sinks and Multi-hacks deployed on a portal.",
+          "description_zh": "根据传送门上部署的 Resonator、Link Amp、Heat Sink 与 Multi-hack 计算连线距离、冷却时间与入侵次数的工具。",
+          "tags": [
+            "calculator",
+            "planning",
+            "tool"
+          ],
+          "image": "assets/whres.ico",
+          "added": "2026-12-16",
+          "updated": null,
+          "maintainedBy": null,
+          "links": [
+            {
+              "label": "Website",
+              "label_zh": "网站",
+              "url": "https://whres.net/page/IngressMaths.html"
+            }
+          ]
+        },
+        {
+          "name": "VRBB L8 Maximizer",
+          "url": "https://xelminoe.github.io/VRBB-L8-Maximizer/",
+          "description": "A planning tool for maximising L8 resonator placement under Very Rare Battle Beacon (VRBB) mechanics — for example helping three agents of the same faction build an L8 portal in 15 minutes.",
+          "description_zh": "辅助规划在极稀有战斗信标（VRBB）机制下把 L8 谐振器铺满的工具——例如帮助同阵营三名特工在 15 分钟内建起 L8 传送门。",
+          "tags": [
+            "calculator",
+            "planning",
+            "tool"
+          ],
+          "image": "assets/vrbb-l8-maximizer.webp",
+          "added": "2026-12-16",
+          "updated": null,
+          "maintainedBy": null,
+          "links": [
+            {
+              "label": "Website",
+              "label_zh": "网站",
+              "url": "https://xelminoe.github.io/VRBB-L8-Maximizer/"
+            },
+            {
+              "label": "GitHub",
+              "url": "https://github.com/Xelminoe/VRBB-L8-Maximizer"
             }
           ]
         }
@@ -956,6 +1011,28 @@
               "url": "https://github.com/szres/MDtrace-Data"
             }
           ]
+        },
+        {
+          "name": "Mission Day Info",
+          "url": "https://missionday.info/",
+          "description": "A chronological list of upcoming and past Ingress Mission Days, grouped by quarter with dates and host cities.",
+          "description_zh": "按季度整理的 Ingress Mission Day 时间表，列出即将举行与往期的任务日日期及举办城市。",
+          "tags": [
+            "events",
+            "mission-day",
+            "calendar"
+          ],
+          "image": "assets/missionday.ico",
+          "added": "2026-12-16",
+          "updated": null,
+          "maintainedBy": null,
+          "links": [
+            {
+              "label": "Website",
+              "label_zh": "网站",
+              "url": "https://missionday.info/"
+            }
+          ]
         }
       ]
     },
@@ -1101,6 +1178,11 @@
               "label": "Website",
               "label_zh": "网站",
               "url": "https://globalresonator.com/ifs/"
+            },
+            {
+              "label": "Mirror",
+              "label_zh": "镜像",
+              "url": "https://cluelessness.net/ifs/events/"
             }
           ]
         }
@@ -1291,6 +1373,91 @@
               "url": "https://github.com/szres/ING-reCAPTCHA"
             }
           ]
+        },
+        {
+          "name": "PortalMapBot",
+          "url": "https://011842.xyz",
+          "description": "A Telegram bot for looking up Ingress portals — inline search by title, Intel link, coordinates or GUID, plus automatic Intel-link resolution in group chats. Ships with the PortalFinder userscript.",
+          "description_zh": "用于查询 Ingress 传送门的 Telegram 机器人——支持按名称、Intel 链接、坐标或 GUID 行内搜索，并可在群聊中自动解析 Intel 链接；附带 PortalFinder 用户脚本。",
+          "tags": [
+            "telegram",
+            "bot",
+            "portal",
+            "intel"
+          ],
+          "image": "assets/portalmapbot.jpg",
+          "added": "2026-12-16",
+          "updated": null,
+          "maintainedBy": null,
+          "links": [
+            {
+              "label": "Website",
+              "label_zh": "网站",
+              "url": "https://011842.xyz"
+            },
+            {
+              "label": "Telegram",
+              "url": "https://t.me/PortalMapBot"
+            }
+          ]
+        },
+        {
+          "name": "AgentMetBot",
+          "url": "https://metbotdocs.pages.dev/",
+          "description": "Documentation for AgentMetBot, a Telegram bot for Ingress agent meetups: confirm a meetup with /met in a group, earn points and achievements, and see the leaderboard. Docs are available in Chinese, English and Japanese.",
+          "description_zh": "AgentMetBot 的使用文档。这是一个用于 Ingress 特工线下见面（面基）的 Telegram 机器人：在群组中用 /met 确认面基、积累积分与成就、查看排行榜。提供中、英、日三语文档。",
+          "tags": [
+            "telegram",
+            "bot",
+            "community",
+            "meetup"
+          ],
+          "image": "assets/agentmetbot.jpg",
+          "added": "2026-12-16",
+          "updated": null,
+          "maintainedBy": null,
+          "links": [
+            {
+              "label": "Docs (Chinese)",
+              "label_zh": "中文文档",
+              "url": "https://metbotdocs.pages.dev/"
+            },
+            {
+              "label": "Docs (English)",
+              "label_zh": "英文文档",
+              "url": "https://metbotdocs.pages.dev/en/"
+            },
+            {
+              "label": "Telegram",
+              "url": "https://t.me/AgentMetBot"
+            }
+          ]
+        },
+        {
+          "name": "Ingress Sojourner Reminder",
+          "url": "https://github.com/Konano/IngressSojournerReminder",
+          "description": "A Telegram bot that reminds Ingress players to hack daily, helping them keep their Sojourner streak.",
+          "description_zh": "Telegram 机器人，每天提醒 Ingress 玩家入侵（hack），帮助保持 Sojourner 连续天数。",
+          "tags": [
+            "telegram",
+            "bot",
+            "reminder",
+            "sojourner"
+          ],
+          "image": "assets/sojourner-reminder.jpg",
+          "added": "2026-12-16",
+          "updated": null,
+          "maintainedBy": null,
+          "links": [
+            {
+              "label": "GitHub",
+              "url": "https://github.com/Konano/IngressSojournerReminder"
+            },
+            {
+              "label": "Telegram",
+              "url": "https://t.me/sojourner_reminder_bot"
+            }
+          ]
         }
       ]
     },
@@ -1340,6 +1507,29 @@
               "label": "Website",
               "label_zh": "网站",
               "url": "https://www.ingress-swag.com/"
+            }
+          ]
+        },
+        {
+          "name": "BioCard 模板存档",
+          "url": "https://whres.net/page/bio%E5%8D%A1%E6%A8%A1%E6%9D%BF%E5%AD%98%E6%A1%A3",
+          "description": "Resistance Wuhan’s archive of Ingress BioCard template PSDs (2018–2019) and the fonts needed to edit them.",
+          "description_zh": "武汉抵抗军整理的 Ingress BioCard 模板存档（2018–2019 年 PSD 源文件及配套字体）。",
+          "tags": [
+            "biocards",
+            "template",
+            "archive",
+            "graphics"
+          ],
+          "image": "assets/whres.ico",
+          "added": "2026-12-16",
+          "updated": null,
+          "maintainedBy": null,
+          "links": [
+            {
+              "label": "Website",
+              "label_zh": "网站",
+              "url": "https://whres.net/page/bio%E5%8D%A1%E6%A8%A1%E6%9D%BF%E5%AD%98%E6%A1%A3"
             }
           ]
         }
@@ -1422,6 +1612,151 @@
               "label": "Website",
               "label_zh": "网站",
               "url": "https://17173mdc.archive.othing.xyz/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anime-comics",
+      "title": "Anime & Comics",
+      "title_zh": "动画与漫画",
+      "items": [
+        {
+          "name": "Ingress: the Animation",
+          "url": "https://www.bilibili.com/video/BV1Yt411q76b/",
+          "description": "The 2018 Netflix anime adaptation of Ingress, uploaded to Bilibili with Chinese subtitles in 1080p.",
+          "description_zh": "2018 年 Netflix 推出的 Ingress 动画版，B 站中字 1080P 视频。",
+          "tags": [
+            "anime",
+            "video",
+            "media"
+          ],
+          "image": "assets/ingress-the-animation.jpg",
+          "added": "2026-12-16",
+          "updated": null,
+          "maintainedBy": null,
+          "links": [
+            {
+              "label": "Website",
+              "label_zh": "网站",
+              "url": "https://www.bilibili.com/video/BV1Yt411q76b/"
+            }
+          ]
+        },
+        {
+          "name": "Ingress GO",
+          "url": "https://ingress-go.tumblr.com/",
+          "description": "A fan webcomic about Ingress players by hybridjunkie — inspired by true stories, full of XM, drama and smurf tears.",
+          "description_zh": "hybridjunkie 创作的 Ingress 玩家同人网络漫画——灵感来自真实故事，充满 XM、剧情与蓝军（smurf）的眼泪。",
+          "tags": [
+            "comic",
+            "webcomic",
+            "media",
+            "fan-art"
+          ],
+          "image": "assets/ingress-go.png",
+          "added": "2026-12-16",
+          "updated": null,
+          "maintainedBy": null,
+          "links": [
+            {
+              "label": "Website",
+              "label_zh": "网站",
+              "url": "https://ingress-go.tumblr.com/"
+            },
+            {
+              "label": "Mirror",
+              "label_zh": "镜像",
+              "url": "https://m.webtoons.com/en/canvas/ingress-go/list?title_no=24495&webtoon-platform-redirect=true"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hobbies-social",
+      "title": "Hobbies & Social",
+      "title_zh": "爱好与社交",
+      "items": [
+        {
+          "name": "Rules of Beergress",
+          "url": "https://pastebin.com/raw/19BEEeU3",
+          "description": "The house rules of the Beergress Telegram channel: no chat, just pictures of your beer — break the rule and you owe a beer to everyone who catches you. Includes the Wall of Shame and channel trivia.",
+          "description_zh": "Beergress Telegram 频道的群规：不许聊天，只发啤酒照片——违反者要请所有在现实中见到你的人喝啤酒。另附 Wall of Shame 与频道轶事。",
+          "tags": [
+            "telegram",
+            "community",
+            "rules"
+          ],
+          "image": "assets/beergress.jpg",
+          "added": "2026-12-16",
+          "updated": null,
+          "maintainedBy": null,
+          "links": [
+            {
+              "label": "Website",
+              "label_zh": "网站",
+              "url": "https://pastebin.com/raw/19BEEeU3"
+            },
+            {
+              "label": "Telegram",
+              "url": "https://t.me/Beergress"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "other",
+      "title": "Other",
+      "title_zh": "其它",
+      "items": [
+        {
+          "name": "中国奇异物质研究所",
+          "url": "https://nia.ac.cn/",
+          "description": "An in-universe site for the China Institute of Exotic Matter from the Niantic Project (奈安提克计划) storyline, publishing fictional research news, project updates and conference notices. Maintained by the UESTC Ingress community.",
+          "description_zh": "《奈安提克计划》世界观下的「中国奇异物质研究所」网站，发布虚构的科研动态、项目进展与会议通知，由电子科技大学 Ingress 社群维护。",
+          "tags": [
+            "lore",
+            "community",
+            "china"
+          ],
+          "image": "assets/nia-ac-cn.png",
+          "added": "2026-12-16",
+          "updated": null,
+          "maintainedBy": null,
+          "links": [
+            {
+              "label": "Website",
+              "label_zh": "网站",
+              "url": "https://nia.ac.cn/"
+            },
+            {
+              "label": "GitHub",
+              "url": "https://github.com/UESTC-Ingress"
+            }
+          ]
+        },
+        {
+          "name": "Niantic Project",
+          "url": "http://www.nianticproject.com/",
+          "description": "The original Niantic Project investigation site — an archive of in-universe investigations from 2012–2013 (The Niantic Calamity, The Sphere of Weirdness and more).",
+          "description_zh": "最初的 Niantic Project 调查档案站，收录 2012–2013 年的世界观调查记录（如 The Niantic Calamity、The Sphere of Weirdness 等）。",
+          "tags": [
+            "lore",
+            "archive",
+            "history"
+          ],
+          "image": "assets/nianticproject.ico",
+          "added": "2026-12-16",
+          "updated": null,
+          "maintainedBy": null,
+          "links": [
+            {
+              "label": "Website",
+              "label_zh": "网站",
+              "url": "http://www.nianticproject.com/"
             }
           ]
         }

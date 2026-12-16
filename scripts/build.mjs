@@ -136,6 +136,7 @@ const CATEGORY_EMOJI = {
   intel: '🛰️',
   'multi-field': '🔺',
   'personal-data': '📊',
+  'calculators-planning': '🧮',
   'badges-achievements': '🏅',
   'mission-banners': '🧩',
   'events-mission-day': '📍',
@@ -146,11 +147,38 @@ const CATEGORY_EMOJI = {
   'bots-automation': '🤖',
   collections: '🗂️',
   puzzles: '🔐',
-  archives: '🗄️'
+  archives: '🗄️',
+  'anime-comics': '🎬',
+  'hobbies-social': '🍻',
+  other: '📦'
 };
 
 const CHANGELOG = {
   en: [
+    '## [2026-12-16]',
+    '',
+    '### Added',
+    '',
+    '- **PortalMapBot** — a Telegram bot for looking up Ingress portals. Added to *Bots & Automation*.',
+    '- **AgentMetBot** — documentation for a Telegram bot that tracks Ingress agent meetups. Added to *Bots & Automation*.',
+    '- **Ingress Sojourner Reminder** — a Telegram bot that reminds players to hack daily. Added to *Bots & Automation*.',
+    '- **中国奇异物质研究所** — an in-universe Niantic Project research institute site. Added to *Other*.',
+    '- **Niantic Project** — the original 2012–2013 investigation archive. Added to *Other*.',
+    '- **Mission Day Info** — a chronological list of past and upcoming Mission Days. Added to *Events: Mission Day*.',
+    '- **Ingress Maths** — a portal range, cooldown and hack calculator. Added to *Calculators & Planning*.',
+    '- **VRBB L8 Maximizer** — a planner for L8 resonator placement under Very Rare Battle Beacon mechanics. Added to *Calculators & Planning*.',
+    '- **BioCard 模板存档** — Resistance Wuhan’s archive of BioCard PSD templates and fonts. Added to *Collections*.',
+    '- **IngressFS** now links to its event-map mirror.',
+    '- **Rules of Beergress** — the house rules of the Beergress Telegram channel. Added to *Hobbies & Social*.',
+    '- **Ingress: the Animation** — the 2018 Netflix anime, with a Chinese-subtitled Bilibili upload. Added to *Anime & Comics*.',
+    '- **Ingress GO** — a fan webcomic about Ingress players, with a Webtoons mirror. Added to *Anime & Comics*.',
+    '',
+    '### Changed',
+    '',
+    '- **Four new categories**: *Calculators & Planning*, *Other*, *Anime & Comics* and *Hobbies & Social*.',
+    '- **Ingress AP Round** moved from *Personal Data* to *Calculators & Planning*.',
+    '- **Bilingual RSS feeds**: `feed.xml` is now the Chinese edition and `feed_en.xml` the English edition; the sidebar RSS link follows the interface language.',
+    '',
     '## [2026-12-15]',
     '',
     '### Added',
@@ -250,6 +278,30 @@ const CHANGELOG = {
     '- **Initial public release** of the list: a curated set of Ingress gadgets, tools, and resources, with English and Chinese READMEs and a project website. Search and tag filtering were available from the start.'
   ].join('\n'),
   zh: [
+    '## [2026-12-16]',
+    '',
+    '### 新增',
+    '',
+    '- **PortalMapBot** —— 查询 Ingress 传送门的 Telegram 机器人。加入 *机器人与自动化*。',
+    '- **AgentMetBot** —— 记录 Ingress 特工线下见面（面基）的 Telegram 机器人文档。加入 *机器人与自动化*。',
+    '- **Ingress Sojourner Reminder** —— 每天提醒入侵的 Telegram 机器人。加入 *机器人与自动化*。',
+    '- **中国奇异物质研究所** —— 《奈安提克计划》世界观下的虚构研究机构网站。加入 *其它*。',
+    '- **Niantic Project** —— 最初的 2012–2013 年调查档案站。加入 *其它*。',
+    '- **Mission Day Info** —— 按时间整理的往期与即将举行的任务日列表。加入 *活动：任务日*。',
+    '- **Ingress Maths** —— 传送门连线距离、冷却与入侵次数计算器。加入 *计算与规划*。',
+    '- **VRBB L8 Maximizer** —— 极稀有战斗信标机制下 L8 谐振器布局规划工具。加入 *计算与规划*。',
+    '- **BioCard 模板存档** —— 武汉抵抗军的 BioCard 模板与字体存档。加入 *藏品*。',
+    '- **IngressFS** 卡片增加活动地图镜像链接。',
+    '- **Rules of Beergress** —— Beergress Telegram 频道的群规。加入 *爱好与社交*。',
+    '- **Ingress: the Animation** —— 2018 年 Netflix 出品的 Ingress 动画，附 B 站中字视频。加入 *动画与漫画*。',
+    '- **Ingress GO** —— Ingress 玩家同人网络漫画，附 Webtoons 镜像链接。加入 *动画与漫画*。',
+    '',
+    '### 变更',
+    '',
+    '- **新增四个分类**：*计算与规划*、*其它*、*动画与漫画*、*爱好与社交*。',
+    '- **Ingress AP Round** 从 *个人数据* 移入 *计算与规划*。',
+    '- **双语 RSS**：`feed.xml` 改为中文版，新增 `feed_en.xml` 英文版；侧栏 RSS 链接随界面语言切换。',
+    '',
     '## [2026-12-15]',
     '',
     '### 新增',
@@ -607,9 +659,14 @@ function projectFirstCommitTimes() {
   return map;
 }
 
-function buildFeed() {
+function buildFeed(lang) {
+  const isZh = lang === 'zh';
   const site = safeUrl(data.meta.site);
-  const feedUrl = new URL('feed.xml', site).href;
+  // feed.xml is the Chinese edition; feed_en.xml is the English edition.
+  const feedFile = isZh ? 'feed.xml' : 'feed_en.xml';
+  const feedUrl = new URL(feedFile, site).href;
+  const channelTitle = isZh ? `${data.meta.name}（中文）` : data.meta.name;
+  const channelDescription = isZh ? data.meta.description_zh : data.meta.description;
   const firstCommit = projectFirstCommitTimes();
   const entries = categories
     .flatMap((category) =>
@@ -626,8 +683,8 @@ function buildFeed() {
     .map(({ item, category, date }) => {
       const pubDate = date.toUTCString();
       const link = safeUrl(item.url);
-      const title = `${item.name} — ${category.title}`;
-      const description = item.description;
+      const title = `${item.name} — ${isZh ? category.title_zh : category.title}`;
+      const description = isZh ? item.description_zh : item.description;
       return [
         '    <item>',
         `      <title>${escapeXml(title)}</title>`,
@@ -642,10 +699,10 @@ function buildFeed() {
   return `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>${escapeXml(data.meta.name)}</title>
+    <title>${escapeXml(channelTitle)}</title>
     <link>${escapeXml(site)}</link>
-    <description>${escapeXml(data.meta.description)}</description>
-    <language>en</language>
+    <description>${escapeXml(channelDescription)}</description>
+    <language>${isZh ? 'zh-CN' : 'en'}</language>
     <atom:link href="${escapeXml(feedUrl)}" rel="self" type="application/rss+xml"/>
 ${items}
   </channel>
@@ -698,7 +755,8 @@ function buildHtml() {
 <meta name="referrer" content="origin-when-cross-origin">
 <meta name="description" content="${escapeHtml(data.meta.description)}" data-en="${escapeAttr(data.meta.description)}" data-zh="${escapeAttr(data.meta.description_zh)}">
 <link rel="canonical" href="${escapeAttr(safeUrl(data.meta.site))}">
-<link rel="alternate" type="application/rss+xml" title="${escapeHtml(data.meta.name)} RSS Feed" href="feed.xml">
+<link rel="alternate" type="application/rss+xml" title="${escapeHtml(data.meta.name)}（中文） RSS Feed" href="feed.xml" hreflang="zh-CN">
+<link rel="alternate" type="application/rss+xml" title="${escapeHtml(data.meta.name)} RSS Feed" href="feed_en.xml" hreflang="en">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="${escapeHtml(data.meta.name)}">
 <meta property="og:title" content="${escapeHtml(data.meta.name)}" data-en="${escapeAttr(data.meta.name)}" data-zh="Awesome Ingress Gadget（中文）">
@@ -885,7 +943,7 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
       <span ${biAttr('Maintained by players with AI (errors possible). Not affiliated with Niantic, Inc. Ingress is a registered trademark of Niantic, Inc.', '玩家通过 AI 维护（可能有错）。与 Niantic, Inc. 无官方关联。Ingress 是 Niantic, Inc. 的注册商标。')}>Maintained by players with AI (errors possible). Not affiliated with Niantic, Inc. Ingress is a registered trademark of Niantic, Inc.</span>
       <br><br>
       <a id="changelog-link" href="https://github.com/cantonres/awesome-ingress-gadget/blob/main/README.md#changelog" data-en-href="https://github.com/cantonres/awesome-ingress-gadget/blob/main/README.md#changelog" data-zh-href="https://github.com/cantonres/awesome-ingress-gadget/blob/main/README_zh.md#%E6%9B%B4%E6%96%B0%E6%97%A5%E5%BF%97" target="_blank" rel="noopener"><span ${biAttr('What’s new', '更新日志')}>What’s new</span> ↗</a>
-      <a href="feed.xml" type="application/rss+xml"><span ${biAttr('RSS feed', 'RSS 订阅')}>RSS feed</span> ↗</a>
+      <a id="feed-link" href="feed_en.xml" data-en-href="feed_en.xml" data-zh-href="feed.xml" type="application/rss+xml"><span ${biAttr('RSS feed', 'RSS 订阅')}>RSS feed</span> ↗</a>
       <a href="https://github.com/cantonres/awesome-ingress-gadget/blob/main/ASSETS_NOTICE.md" target="_blank" rel="noopener"><span ${biAttr('Assets & credits', '资产与版权')}>Assets & credits</span> ↗</a>
       <a href="https://github.com/cantonres/awesome-ingress-gadget" target="_blank" rel="noopener"><span ${biAttr('Source on GitHub', 'GitHub 仓库')}>Source on GitHub</span> ↗</a>
     </div>
@@ -960,6 +1018,8 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
     input.placeholder = input.getAttribute('data-ph-' + lang);
     var changelogLink = document.getElementById('changelog-link');
     if(changelogLink) changelogLink.href = changelogLink.getAttribute('data-' + lang + '-href');
+    var feedLink = document.getElementById('feed-link');
+    if(feedLink) feedLink.href = feedLink.getAttribute('data-' + lang + '-href');
     filter();
     var section = parseHash().section;
     var currentView = document.getElementById('communities-view') && document.getElementById('communities-view').classList.contains('active') ? 'communities' : 'projects';
@@ -1231,13 +1291,15 @@ function main() {
   fs.writeFileSync(path.join(root, 'README.md'), buildReadme('en'), 'utf8');
   fs.writeFileSync(path.join(root, 'README_zh.md'), buildReadme('zh'), 'utf8');
   fs.writeFileSync(path.join(root, 'docs', 'index.html'), buildHtml(), 'utf8');
-  fs.writeFileSync(path.join(root, 'docs', 'feed.xml'), buildFeed(), 'utf8');
+  fs.writeFileSync(path.join(root, 'docs', 'feed.xml'), buildFeed('zh'), 'utf8');
+  fs.writeFileSync(path.join(root, 'docs', 'feed_en.xml'), buildFeed('en'), 'utf8');
   // Allow all crawlers; this is a public single-page resource list.
   fs.writeFileSync(path.join(root, 'docs', 'robots.txt'), 'User-agent: *\nAllow: /\n', 'utf8');
   console.log('  wrote README.md');
   console.log('  wrote README_zh.md');
   console.log('  wrote docs/index.html');
   console.log('  wrote docs/feed.xml');
+  console.log('  wrote docs/feed_en.xml');
   console.log('  wrote docs/robots.txt');
   console.log(`  staged ${copied} image(s) into docs/assets/, removed ${removed} stale`);
   if (unsafeUrlCount > 0) {
