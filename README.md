@@ -453,7 +453,7 @@ A forked and internationalized build of the Shards Map, with translated interfac
 
 **Links:** [Website](https://shards.ingress.observer/) · [GitHub](https://github.com/g0ddag/ingress-shards-i18n)
 
-<sub>commit 2026-12-13</sub>
+<sub>commit 2026-12-16</sub>
 
 ## Events: First Saturday
 
@@ -531,7 +531,7 @@ A Telegram group entry verifier using a Mini App and image question to block spa
 
 **Links:** [GitHub](https://github.com/g0ddag/xm-gatekeeper) · [Telegram](https://t.me/XMGatekeeperBot)
 
-<sub>commit 2026-12-15</sub>
+<sub>commit 2026-12-16</sub>
 
 ### [ING-reCAPTCHA](https://github.com/szres/ING-reCAPTCHA)
 
