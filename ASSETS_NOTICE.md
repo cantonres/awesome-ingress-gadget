@@ -53,6 +53,7 @@ The asset will then be removed from `assets/`, `docs/assets/` and the generated 
 | `assets/maxfield-link-overlay.png` | Maxfield Link Overlay | [site](https://github.com/XClear0/Maxfield-Link-Overlay/releases) | Identifying use only; licence not confirmed |
 | `assets/mu-calculator.svg` | Ingress MU Calculator | [site](https://mu.investigatexm.com/) | Text placeholder drawn for this list (MIT) |
 | `assets/mu-heatmap.svg` | Ingress MU Heatmap | [site](https://reirei0000.github.io/ingress-mu-heatmap/) | Text placeholder drawn for this list (MIT) |
+| `assets/ingress-field-design.jpg` | Ingress Field Design | [site](https://github.com/Konano/Ingress-Field-Design/releases) | Project icon from a Google Images thumbnail of the Ingress-Field-Design repository, used for identification only |
 | `assets/agentrank.png` | AgentRank | [site](https://agentrank.cradlelabs.com/) | Identifying use only; licence not confirmed |
 | `assets/ingress-ranking.png` | Ingress Agent Ranking | [site](https://www.luizcasara.com/ingress/ranking) | Identifying use only; licence not confirmed |
 | `assets/agent-stats.png` | Agent Stats | [site](https://www.agent-stats.com/) | Identifying use only; licence not confirmed |
@@ -112,7 +113,7 @@ The asset will then be removed from `assets/`, `docs/assets/` and the generated 
 
 ## Notes / 说明
 
-- 74 assets are listed. 46 of them are shown as identifying use only: no licence for the artwork itself has been confirmed with the owner.
+- 75 assets are listed. 46 of them are shown as identifying use only: no licence for the artwork itself has been confirmed with the owner.
 - Several icons are a project's own favicon or Open Graph image. Where the source site states a licence or usage terms for its artwork, those terms govern; this table does not override them.
 - `smurfling-guide.ico` is the generic favicon that the site itself declares as its icon.
 - **For contributors:** when a pull request adds or replaces an image, add or update its row here in the same pull request, with the source URL. The pull request check does not verify this table automatically.

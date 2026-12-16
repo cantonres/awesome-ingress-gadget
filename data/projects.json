@@ -459,6 +459,39 @@
               "url": "https://reirei0000.github.io/ingress-mu-heatmap/"
             }
           ]
+        },
+        {
+          "name": "Ingress Field Design",
+          "url": "https://github.com/Konano/Ingress-Field-Design/releases",
+          "description": "A desktop tool that searches for the highest control field (HCF) from up to 1000 bookmarked portals and outputs ready-to-use drawtools and bookmark plans, with the smallest, largest and random layouts.",
+          "description_zh": "桌面工具，从最多 1000 个书签传送门中搜索最高控制场（HCF）方案，输出可直接使用的 drawtools 与书签规划，包含最小、最大及随机布局。",
+          "tags": [
+            "multi-field",
+            "planner",
+            "fielding",
+            "tool"
+          ],
+          "image": "assets/ingress-field-design.jpg",
+          "added": "2026-12-16",
+          "updated": null,
+          "maintainedBy": null,
+          "links": [
+            {
+              "label": "Releases",
+              "label_zh": "下载",
+              "url": "https://github.com/Konano/Ingress-Field-Design/releases"
+            },
+            {
+              "label": "Docs (English)",
+              "label_zh": "英文说明",
+              "url": "https://github.com/Konano/Ingress-Field-Design/wiki/Instructions-for-use"
+            },
+            {
+              "label": "Docs (Chinese)",
+              "label_zh": "中文说明",
+              "url": "https://github.com/Konano/Ingress-Field-Design/wiki/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E"
+            }
+          ]
         }
       ]
     },

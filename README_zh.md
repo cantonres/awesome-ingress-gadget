@@ -170,7 +170,7 @@ IITC（Ingress Intel Total Conversion）的第三方安卓应用，在移动设�
 
 ## 多重
 
-_4 个项目_
+_5 个项目_
 
 ### [Ingress Maxfield](https://www.ingress-maxfield.com/)
 
@@ -208,6 +208,15 @@ link与field策略生成器：为一组传送门和协作特工近似计算最�
 **标签:** `mu` · `heatmap` · `fielding` · `s2`
 
 **链接:** [网站](https://reirei0000.github.io/ingress-mu-heatmap/)
+
+
+### [Ingress Field Design](https://github.com/Konano/Ingress-Field-Design/releases)
+
+桌面工具，从最多 1000 个书签传送门中搜索最高控制场（HCF）方案，输出可直接使用的 drawtools 与书签规划，包含最小、最大及随机布局。
+
+**标签:** `multi-field` · `planner` · `fielding` · `tool`
+
+**链接:** [下载](https://github.com/Konano/Ingress-Field-Design/releases) · [英文说明](https://github.com/Konano/Ingress-Field-Design/wiki/Instructions-for-use) · [中文说明](https://github.com/Konano/Ingress-Field-Design/wiki/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
 
 
 ## 个人数据
@@ -765,6 +774,7 @@ _2 个项目_
 - **Rules of Beergress** —— Beergress Telegram 频道的群规。加入 *爱好与社交*。
 - **Ingress: the Animation** —— 2018 年 Netflix 出品的 Ingress 动画，附 B 站中字视频。加入 *动画与漫画*。
 - **Ingress GO** —— Ingress 玩家同人网络漫画，附 Webtoons 镜像链接。加入 *动画与漫画*。
+- **Ingress Field Design** —— 从书签传送门中搜索最高控制场的桌面工具，附中英使用说明。加入 *多重*。
 
 ### 变更
 

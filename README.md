@@ -170,7 +170,7 @@ A bookmarklet that renders loaded Intel Map or IITC portals, links and fields on
 
 ## Multi-field
 
-_4 projects_
+_5 projects_
 
 ### [Ingress Maxfield](https://www.ingress-maxfield.com/)
 
@@ -208,6 +208,15 @@ An interactive global S2-cell MU density heatmap built from population data, wit
 **Tags:** `mu` · `heatmap` · `fielding` · `s2`
 
 **Links:** [Website](https://reirei0000.github.io/ingress-mu-heatmap/)
+
+
+### [Ingress Field Design](https://github.com/Konano/Ingress-Field-Design/releases)
+
+A desktop tool that searches for the highest control field (HCF) from up to 1000 bookmarked portals and outputs ready-to-use drawtools and bookmark plans, with the smallest, largest and random layouts.
+
+**Tags:** `multi-field` · `planner` · `fielding` · `tool`
+
+**Links:** [Releases](https://github.com/Konano/Ingress-Field-Design/releases) · [Docs (English)](https://github.com/Konano/Ingress-Field-Design/wiki/Instructions-for-use) · [Docs (Chinese)](https://github.com/Konano/Ingress-Field-Design/wiki/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
 
 
 ## Personal Data
@@ -765,6 +774,7 @@ Thanks to everyone who helped improve this list. PR authors are shown with their
 - **Rules of Beergress** — the house rules of the Beergress Telegram channel. Added to *Hobbies & Social*.
 - **Ingress: the Animation** — the 2018 Netflix anime, with a Chinese-subtitled Bilibili upload. Added to *Anime & Comics*.
 - **Ingress GO** — a fan webcomic about Ingress players, with a Webtoons mirror. Added to *Anime & Comics*.
+- **Ingress Field Design** — a desktop tool for searching the highest control field from bookmarked portals, with English and Chinese guides. Added to *Multi-field*.
 
 ### Changed
 
