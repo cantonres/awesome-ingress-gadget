@@ -715,6 +715,29 @@
               "url": "https://github.com/Xelminoe/VRBB-L8-Maximizer"
             }
           ]
+        },
+        {
+          "name": "Argo Token Calculator",
+          "url": "https://m5l.nl/argus",
+          "description": "A calculator that projects your Ingress Argo Season Medal — enter your scanner’s Argo Token total and add only the tokens you still expect to earn or receive.",
+          "description_zh": "Ingress Argo 赛季奖章规划计算器——填入扫描器中的 Argo Token 总数，再加上仍预期获得或收到的代币，预估可达到的奖章等级。",
+          "tags": [
+            "calculator",
+            "planning",
+            "season",
+            "argo"
+          ],
+          "image": "assets/argo-token-calculator.png",
+          "added": "2026-12-21",
+          "updated": null,
+          "maintainedBy": null,
+          "links": [
+            {
+              "label": "Website",
+              "label_zh": "网站",
+              "url": "https://m5l.nl/argus"
+            }
+          ]
         }
       ]
     },
@@ -1702,6 +1725,35 @@
               "label": "Mirror",
               "label_zh": "镜像",
               "url": "https://m.webtoons.com/en/canvas/ingress-go/list?title_no=24495&webtoon-platform-redirect=true"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "podcasts",
+      "title": "Podcasts",
+      "title_zh": "播客",
+      "items": [
+        {
+          "name": "Ingress Insights",
+          "url": "https://open.spotify.com/show/63ky0JsOsVqLUgtO5Vi53C",
+          "description": "A weekly Ingress podcast hosted by Agent PkmnTrainerJ, covering Ingress news, updates, anomalies, Recon/OPR and AR news, plus interviews with fellow agents and Ingress staff.",
+          "description_zh": "由 Agent PkmnTrainerJ 主持的每周 Ingress 播客，涵盖 Ingress 新闻、更新、异常活动、Recon/OPR 与 AR 资讯，并访谈其他特工与 Ingress 官方人员。",
+          "tags": [
+            "podcast",
+            "media",
+            "news"
+          ],
+          "image": "assets/ingress-insights.jpg",
+          "added": "2026-12-21",
+          "updated": null,
+          "maintainedBy": null,
+          "links": [
+            {
+              "label": "Website",
+              "label_zh": "网站",
+              "url": "https://open.spotify.com/show/63ky0JsOsVqLUgtO5Vi53C"
             }
           ]
         }

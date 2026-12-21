@@ -25,6 +25,7 @@ A curated collection of gadgets, tools, and resources for the Ingress community.
 - [Puzzles](#puzzles)
 - [Archives](#archives)
 - [Anime & Comics](#anime--comics)
+- [Podcasts](#podcasts)
 - [Hobbies & Social](#hobbies--social)
 - [Other](#other)
 - [Contributors](#contributors)
@@ -280,7 +281,7 @@ A 100% offline Ingress agent profile customizer supporting Ingress Prime and Sca
 
 ## Calculators & Planning
 
-_3 projects_
+_4 projects_
 
 ### [Ingress AP Round](https://nigh.github.io/ingress-ap-round/)
 
@@ -308,6 +309,15 @@ A planning tool for maximising L8 resonator placement under Very Rare Battle Bea
 **Tags:** `calculator` · `planning` · `tool`
 
 **Links:** [Website](https://xelminoe.github.io/VRBB-L8-Maximizer/) · [GitHub](https://github.com/Xelminoe/VRBB-L8-Maximizer)
+
+
+### [Argo Token Calculator](https://m5l.nl/argus)
+
+A calculator that projects your Ingress Argo Season Medal — enter your scanner’s Argo Token total and add only the tokens you still expect to earn or receive.
+
+**Tags:** `calculator` · `planning` · `season` · `argo`
+
+**Links:** [Website](https://m5l.nl/argus)
 
 
 ## Badges & Achievements
@@ -704,6 +714,19 @@ A fan webcomic about Ingress players by hybridjunkie — inspired by true storie
 **Links:** [Website](https://ingress-go.tumblr.com/) · [Mirror](https://m.webtoons.com/en/canvas/ingress-go/list?title_no=24495&webtoon-platform-redirect=true)
 
 
+## Podcasts
+
+_1 project_
+
+### [Ingress Insights](https://open.spotify.com/show/63ky0JsOsVqLUgtO5Vi53C)
+
+A weekly Ingress podcast hosted by Agent PkmnTrainerJ, covering Ingress news, updates, anomalies, Recon/OPR and AR news, plus interviews with fellow agents and Ingress staff.
+
+**Tags:** `podcast` · `media` · `news`
+
+**Links:** [Website](https://open.spotify.com/show/63ky0JsOsVqLUgtO5Vi53C)
+
+
 ## Hobbies & Social
 
 _1 project_
@@ -756,6 +779,17 @@ Thanks to everyone who helped improve this list. PR authors are shown with their
 - <img src="https://github.com/XClear0.png?size=48" width="32" height="32" alt="@XClear0"> [@XClear0](https://github.com/XClear0)
 
 ## Changelog
+
+## [2026-12-21]
+
+### Added
+
+- **Argo Token Calculator** — a planner for the Ingress Argo Season Medal. Added to *Calculators & Planning*.
+- **Ingress Insights** — a weekly Ingress podcast hosted by Agent PkmnTrainerJ. Added to the new *Podcasts* category.
+
+### Changed
+
+- **New category**: *Podcasts*.
 
 ## [2026-12-16]
 

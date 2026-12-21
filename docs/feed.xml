@@ -7,6 +7,27 @@
     <language>zh-CN</language>
     <atom:link href="https://cantonres.com/awesome-ingress-gadget/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Argo Token Calculator — 计算与规划</title>
+      <link>https://m5l.nl/argus</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#argo-token-calculator</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Ingress Argo 赛季奖章规划计算器——填入扫描器中的 Argo Token 总数，再加上仍预期获得或收到的代币，预估可达到的奖章等级。</description>
+    </item>
+    <item>
+      <title>Ingress Insights — 播客</title>
+      <link>https://open.spotify.com/show/63ky0JsOsVqLUgtO5Vi53C</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-insights</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <description>由 Agent PkmnTrainerJ 主持的每周 Ingress 播客，涵盖 Ingress 新闻、更新、异常活动、Recon/OPR 与 AR 资讯，并访谈其他特工与 Ingress 官方人员。</description>
+    </item>
+    <item>
+      <title>Ingress Field Design — 多重</title>
+      <link>https://github.com/Konano/Ingress-Field-Design/releases</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-field-design</guid>
+      <pubDate>Wed, 16 Dec 2026 15:48:32 GMT</pubDate>
+      <description>桌面工具，从最多 1000 个书签传送门中搜索最高控制场（HCF）方案，输出可直接使用的 drawtools 与书签规划，包含最小、最大及随机布局。</description>
+    </item>
+    <item>
       <title>中国奇异物质研究所 — 其它</title>
       <link>https://nia.ac.cn/</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#</guid>
@@ -89,13 +110,6 @@
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#vrbb-l8-maximizer</guid>
       <pubDate>Wed, 16 Dec 2026 13:44:59 GMT</pubDate>
       <description>辅助规划在极稀有战斗信标（VRBB）机制下把 L8 谐振器铺满的工具——例如帮助同阵营三名特工在 15 分钟内建起 L8 传送门。</description>
-    </item>
-    <item>
-      <title>Ingress Field Design — 多重</title>
-      <link>https://github.com/Konano/Ingress-Field-Design/releases</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-field-design</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-      <description>桌面工具，从最多 1000 个书签传送门中搜索最高控制场（HCF）方案，输出可直接使用的 drawtools 与书签规划，包含最小、最大及随机布局。</description>
     </item>
     <item>
       <title>Ingress Wiki (docs) — 资料与教程</title>

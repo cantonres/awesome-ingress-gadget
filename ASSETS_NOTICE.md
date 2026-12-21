@@ -63,6 +63,7 @@ The asset will then be removed from `assets/`, `docs/assets/` and the generated 
 | `assets/ap-round.svg` | Ingress AP Round | [site](https://nigh.github.io/ingress-ap-round/) | Identifying use only; licence not confirmed |
 | `assets/whres.ico` | Ingress Maths | [site](https://whres.net/page/IngressMaths.html) | Site favicon from whres.net, used for identification only |
 | `assets/vrbb-l8-maximizer.webp` | VRBB L8 Maximizer | [site](https://xelminoe.github.io/VRBB-L8-Maximizer/) | Battle Beacon Rare icon from the Ingress Wiki (Fandom), used for identification only |
+| `assets/argo-token-calculator.png` | Argo Token Calculator | [site](https://m5l.nl/argus) | Site favicon from m5l.nl (Sylveon image), used for identification only |
 | `assets/badgelab.png` | BadgeLab | [site](https://badge.vtx.space/) | Identifying use only; licence not confirmed |
 | `assets/ingress-plus-badges.png` | Ingress Plus Badges | [site](https://ingress.plus/badges) | Identifying use only; licence not confirmed |
 | `assets/ingress-swag.png` | Ingress Swag Badges | [site](https://www.ingress-swag.com/badges/) | Identifying use only; licence not confirmed |
@@ -100,6 +101,7 @@ The asset will then be removed from `assets/`, `docs/assets/` and the generated 
 | `assets/17173mdc-archive.ico` | Mission Day China Archive | [site](https://17173mdc.archive.othing.xyz/) | Identifying use only; licence not confirmed |
 | `assets/ingress-the-animation.jpg` | Ingress: the Animation | [site](https://www.bilibili.com/video/BV1Yt411q76b/) | Promotional image from indiantelevision.com, used for identification only |
 | `assets/ingress-go.png` | Ingress GO | [site](https://ingress-go.tumblr.com/) | Tumblr avatar of ingress-go.tumblr.com, used for identification only |
+| `assets/ingress-insights.jpg` | Ingress Insights | [site](https://open.spotify.com/show/63ky0JsOsVqLUgtO5Vi53C) | Podcast cover art from Spotify, used for identification only |
 | `assets/beergress.jpg` | Rules of Beergress | [site](https://pastebin.com/raw/19BEEeU3) | Telegram channel avatar from t.me/Beergress, used for identification only |
 | `assets/nia-ac-cn.png` | 中国奇异物质研究所 | [site](https://nia.ac.cn/) | GitHub organization avatar of UESTC-Ingress, used for identification only |
 | `assets/nianticproject.ico` | Niantic Project | [site](http://www.nianticproject.com/) | Site favicon from nianticproject.com, used for identification only |
@@ -113,7 +115,7 @@ The asset will then be removed from `assets/`, `docs/assets/` and the generated 
 
 ## Notes / 说明
 
-- 75 assets are listed. 46 of them are shown as identifying use only: no licence for the artwork itself has been confirmed with the owner.
+- 77 assets are listed. 46 of them are shown as identifying use only: no licence for the artwork itself has been confirmed with the owner.
 - Several icons are a project's own favicon or Open Graph image. Where the source site states a licence or usage terms for its artwork, those terms govern; this table does not override them.
 - `smurfling-guide.ico` is the generic favicon that the site itself declares as its icon.
 - **For contributors:** when a pull request adds or replaces an image, add or update its row here in the same pull request, with the source URL. The pull request check does not verify this table automatically.

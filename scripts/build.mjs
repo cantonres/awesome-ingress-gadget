@@ -149,12 +149,24 @@ const CATEGORY_EMOJI = {
   puzzles: '🔐',
   archives: '🗄️',
   'anime-comics': '🎬',
+  podcasts: '🎙️',
   'hobbies-social': '🍻',
   other: '📦'
 };
 
 const CHANGELOG = {
   en: [
+    '## [2026-12-21]',
+    '',
+    '### Added',
+    '',
+    '- **Argo Token Calculator** — a planner for the Ingress Argo Season Medal. Added to *Calculators & Planning*.',
+    '- **Ingress Insights** — a weekly Ingress podcast hosted by Agent PkmnTrainerJ. Added to the new *Podcasts* category.',
+    '',
+    '### Changed',
+    '',
+    '- **New category**: *Podcasts*.',
+    '',
     '## [2026-12-16]',
     '',
     '### Added',
@@ -279,6 +291,17 @@ const CHANGELOG = {
     '- **Initial public release** of the list: a curated set of Ingress gadgets, tools, and resources, with English and Chinese READMEs and a project website. Search and tag filtering were available from the start.'
   ].join('\n'),
   zh: [
+    '## [2026-12-21]',
+    '',
+    '### 新增',
+    '',
+    '- **Argo Token Calculator** —— Ingress Argo 赛季奖章规划计算器。加入 *计算与规划*。',
+    '- **Ingress Insights** —— 由 Agent PkmnTrainerJ 主持的每周 Ingress 播客。加入新分类 *播客*。',
+    '',
+    '### 变更',
+    '',
+    '- **新增分类**：*播客*。',
+    '',
     '## [2026-12-16]',
     '',
     '### 新增',

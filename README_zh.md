@@ -25,6 +25,7 @@
 - [解谜](#解谜)
 - [存档](#存档)
 - [动画与漫画](#动画与漫画)
+- [播客](#播客)
 - [爱好与社交](#爱好与社交)
 - [其它](#其它)
 - [贡献者](#贡献者)
@@ -280,7 +281,7 @@ Ingress 六边形技能图生成器——粘贴特工资料或自定义轴，导
 
 ## 计算与规划
 
-_3 个项目_
+_4 个项目_
 
 ### [Ingress AP Round](https://nigh.github.io/ingress-ap-round/)
 
@@ -308,6 +309,15 @@ _3 个项目_
 **标签:** `calculator` · `planning` · `tool`
 
 **链接:** [网站](https://xelminoe.github.io/VRBB-L8-Maximizer/) · [GitHub](https://github.com/Xelminoe/VRBB-L8-Maximizer)
+
+
+### [Argo Token Calculator](https://m5l.nl/argus)
+
+Ingress Argo 赛季奖章规划计算器——填入扫描器中的 Argo Token 总数，再加上仍预期获得或收到的代币，预估可达到的奖章等级。
+
+**标签:** `calculator` · `planning` · `season` · `argo`
+
+**链接:** [网站](https://m5l.nl/argus)
 
 
 ## 徽章与成就
@@ -704,6 +714,19 @@ hybridjunkie 创作的 Ingress 玩家同人网络漫画——灵感来自真实�
 **链接:** [网站](https://ingress-go.tumblr.com/) · [镜像](https://m.webtoons.com/en/canvas/ingress-go/list?title_no=24495&webtoon-platform-redirect=true)
 
 
+## 播客
+
+_1 个项目_
+
+### [Ingress Insights](https://open.spotify.com/show/63ky0JsOsVqLUgtO5Vi53C)
+
+由 Agent PkmnTrainerJ 主持的每周 Ingress 播客，涵盖 Ingress 新闻、更新、异常活动、Recon/OPR 与 AR 资讯，并访谈其他特工与 Ingress 官方人员。
+
+**标签:** `podcast` · `media` · `news`
+
+**链接:** [网站](https://open.spotify.com/show/63ky0JsOsVqLUgtO5Vi53C)
+
+
 ## 爱好与社交
 
 _1 个项目_
@@ -756,6 +779,17 @@ _2 个项目_
 - <img src="https://github.com/XClear0.png?size=48" width="32" height="32" alt="@XClear0"> [@XClear0](https://github.com/XClear0)
 
 ## 更新日志
+
+## [2026-12-21]
+
+### 新增
+
+- **Argo Token Calculator** —— Ingress Argo 赛季奖章规划计算器。加入 *计算与规划*。
+- **Ingress Insights** —— 由 Agent PkmnTrainerJ 主持的每周 Ingress 播客。加入新分类 *播客*。
+
+### 变更
+
+- **新增分类**：*播客*。
 
 ## [2026-12-16]
 
