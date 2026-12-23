@@ -120,11 +120,25 @@ The asset will then be removed from `assets/`, `docs/assets/` and the generated 
 | `assets/indonesia-enlightened.png` | Enlightened Indonesia (ENL ID) | [site](https://enl.web.id/) | Site apple-touch-icon from enl.web.id, used for identification only |
 | `assets/uk-enlightened.png` | Enlightened UK | [site](https://enlighteneduk.blog/) | Site blavatar from enlighteneduk.blog, used for identification only |
 | `assets/italy-augmented-society.png` | Augmented Society Italia | [site](https://augmentedsociety.it/en/ingress-2/) | Site icon from augmentedsociety.it, used for identification only |
+| `assets/wa-resistance.png` | WA Resistance | [site](https://www.waresist.com/) | Site favicon from waresist.com, used for identification only |
+| `assets/philippines-enlightened.png` | Enlightened Philippines (ENLPH) | [site](https://enl.ph/) | Site logo from enl.ph (enlph_v2.png), used for identification only |
+| `assets/korea-enlightened.png` | Enlightened Korea | [site](https://enl.kr/) | Site logo from enl.kr, used for identification only |
+| `assets/malaysia-enlightened.png` | Enlightened Malaysia (ENL.MY) | [site](https://enl.my/) | Site logo from enl.my, used for identification only |
+| `assets/nagano-enlightened.png` | Enlightened Nagano | [site](https://www.enl-nagano.com/) | Site logo from enl-nagano.com, used for identification only |
+| `assets/saitama-enlightened.png` | ENL Saitama | [site](https://sites.google.com/view/joinenlsaitama/home) | Site logo from sites.google.com/view/joinenlsaitama, used for identification only |
+| `assets/chiba-enlightened.png` | Enlightened Chiba | [site](https://sites.google.com/site/enlchibasite/) | Site logo from sites.google.com/site/enlchibasite, used for identification only |
+| `assets/mie-enlightened.png` | Mie Ingress Enlightened | [site](https://sites.google.com/view/mienl/) | Site logo from sites.google.com/view/mienl, used for identification only |
+| `assets/kagawa-enlightened.png` | Enlightened Kagawa | [site](https://sites.google.com/view/enl-kagawa) | Site logo from sites.google.com/view/enl-kagawa, used for identification only |
+| `assets/oc-resistance.png` | Orange County Resistance | [site](http://ocresistance.com/) | Site icon from ocresistance.com, used for identification only |
+| `assets/indonesia-resistance.png` | Ingress Indonesia Resistance | [site](https://www.resistance.id/) | Site logo from resistance.id, used for identification only |
+| `assets/paris-resistance.png` | Ingress #Résistance Paris | [site](https://res.paris/) | Site logo from res.paris, used for identification only |
+| `assets/scotland-resistance.png` | Ingress Resistance Scotland | [site](https://resistancescotland.com/) | Site icon from resistancescotland.com, used for identification only |
+| `assets/swiss-ingress-history.png` | Swiss Ingress History | [site](https://swiss-ingress.ch/) | Site favicon from swiss-ingress.ch, used for identification only |
 | `assets/favicon.svg` | Awesome Ingress Gadget | Original artwork | Original artwork of this repository (MIT) |
 
 ## Notes / 说明
 
-- 86 assets are listed. 46 of them are shown as identifying use only: no licence for the artwork itself has been confirmed with the owner.
+- 100 assets are listed. 46 of them are shown as identifying use only: no licence for the artwork itself has been confirmed with the owner.
 - Several icons are a project's own favicon or Open Graph image. Where the source site states a licence or usage terms for its artwork, those terms govern; this table does not override them.
 - `smurfling-guide.ico` is the generic favicon that the site itself declares as its icon.
 - **For contributors:** when a pull request adds or replaces an image, add or update its row here in the same pull request, with the source URL. The pull request check does not verify this table automatically.

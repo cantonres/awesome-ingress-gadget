@@ -789,6 +789,8 @@ Thanks to everyone who helped improve this list. PR authors are shown with their
 
 - **Shenzhen Enlightened (SZENL)** was added to the Regional Communities map, sharing the Shenzhen marker with Shenzhen Resistance (Resistance left, Enlightened right).
 - **Eight more Regional Communities** were added to the map: Wuhan Resistance, Enlightened Taiwan, Ningbo Enlightened, Singapore Resistance, Ukraine Resistance, Enlightened Indonesia, Enlightened UK and Augmented Society Italia.
+- **Nine more Regional Communities** were added to the map: WA Resistance, Enlightened Philippines, Enlightened Korea, Enlightened Malaysia, Enlightened Nagano, ENL Saitama, Enlightened Chiba, Mie Ingress Enlightened and Enlightened Kagawa.
+- **Five more Regional Communities** were added to the map: Orange County Resistance, Ingress Indonesia Resistance, Ingress #Résistance Paris, Ingress Resistance Scotland and Swiss Ingress History.
 
 ### Changed
 
