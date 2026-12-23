@@ -28,13 +28,6 @@
       <description>A desktop tool that searches for the highest control field (HCF) from up to 1000 bookmarked portals and outputs ready-to-use drawtools and bookmark plans, with the smallest, largest and random layouts.</description>
     </item>
     <item>
-      <title>中国奇异物质研究所 — Other</title>
-      <link>https://nia.ac.cn/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#</guid>
-      <pubDate>Wed, 16 Dec 2026 13:44:59 GMT</pubDate>
-      <description>An in-universe site for the China Institute of Exotic Matter from the Niantic Project (奈安提克计划) storyline, publishing fictional research news, project updates and conference notices. Maintained by the UESTC Ingress community.</description>
-    </item>
-    <item>
       <title>AgentMetBot — Bots &amp; Automation</title>
       <link>https://metbotdocs.pages.dev/</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#agentmetbot</guid>
@@ -110,6 +103,13 @@
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#vrbb-l8-maximizer</guid>
       <pubDate>Wed, 16 Dec 2026 13:44:59 GMT</pubDate>
       <description>A planning tool for maximising L8 resonator placement under Very Rare Battle Beacon (VRBB) mechanics — for example helping three agents of the same faction build an L8 portal in 15 minutes.</description>
+    </item>
+    <item>
+      <title>中国奇异物质研究所 — Other</title>
+      <link>https://nia.ac.cn/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#</guid>
+      <pubDate>Wed, 16 Dec 2026 13:44:59 GMT</pubDate>
+      <description>An in-universe site for the China Institute of Exotic Matter from the Niantic Project (奈安提克计划) storyline, publishing fictional research news, project updates and conference notices. Maintained by the UESTC Ingress community.</description>
     </item>
     <item>
       <title>Ingress Wiki (docs) — Resources &amp; Tutorials</title>
