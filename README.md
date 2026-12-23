@@ -785,6 +785,11 @@ Thanks to everyone who helped improve this list. PR authors are shown with their
 ### Added
 
 - **Shenzhen Enlightened (SZENL)** was added to the Regional Communities map, sharing the Shenzhen marker with Shenzhen Resistance (Resistance left, Enlightened right).
+- **Eight more Regional Communities** were added to the map: Wuhan Resistance, Enlightened Taiwan, Ningbo Enlightened, Singapore Resistance, Ukraine Resistance, Enlightened Indonesia, Enlightened UK and Augmented Society Italia.
+
+### Changed
+
+- **RSS feeds now include the Regional Communities and tag every item with `<category>`**: project items carry a `Projects` source tag plus their site category, community items carry `Regional Communities`, and both feeds keep only the newest 50 entries, rounded up to whole UTC days so a day is never split.
 
 ## [2026-12-21]
 

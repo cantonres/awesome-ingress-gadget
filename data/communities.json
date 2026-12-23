@@ -14,7 +14,8 @@
       "region": "Guangzhou, China",
       "region_zh": "中国广州",
       "description": "The Ingress Resistance community covering the Guangzhou (Canton) area.",
-      "description_zh": "覆盖广州（Canton）地区的 Ingress 抵抗军社群。"
+      "description_zh": "覆盖广州（Canton）地区的 Ingress 抵抗军社群。",
+      "added": "2026-12-10"
     },
     {
       "id": "shenzhen-resistance",
@@ -28,7 +29,8 @@
       "region": "Shenzhen, China",
       "region_zh": "中国深圳",
       "description": "The Ingress Resistance community in Shenzhen, active since 2013 and formerly known as 深圳蓝军.",
-      "description_zh": "深圳地区的 Ingress 抵抗军社群，2013 年成立，曾称深圳蓝军。"
+      "description_zh": "深圳地区的 Ingress 抵抗军社群，2013 年成立，曾称深圳蓝军。",
+      "added": "2026-12-10"
     },
     {
       "id": "shenzhen-enlightened",
@@ -42,7 +44,8 @@
       "region": "Shenzhen, China",
       "region_zh": "中国深圳",
       "description": "The Ingress Enlightened community in Shenzhen, also known as 深绿.",
-      "description_zh": "深圳地区的 Ingress 启蒙军社群，又称「深绿」。"
+      "description_zh": "深圳地区的 Ingress 启蒙军社群，又称「深绿」。",
+      "added": "2026-12-23"
     },
     {
       "id": "tianjin-resistance",
@@ -54,7 +57,8 @@
       "region": "Tianjin, China",
       "region_zh": "中国天津",
       "description": "The Ingress Resistance community in Tianjin; its site preserves the community's history and archives.",
-      "description_zh": "天津地区的 Ingress 抵抗军社群，站点记录社群历程与资料档案。"
+      "description_zh": "天津地区的 Ingress 抵抗军社群，站点记录社群历程与资料档案。",
+      "added": "2026-12-11"
     },
     {
       "id": "beijing-resistance",
@@ -66,7 +70,8 @@
       "region": "Beijing, China",
       "region_zh": "中国北京",
       "description": "The Ingress Resistance community in Beijing, sharing guides, event coverage and agent stories.",
-      "description_zh": "北京地区的 Ingress 抵抗军社群，分享新手指南、活动记录与特工故事。"
+      "description_zh": "北京地区的 Ingress 抵抗军社群，分享新手指南、活动记录与特工故事。",
+      "added": "2026-12-11"
     },
     {
       "id": "hong-kong-resistance",
@@ -80,7 +85,8 @@
       "region": "Hong Kong, China",
       "region_zh": "中国香港",
       "description": "The Ingress Resistance community in Hong Kong.",
-      "description_zh": "中国香港地区的 Ingress 抵抗军社群。"
+      "description_zh": "中国香港地区的 Ingress 抵抗军社群。",
+      "added": "2026-12-14"
     },
     {
       "id": "hong-kong-enlightened",
@@ -94,7 +100,112 @@
       "region": "Hong Kong, China",
       "region_zh": "中国香港",
       "description": "The Ingress Enlightened community in Hong Kong.",
-      "description_zh": "中国香港地区的 Ingress 启蒙军社群。"
+      "description_zh": "中国香港地区的 Ingress 启蒙军社群。",
+      "added": "2026-12-14"
+    },
+    {
+      "id": "wuhan-resistance",
+      "name": "Wuhan Resistance (WHRES)",
+      "name_zh": "武汉抵抗军（WHRES）",
+      "website": "https://whres.net/",
+      "logo": "assets/wuhan-resistance.png",
+      "position": { "lat": 30.5928, "lng": 114.3055 },
+      "region": "Wuhan, China",
+      "region_zh": "中国武汉",
+      "description": "The Ingress Resistance community in Wuhan, with beginner guides, tools and local event logs.",
+      "description_zh": "武汉地区的 Ingress 抵抗军社群，提供新手教程、工具与本地活动记录。",
+      "added": "2026-12-23"
+    },
+    {
+      "id": "taiwan-enlightened",
+      "name": "Enlightened Taiwan",
+      "name_zh": "中国台湾启蒙军",
+      "website": "https://ingress-taiwan.blogspot.com/",
+      "logo": "assets/taiwan-enlightened.png",
+      "position": { "lat": 25.033, "lng": 121.5654 },
+      "region": "Taiwan, China",
+      "region_zh": "中国台湾",
+      "description": "An information and news blog for the Ingress Enlightened community in Taiwan, China.",
+      "description_zh": "中国台湾地区 Ingress 启蒙军社群的资讯交流站。",
+      "added": "2026-12-23"
+    },
+    {
+      "id": "ningbo-enlightened",
+      "name": "Ningbo Enlightened",
+      "name_zh": "宁波绿军",
+      "website": "https://nbenl.com/",
+      "logo": "assets/ningbo-enlightened.png",
+      "position": { "lat": 29.8683, "lng": 121.544 },
+      "region": "Ningbo, China",
+      "region_zh": "中国宁波",
+      "description": "The Ingress Enlightened community in Ningbo, with missions, tools and badge guides.",
+      "description_zh": "宁波地区的 Ingress 启蒙军社群，提供任务、工具与徽章指南。",
+      "added": "2026-12-23"
+    },
+    {
+      "id": "singapore-resistance",
+      "name": "Singapore Resistance",
+      "name_zh": "新加坡抵抗军",
+      "website": "https://www.resistance.sg/",
+      "logo": "assets/singapore-resistance.png",
+      "position": { "lat": 1.3521, "lng": 103.8198 },
+      "region": "Singapore",
+      "region_zh": "新加坡",
+      "description": "The Ingress Resistance community in Singapore, with sitreps, game guides and visitor information.",
+      "description_zh": "新加坡地区的 Ingress 抵抗军社群，提供战报、游戏指南与访客信息。",
+      "added": "2026-12-23"
+    },
+    {
+      "id": "ukraine-resistance",
+      "name": "Ukraine Resistance",
+      "name_zh": "乌克兰抵抗军",
+      "website": "http://resistance.com.ua/",
+      "logo": "assets/ukraine-resistance.png",
+      "position": { "lat": 50.4501, "lng": 30.5234 },
+      "region": "Ukraine",
+      "region_zh": "乌克兰",
+      "description": "The Ingress Resistance community in Ukraine, with community news, photos and events.",
+      "description_zh": "乌克兰地区的 Ingress 抵抗军社群，发布社群动态、照片与活动信息。",
+      "added": "2026-12-23"
+    },
+    {
+      "id": "indonesia-enlightened",
+      "name": "Enlightened Indonesia (ENL ID)",
+      "name_zh": "印度尼西亚启蒙军（ENL ID）",
+      "website": "https://enl.web.id/",
+      "logo": "assets/indonesia-enlightened.png",
+      "position": { "lat": -6.2088, "lng": 106.8456 },
+      "region": "Indonesia",
+      "region_zh": "印度尼西亚",
+      "description": "The Ingress Enlightened community in Indonesia.",
+      "description_zh": "印度尼西亚地区的 Ingress 启蒙军社群。",
+      "added": "2026-12-23"
+    },
+    {
+      "id": "uk-enlightened",
+      "name": "Enlightened UK",
+      "name_zh": "英国启蒙军",
+      "website": "https://enlighteneduk.blog/",
+      "logo": "assets/uk-enlightened.png",
+      "position": { "lat": 51.5074, "lng": -0.1278 },
+      "region": "United Kingdom",
+      "region_zh": "英国",
+      "description": "A blog spreading the word about Ingress and Enlightened agents across the UK.",
+      "description_zh": "分享英国各地 Ingress 资讯与启蒙军特工动态的博客。",
+      "added": "2026-12-23"
+    },
+    {
+      "id": "italy-augmented-society",
+      "name": "Augmented Society Italia",
+      "name_zh": "意大利 Augmented Society 社群",
+      "website": "https://augmentedsociety.it/en/ingress-2/",
+      "logo": "assets/italy-augmented-society.png",
+      "position": { "lat": 41.9028, "lng": 12.4964 },
+      "region": "Italy",
+      "region_zh": "意大利",
+      "description": "An Italian Ingress community site introducing the game and connecting new agents to the Italian Enlightened community.",
+      "description_zh": "意大利 Ingress 社群站点，介绍游戏并引导新特工加入意大利启蒙军社群。",
+      "added": "2026-12-23"
     }
   ]
 }

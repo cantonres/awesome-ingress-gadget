@@ -159,6 +159,9 @@ export function validateCommunities(data, fileExists) {
       errors.push(`${where}: "website" must be an http(s) URL`);
     }
     checkAsset(community.logo, where, 'logo', fileExists, errors);
+    if (community.added !== undefined && !isIsoDate(community.added)) {
+      errors.push(`${where}: "added" must be a YYYY-MM-DD date`);
+    }
     const lat = community.position?.lat;
     const lng = community.position?.lng;
     if (!Number.isFinite(lat) || lat < -90 || lat > 90) {

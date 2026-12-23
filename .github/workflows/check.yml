@@ -21,7 +21,7 @@ jobs:
           node-version: '22'
 
       - name: Run tests
-        run: node --test scripts/validate.test.mjs
+        run: node --test scripts/validate.test.mjs scripts/feed.test.mjs
 
       - name: Validate data files
         run: node scripts/validate.mjs

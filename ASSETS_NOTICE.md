@@ -112,11 +112,19 @@ The asset will then be removed from `assets/`, `docs/assets/` and the generated 
 | `assets/beijing-resistance.png` | Beijing Resistance | [site](https://bjres.net/) | Site icon from bjres.net, used for identification only |
 | `assets/hong-kong-resistance.png` | Hong Kong Resistance | [site](https://hkresistance.com/) | Identifying use only; licence not confirmed |
 | `assets/hong-kong-enlightened.png` | Enlightened Hong Kong | [site](https://enlhk.com/) | Identifying use only; licence not confirmed |
+| `assets/wuhan-resistance.png` | Wuhan Resistance (WHRES) | [site](https://whres.net/) | Site favicon from whres.net, used for identification only |
+| `assets/taiwan-enlightened.png` | Enlightened Taiwan | [site](https://ingress-taiwan.blogspot.com/) | Enlightened emblem cropped from the banner of ingress-taiwan.blogspot.com, used for identification only |
+| `assets/ningbo-enlightened.png` | Ningbo Enlightened | [site](https://nbenl.com/) | Site apple-touch-icon from nbenl.com, used for identification only |
+| `assets/singapore-resistance.png` | Singapore Resistance | [site](https://www.resistance.sg/) | Site favicon from resistance.sg, used for identification only |
+| `assets/ukraine-resistance.png` | Ukraine Resistance | [site](http://resistance.com.ua/) | Site favicon from resistance.com.ua, used for identification only |
+| `assets/indonesia-enlightened.png` | Enlightened Indonesia (ENL ID) | [site](https://enl.web.id/) | Site apple-touch-icon from enl.web.id, used for identification only |
+| `assets/uk-enlightened.png` | Enlightened UK | [site](https://enlighteneduk.blog/) | Site blavatar from enlighteneduk.blog, used for identification only |
+| `assets/italy-augmented-society.png` | Augmented Society Italia | [site](https://augmentedsociety.it/en/ingress-2/) | Site icon from augmentedsociety.it, used for identification only |
 | `assets/favicon.svg` | Awesome Ingress Gadget | Original artwork | Original artwork of this repository (MIT) |
 
 ## Notes / 说明
 
-- 78 assets are listed. 46 of them are shown as identifying use only: no licence for the artwork itself has been confirmed with the owner.
+- 86 assets are listed. 46 of them are shown as identifying use only: no licence for the artwork itself has been confirmed with the owner.
 - Several icons are a project's own favicon or Open Graph image. Where the source site states a licence or usage terms for its artwork, those terms govern; this table does not override them.
 - `smurfling-guide.ico` is the generic favicon that the site itself declares as its icon.
 - **For contributors:** when a pull request adds or replaces an image, add or update its row here in the same pull request, with the source URL. The pull request check does not verify this table automatically.

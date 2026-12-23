@@ -161,6 +161,11 @@ const CHANGELOG = {
     '### Added',
     '',
     '- **Shenzhen Enlightened (SZENL)** was added to the Regional Communities map, sharing the Shenzhen marker with Shenzhen Resistance (Resistance left, Enlightened right).',
+    '- **Eight more Regional Communities** were added to the map: Wuhan Resistance, Enlightened Taiwan, Ningbo Enlightened, Singapore Resistance, Ukraine Resistance, Enlightened Indonesia, Enlightened UK and Augmented Society Italia.',
+    '',
+    '### Changed',
+    '',
+    '- **RSS feeds now include the Regional Communities and tag every item with `<category>`**: project items carry a `Projects` source tag plus their site category, community items carry `Regional Communities`, and both feeds keep only the newest 50 entries, rounded up to whole UTC days so a day is never split.',
     '',
     '## [2026-12-21]',
     '',
@@ -302,6 +307,11 @@ const CHANGELOG = {
     '### 新增',
     '',
     '- **深绿社群（SZENL）** 加入地区社群地图，与深蓝社群（SZRES）共用深圳标记（抵抗军在左、启蒙军在右）。',
+    '- **地区社群地图新增 8 个社群**：武汉抵抗军、中国台湾启蒙军、宁波绿军、新加坡抵抗军、乌克兰抵抗军、印度尼西亚启蒙军、英国启蒙军与意大利 Augmented Society 社群。',
+    '',
+    '### 变更',
+    '',
+    '- **RSS Feed 现包含地区社群，并为每条加上 `<category>` 标签**：项目条目带来源标签 `项目` 与所属分类，社群条目带 `地区社群`；两份 feed 只保留最新 50 条，按 UTC 日期取整，同一天不会被截断。',
     '',
     '## [2026-12-21]',
     '',
@@ -654,13 +664,17 @@ function buildContentHtml() {
   return lines.join('\n');
 }
 
-// First commit timestamp (Unix seconds, UTC) for each project, from git history of data/projects.json.
+// First commit timestamp (Unix seconds, UTC) for each key, from the git history of a data file.
 // Empty map when git history is unavailable (e.g. a shallow clone) — buildFeed falls back to `added`.
-function projectFirstCommitTimes() {
+// Cached per file: buildFeed runs for both languages (and the tests call it several times).
+const firstCommitCache = new Map();
+
+function firstCommitTimes(file, keysOf) {
+  if (firstCommitCache.has(file)) return firstCommitCache.get(file);
   const map = new Map();
   let log;
   try {
-    log = execFileSync('git', ['log', '--reverse', '--format=%H|%ct', '--', 'data/projects.json'], {
+    log = execFileSync('git', ['log', '--reverse', '--format=%H|%ct', '--', file], {
       cwd: root,
       encoding: 'utf8',
       stdio: ['ignore', 'pipe', 'ignore']
@@ -669,7 +683,8 @@ function projectFirstCommitTimes() {
       .split('\n')
       .filter(Boolean);
   } catch {
-    console.warn('  [warn] git history unavailable — RSS pubDate falls back to added dates');
+    console.warn(`  [warn] git history unavailable for ${file} — RSS pubDate falls back to added dates`);
+    firstCommitCache.set(file, map);
     return map;
   }
   for (const line of log) {
@@ -677,7 +692,7 @@ function projectFirstCommitTimes() {
     let snapshot;
     try {
       snapshot = JSON.parse(
-        execFileSync('git', ['show', `${hash}:data/projects.json`], {
+        execFileSync('git', ['show', `${hash}:${file}`], {
           cwd: root,
           encoding: 'utf8',
           maxBuffer: 64 * 1024 * 1024,
@@ -687,16 +702,38 @@ function projectFirstCommitTimes() {
     } catch {
       continue;
     }
-    for (const category of snapshot.categories) {
-      for (const item of category.items) {
-        if (!map.has(item.name)) map.set(item.name, Number(ts));
-      }
+    for (const key of keysOf(snapshot)) {
+      if (!map.has(key)) map.set(key, Number(ts));
     }
   }
+  firstCommitCache.set(file, map);
   return map;
 }
 
-function buildFeed(lang) {
+function projectFirstCommitTimes() {
+  return firstCommitTimes('data/projects.json', (snapshot) =>
+    snapshot.categories.flatMap((category) => category.items.map((item) => item.name))
+  );
+}
+
+function communityFirstCommitTimes() {
+  return firstCommitTimes('data/communities.json', (snapshot) =>
+    (snapshot.communities || []).map((community) => community.id)
+  );
+}
+
+// RSS keeps only the newest entries; the cut is rounded to whole UTC days so a busy day is never split.
+export const FEED_ITEM_LIMIT = 50;
+
+export function trimFeedEntries(entries, limit = FEED_ITEM_LIMIT) {
+  if (entries.length <= limit) return entries;
+  const cutoffDay = entries[limit - 1].date.toISOString().slice(0, 10);
+  let end = limit;
+  while (end < entries.length && entries[end].date.toISOString().slice(0, 10) === cutoffDay) end += 1;
+  return entries.slice(0, end);
+}
+
+export function buildFeed(lang) {
   const isZh = lang === 'zh';
   const site = safeUrl(data.meta.site);
   // feed.xml is the Chinese edition; feed_en.xml is the English edition.
@@ -704,31 +741,55 @@ function buildFeed(lang) {
   const feedUrl = new URL(feedFile, site).href;
   const channelTitle = isZh ? `${data.meta.name}（中文）` : data.meta.name;
   const channelDescription = isZh ? data.meta.description_zh : data.meta.description;
-  const firstCommit = projectFirstCommitTimes();
-  const entries = categories
-    .flatMap((category) =>
+  const projectTimes = projectFirstCommitTimes();
+  const communityTimes = communityFirstCommitTimes();
+  const communitiesTitle = isZh ? loaded.communities.meta.name_zh : loaded.communities.meta.name;
+  const projectsSource = isZh ? '项目' : 'Projects';
+  const entries = [
+    ...categories.flatMap((category) =>
       category.items.map((item) => {
-        const ts = firstCommit.get(item.name);
+        const ts = projectTimes.get(item.name);
         // Use the project's first commit time (git stores it with a local offset; Unix seconds are UTC).
         // Fall back to the added date at UTC midnight when git history is unavailable.
         const date = ts ? new Date(ts * 1000) : new Date(`${item.added}T00:00:00Z`);
-        return { item, category, date };
+        const categoryTitle = isZh ? category.title_zh : category.title;
+        return {
+          name: item.name,
+          date,
+          title: `${item.name} — ${categoryTitle}`,
+          link: safeUrl(item.url),
+          guid: `${site}#${slugify(item.name)}`,
+          description: isZh ? item.description_zh : item.description,
+          // Scheme C: source tag plus the site category (communities only need the one label).
+          categories: [projectsSource, categoryTitle]
+        };
       })
-    )
-    .sort((a, b) => b.date - a.date || a.item.name.localeCompare(b.item.name));
-  const items = entries
-    .map(({ item, category, date }) => {
-      const pubDate = date.toUTCString();
-      const link = safeUrl(item.url);
-      const title = `${item.name} — ${isZh ? category.title_zh : category.title}`;
-      const description = isZh ? item.description_zh : item.description;
+    ),
+    ...communities.map((community) => {
+      const ts = communityTimes.get(community.id);
+      const date = ts ? new Date(ts * 1000) : new Date(`${community.added}T00:00:00Z`);
+      return {
+        name: community.name,
+        date,
+        title: `${isZh ? community.name_zh : community.name} — ${communitiesTitle}`,
+        link: safeUrl(community.website),
+        guid: `${site}#community-${community.id}`,
+        description: isZh ? community.description_zh : community.description,
+        categories: [communitiesTitle]
+      };
+    })
+  ].sort((a, b) => b.date - a.date || a.name.localeCompare(b.name));
+  const items = trimFeedEntries(entries, FEED_ITEM_LIMIT)
+    .map((entry) => {
+      const pubDate = entry.date.toUTCString();
       return [
         '    <item>',
-        `      <title>${escapeXml(title)}</title>`,
-        `      <link>${escapeXml(link)}</link>`,
-        `      <guid isPermaLink="false">${escapeXml(`${site}#${slugify(item.name)}`)}</guid>`,
+        `      <title>${escapeXml(entry.title)}</title>`,
+        `      <link>${escapeXml(entry.link)}</link>`,
+        `      <guid isPermaLink="false">${escapeXml(entry.guid)}</guid>`,
         `      <pubDate>${pubDate}</pubDate>`,
-        `      <description>${escapeXml(description)}</description>`,
+        ...entry.categories.map((label) => `      <category>${escapeXml(label)}</category>`),
+        `      <description>${escapeXml(entry.description)}</description>`,
         '    </item>'
       ].join('\n');
     })
@@ -1345,4 +1406,4 @@ function main() {
   }
 }
 
-main();
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) main();
