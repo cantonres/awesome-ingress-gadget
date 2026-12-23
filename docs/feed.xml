@@ -218,15 +218,6 @@
       <description>桌面工具，从最多 1000 个书签传送门中搜索最高控制场（HCF）方案，输出可直接使用的 drawtools 与书签规划，包含最小、最大及随机布局。</description>
     </item>
     <item>
-      <title>中国奇异物质研究所 — 其它</title>
-      <link>https://nia.ac.cn/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#</guid>
-      <pubDate>Wed, 16 Dec 2026 13:44:59 GMT</pubDate>
-      <category>项目</category>
-      <category>其它</category>
-      <description>《奈安提克计划》世界观下的「中国奇异物质研究所」网站，发布虚构的科研动态、项目进展与会议通知，由电子科技大学 Ingress 社群维护。</description>
-    </item>
-    <item>
       <title>AgentMetBot — 机器人与自动化</title>
       <link>https://metbotdocs.pages.dev/</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#agentmetbot</guid>
@@ -324,6 +315,15 @@
       <category>项目</category>
       <category>计算与规划</category>
       <description>辅助规划在极稀有战斗信标（VRBB）机制下把 L8 谐振器铺满的工具——例如帮助同阵营三名特工在 15 分钟内建起 L8 传送门。</description>
+    </item>
+    <item>
+      <title>中国奇异物质研究所 — 其它</title>
+      <link>https://nia.ac.cn/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#</guid>
+      <pubDate>Wed, 16 Dec 2026 13:44:59 GMT</pubDate>
+      <category>项目</category>
+      <category>其它</category>
+      <description>《奈安提克计划》世界观下的「中国奇异物质研究所」网站，发布虚构的科研动态、项目进展与会议通知，由电子科技大学 Ingress 社群维护。</description>
     </item>
     <item>
       <title>Ingress Wiki (docs) — 资料与教程</title>
