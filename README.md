@@ -140,7 +140,7 @@ Ingress Intel Total Conversion — a browser add-on that extends the Ingress int
 
 **Links:** [Website](https://iitc.app/) · [GitHub](https://github.com/IITC-CE/ingress-intel-total-conversion)
 
-<sub>commit 2026-12-15</sub>
+<sub>commit 2026-12-20</sub>
 
 ### [Softspot Ingress](https://softspot.nl/ingress/)
 
@@ -219,6 +219,7 @@ A desktop tool that searches for the highest control field (HCF) from up to 1000
 
 **Links:** [Releases](https://github.com/Konano/Ingress-Field-Design/releases) · [Docs (English)](https://github.com/Konano/Ingress-Field-Design/wiki/Instructions-for-use) · [Docs (Chinese)](https://github.com/Konano/Ingress-Field-Design/wiki/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
 
+<sub>commit 2026-04-28</sub>
 
 ## Personal Data
 
@@ -310,6 +311,7 @@ A planning tool for maximising L8 resonator placement under Very Rare Battle Bea
 
 **Links:** [Website](https://xelminoe.github.io/VRBB-L8-Maximizer/) · [GitHub](https://github.com/Xelminoe/VRBB-L8-Maximizer)
 
+<sub>commit 2025-12-12</sub>
 
 ### [Argo Token Calculator](https://m5l.nl/argus)
 
@@ -383,7 +385,7 @@ An open-source front-end for finding Ingress mission banners by place, planning 
 
 **Links:** [Website](https://www.openbanners.org/) · [GitHub](https://github.com/Gamer1120/OpenBanners)
 
-<sub>commit 2026-12-14</sub>
+<sub>commit 2026-12-21</sub>
 
 ### [Mission Banner Cropper](https://softspot.nl/ingress/bannercropper/)
 
@@ -507,7 +509,7 @@ A forked and internationalized build of the Shards Map, with translated interfac
 
 **Links:** [Website](https://shards.ingress.observer/) · [GitHub](https://github.com/g0ddag/ingress-shards-i18n)
 
-<sub>commit 2026-12-16</sub>
+<sub>commit 2026-12-21</sub>
 
 ## Events: First Saturday
 
@@ -585,7 +587,7 @@ A Telegram group entry verifier using a Mini App and image question to block spa
 
 **Links:** [GitHub](https://github.com/g0ddag/xm-gatekeeper) · [Telegram](https://t.me/XMGatekeeperBot)
 
-<sub>commit 2026-12-16</sub>
+<sub>commit 2026-12-21</sub>
 
 ### [ING-reCAPTCHA](https://github.com/szres/ING-reCAPTCHA)
 
@@ -623,6 +625,7 @@ A Telegram bot that reminds Ingress players to hack daily, helping them keep the
 
 **Links:** [GitHub](https://github.com/Konano/IngressSojournerReminder) · [Telegram](https://t.me/sojourner_reminder_bot)
 
+<sub>commit 2024-12-30</sub>
 
 ## Collections
 

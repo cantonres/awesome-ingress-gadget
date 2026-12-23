@@ -140,7 +140,7 @@ Ingress Intel Total Conversion——扩展 Ingress 情报地图的浏览器插�
 
 **链接:** [网站](https://iitc.app/) · [GitHub](https://github.com/IITC-CE/ingress-intel-total-conversion)
 
-<sub>最新提交 2026-12-15</sub>
+<sub>最新提交 2026-12-20</sub>
 
 ### [Softspot Ingress](https://softspot.nl/ingress/)
 
@@ -219,6 +219,7 @@ link与field策略生成器：为一组传送门和协作特工近似计算最�
 
 **链接:** [下载](https://github.com/Konano/Ingress-Field-Design/releases) · [英文说明](https://github.com/Konano/Ingress-Field-Design/wiki/Instructions-for-use) · [中文说明](https://github.com/Konano/Ingress-Field-Design/wiki/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
 
+<sub>最新提交 2026-04-28</sub>
 
 ## 个人数据
 
@@ -310,6 +311,7 @@ _4 个项目_
 
 **链接:** [网站](https://xelminoe.github.io/VRBB-L8-Maximizer/) · [GitHub](https://github.com/Xelminoe/VRBB-L8-Maximizer)
 
+<sub>最新提交 2025-12-12</sub>
 
 ### [Argo Token Calculator](https://m5l.nl/argus)
 
@@ -383,7 +385,7 @@ _5 个项目_
 
 **链接:** [网站](https://www.openbanners.org/) · [GitHub](https://github.com/Gamer1120/OpenBanners)
 
-<sub>最新提交 2026-12-14</sub>
+<sub>最新提交 2026-12-21</sub>
 
 ### [Mission Banner Cropper](https://softspot.nl/ingress/bannercropper/)
 
@@ -507,7 +509,7 @@ _2 个项目_
 
 **链接:** [网站](https://shards.ingress.observer/) · [GitHub](https://github.com/g0ddag/ingress-shards-i18n)
 
-<sub>最新提交 2026-12-16</sub>
+<sub>最新提交 2026-12-21</sub>
 
 ## 活动：首周六
 
@@ -585,7 +587,7 @@ _5 个项目_
 
 **链接:** [GitHub](https://github.com/g0ddag/xm-gatekeeper) · [Telegram](https://t.me/XMGatekeeperBot)
 
-<sub>最新提交 2026-12-16</sub>
+<sub>最新提交 2026-12-21</sub>
 
 ### [ING-reCAPTCHA](https://github.com/szres/ING-reCAPTCHA)
 
@@ -623,6 +625,7 @@ Telegram 机器人，每天提醒 Ingress 玩家入侵（hack），帮助保持 
 
 **链接:** [GitHub](https://github.com/Konano/IngressSojournerReminder) · [Telegram](https://t.me/sojourner_reminder_bot)
 
+<sub>最新提交 2024-12-30</sub>
 
 ## 藏品
 
