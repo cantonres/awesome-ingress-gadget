@@ -107,6 +107,7 @@ The asset will then be removed from `assets/`, `docs/assets/` and the generated 
 | `assets/nianticproject.ico` | Niantic Project | [site](http://www.nianticproject.com/) | Site favicon from nianticproject.com, used for identification only |
 | `assets/canton-resistance.png` | Canton Resistance | [site](https://cantonres.com/) | Logo of the Canton Resistance community; the list maintainer is a member of its GitHub organization, not its operator |
 | `assets/shenzhen-resistance.png` | Shenzhen Resistance (SZRES) | [site](https://szres.org/) | Site favicon, submitted by the contributor in #2, who states that they maintain the SZRES website |
+| `assets/shenzhen-enlightened.jpg` | Shenzhen Enlightened (SZENL) | [site](https://szenl.org/) | Channel banner from t.me/s/sz_enl/8 (Shenzhen Enlightened Telegram channel), used for identification only |
 | `assets/tianjin-resistance.jpg` | Tianjin Resistance (T-RES) | [site](https://t-res.cc/) | Community artwork from the About page of t-res.cc, used for identification only |
 | `assets/beijing-resistance.png` | Beijing Resistance | [site](https://bjres.net/) | Site icon from bjres.net, used for identification only |
 | `assets/hong-kong-resistance.png` | Hong Kong Resistance | [site](https://hkresistance.com/) | Identifying use only; licence not confirmed |
@@ -115,7 +116,7 @@ The asset will then be removed from `assets/`, `docs/assets/` and the generated 
 
 ## Notes / 说明
 
-- 77 assets are listed. 46 of them are shown as identifying use only: no licence for the artwork itself has been confirmed with the owner.
+- 78 assets are listed. 46 of them are shown as identifying use only: no licence for the artwork itself has been confirmed with the owner.
 - Several icons are a project's own favicon or Open Graph image. Where the source site states a licence or usage terms for its artwork, those terms govern; this table does not override them.
 - `smurfling-guide.ico` is the generic favicon that the site itself declares as its icon.
 - **For contributors:** when a pull request adds or replaces an image, add or update its row here in the same pull request, with the source URL. The pull request check does not verify this table automatically.

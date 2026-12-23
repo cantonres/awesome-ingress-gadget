@@ -18,6 +18,8 @@
     },
     {
       "id": "shenzhen-resistance",
+      "group": "shenzhen",
+      "faction": "res",
       "name": "Shenzhen Resistance (SZRES)",
       "name_zh": "深蓝社群（SZRES）",
       "website": "https://szres.org/",
@@ -27,6 +29,20 @@
       "region_zh": "中国深圳",
       "description": "The Ingress Resistance community in Shenzhen, active since 2013 and formerly known as 深圳蓝军.",
       "description_zh": "深圳地区的 Ingress 抵抗军社群，2013 年成立，曾称深圳蓝军。"
+    },
+    {
+      "id": "shenzhen-enlightened",
+      "group": "shenzhen",
+      "faction": "enl",
+      "name": "Shenzhen Enlightened (SZENL)",
+      "name_zh": "深绿社群（SZENL）",
+      "website": "https://szenl.org/",
+      "logo": "assets/shenzhen-enlightened.jpg",
+      "position": { "lat": 22.543096, "lng": 114.057865 },
+      "region": "Shenzhen, China",
+      "region_zh": "中国深圳",
+      "description": "The Ingress Enlightened community in Shenzhen, also known as 深绿.",
+      "description_zh": "深圳地区的 Ingress 启蒙军社群，又称「深绿」。"
     },
     {
       "id": "tianjin-resistance",

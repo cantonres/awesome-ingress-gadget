@@ -156,6 +156,12 @@ const CATEGORY_EMOJI = {
 
 const CHANGELOG = {
   en: [
+    '## [2026-12-23]',
+    '',
+    '### Added',
+    '',
+    '- **Shenzhen Enlightened (SZENL)** was added to the Regional Communities map, sharing the Shenzhen marker with Shenzhen Resistance (Resistance left, Enlightened right).',
+    '',
     '## [2026-12-21]',
     '',
     '### Added',
@@ -291,6 +297,12 @@ const CHANGELOG = {
     '- **Initial public release** of the list: a curated set of Ingress gadgets, tools, and resources, with English and Chinese READMEs and a project website. Search and tag filtering were available from the start.'
   ].join('\n'),
   zh: [
+    '## [2026-12-23]',
+    '',
+    '### 新增',
+    '',
+    '- **深绿社群（SZENL）** 加入地区社群地图，与深蓝社群（SZRES）共用深圳标记（抵抗军在左、启蒙军在右）。',
+    '',
     '## [2026-12-21]',
     '',
     '### 新增',

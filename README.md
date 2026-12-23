@@ -780,6 +780,12 @@ Thanks to everyone who helped improve this list. PR authors are shown with their
 
 ## Changelog
 
+## [2026-12-23]
+
+### Added
+
+- **Shenzhen Enlightened (SZENL)** was added to the Regional Communities map, sharing the Shenzhen marker with Shenzhen Resistance (Resistance left, Enlightened right).
+
 ## [2026-12-21]
 
 ### Added
