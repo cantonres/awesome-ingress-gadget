@@ -7,18 +7,10 @@
     <language>en</language>
     <atom:link href="https://cantonres.com/awesome-ingress-gadget/feed_en.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>Shenzhen Enlightened (SZENL) — Regional Communities</title>
-      <link>https://szenl.org/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-shenzhen-enlightened</guid>
-      <pubDate>Wed, 23 Dec 2026 01:38:27 GMT</pubDate>
-      <category>Regional Communities</category>
-      <description>The Ingress Enlightened community in Shenzhen, also known as 深绿.</description>
-    </item>
-    <item>
       <title>Augmented Society Italia — Regional Communities</title>
       <link>https://augmentedsociety.it/en/ingress-2/</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-italy-augmented-society</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 23 Dec 2026 07:21:06 GMT</pubDate>
       <category>Regional Communities</category>
       <description>An Italian Ingress community site introducing the game and connecting new agents to the Italian Enlightened community.</description>
     </item>
@@ -26,7 +18,7 @@
       <title>Enlightened Indonesia (ENL ID) — Regional Communities</title>
       <link>https://enl.web.id/</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-indonesia-enlightened</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 23 Dec 2026 07:21:06 GMT</pubDate>
       <category>Regional Communities</category>
       <description>The Ingress Enlightened community in Indonesia.</description>
     </item>
@@ -34,7 +26,7 @@
       <title>Enlightened Taiwan — Regional Communities</title>
       <link>https://ingress-taiwan.blogspot.com/</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-taiwan-enlightened</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 23 Dec 2026 07:21:06 GMT</pubDate>
       <category>Regional Communities</category>
       <description>An information and news blog for the Ingress Enlightened community in Taiwan, China.</description>
     </item>
@@ -42,7 +34,7 @@
       <title>Enlightened UK — Regional Communities</title>
       <link>https://enlighteneduk.blog/</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-uk-enlightened</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 23 Dec 2026 07:21:06 GMT</pubDate>
       <category>Regional Communities</category>
       <description>A blog spreading the word about Ingress and Enlightened agents across the UK.</description>
     </item>
@@ -50,7 +42,7 @@
       <title>Ningbo Enlightened — Regional Communities</title>
       <link>https://nbenl.com/</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-ningbo-enlightened</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 23 Dec 2026 07:21:06 GMT</pubDate>
       <category>Regional Communities</category>
       <description>The Ingress Enlightened community in Ningbo, with missions, tools and badge guides.</description>
     </item>
@@ -58,7 +50,7 @@
       <title>Singapore Resistance — Regional Communities</title>
       <link>https://www.resistance.sg/</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-singapore-resistance</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 23 Dec 2026 07:21:06 GMT</pubDate>
       <category>Regional Communities</category>
       <description>The Ingress Resistance community in Singapore, with sitreps, game guides and visitor information.</description>
     </item>
@@ -66,7 +58,7 @@
       <title>Ukraine Resistance — Regional Communities</title>
       <link>http://resistance.com.ua/</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-ukraine-resistance</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 23 Dec 2026 07:21:06 GMT</pubDate>
       <category>Regional Communities</category>
       <description>The Ingress Resistance community in Ukraine, with community news, photos and events.</description>
     </item>
@@ -74,9 +66,17 @@
       <title>Wuhan Resistance (WHRES) — Regional Communities</title>
       <link>https://whres.net/</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-wuhan-resistance</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 23 Dec 2026 07:21:06 GMT</pubDate>
       <category>Regional Communities</category>
       <description>The Ingress Resistance community in Wuhan, with beginner guides, tools and local event logs.</description>
+    </item>
+    <item>
+      <title>Shenzhen Enlightened (SZENL) — Regional Communities</title>
+      <link>https://szenl.org/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-shenzhen-enlightened</guid>
+      <pubDate>Wed, 23 Dec 2026 01:38:27 GMT</pubDate>
+      <category>Regional Communities</category>
+      <description>The Ingress Enlightened community in Shenzhen, also known as 深绿.</description>
     </item>
     <item>
       <title>Argo Token Calculator — Calculators &amp; Planning</title>
@@ -104,15 +104,6 @@
       <category>Projects</category>
       <category>Multi-field</category>
       <description>A desktop tool that searches for the highest control field (HCF) from up to 1000 bookmarked portals and outputs ready-to-use drawtools and bookmark plans, with the smallest, largest and random layouts.</description>
-    </item>
-    <item>
-      <title>中国奇异物质研究所 — Other</title>
-      <link>https://nia.ac.cn/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#</guid>
-      <pubDate>Wed, 16 Dec 2026 13:44:59 GMT</pubDate>
-      <category>Projects</category>
-      <category>Other</category>
-      <description>An in-universe site for the China Institute of Exotic Matter from the Niantic Project (奈安提克计划) storyline, publishing fictional research news, project updates and conference notices. Maintained by the UESTC Ingress community.</description>
     </item>
     <item>
       <title>AgentMetBot — Bots &amp; Automation</title>
@@ -212,6 +203,15 @@
       <category>Projects</category>
       <category>Calculators &amp; Planning</category>
       <description>A planning tool for maximising L8 resonator placement under Very Rare Battle Beacon (VRBB) mechanics — for example helping three agents of the same faction build an L8 portal in 15 minutes.</description>
+    </item>
+    <item>
+      <title>中国奇异物质研究所 — Other</title>
+      <link>https://nia.ac.cn/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#</guid>
+      <pubDate>Wed, 16 Dec 2026 13:44:59 GMT</pubDate>
+      <category>Projects</category>
+      <category>Other</category>
+      <description>An in-universe site for the China Institute of Exotic Matter from the Niantic Project (奈安提克计划) storyline, publishing fictional research news, project updates and conference notices. Maintained by the UESTC Ingress community.</description>
     </item>
     <item>
       <title>Ingress Wiki (docs) — Resources &amp; Tutorials</title>

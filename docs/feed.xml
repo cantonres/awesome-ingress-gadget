@@ -7,18 +7,10 @@
     <language>zh-CN</language>
     <atom:link href="https://cantonres.com/awesome-ingress-gadget/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>深绿社群（SZENL） — 地区社群</title>
-      <link>https://szenl.org/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-shenzhen-enlightened</guid>
-      <pubDate>Wed, 23 Dec 2026 01:38:27 GMT</pubDate>
-      <category>地区社群</category>
-      <description>深圳地区的 Ingress 启蒙军社群，又称「深绿」。</description>
-    </item>
-    <item>
       <title>意大利 Augmented Society 社群 — 地区社群</title>
       <link>https://augmentedsociety.it/en/ingress-2/</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-italy-augmented-society</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 23 Dec 2026 07:21:06 GMT</pubDate>
       <category>地区社群</category>
       <description>意大利 Ingress 社群站点，介绍游戏并引导新特工加入意大利启蒙军社群。</description>
     </item>
@@ -26,7 +18,7 @@
       <title>印度尼西亚启蒙军（ENL ID） — 地区社群</title>
       <link>https://enl.web.id/</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-indonesia-enlightened</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 23 Dec 2026 07:21:06 GMT</pubDate>
       <category>地区社群</category>
       <description>印度尼西亚地区的 Ingress 启蒙军社群。</description>
     </item>
@@ -34,7 +26,7 @@
       <title>中国台湾启蒙军 — 地区社群</title>
       <link>https://ingress-taiwan.blogspot.com/</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-taiwan-enlightened</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 23 Dec 2026 07:21:06 GMT</pubDate>
       <category>地区社群</category>
       <description>中国台湾地区 Ingress 启蒙军社群的资讯交流站。</description>
     </item>
@@ -42,7 +34,7 @@
       <title>英国启蒙军 — 地区社群</title>
       <link>https://enlighteneduk.blog/</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-uk-enlightened</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 23 Dec 2026 07:21:06 GMT</pubDate>
       <category>地区社群</category>
       <description>分享英国各地 Ingress 资讯与启蒙军特工动态的博客。</description>
     </item>
@@ -50,7 +42,7 @@
       <title>宁波绿军 — 地区社群</title>
       <link>https://nbenl.com/</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-ningbo-enlightened</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 23 Dec 2026 07:21:06 GMT</pubDate>
       <category>地区社群</category>
       <description>宁波地区的 Ingress 启蒙军社群，提供任务、工具与徽章指南。</description>
     </item>
@@ -58,7 +50,7 @@
       <title>新加坡抵抗军 — 地区社群</title>
       <link>https://www.resistance.sg/</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-singapore-resistance</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 23 Dec 2026 07:21:06 GMT</pubDate>
       <category>地区社群</category>
       <description>新加坡地区的 Ingress 抵抗军社群，提供战报、游戏指南与访客信息。</description>
     </item>
@@ -66,7 +58,7 @@
       <title>乌克兰抵抗军 — 地区社群</title>
       <link>http://resistance.com.ua/</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-ukraine-resistance</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 23 Dec 2026 07:21:06 GMT</pubDate>
       <category>地区社群</category>
       <description>乌克兰地区的 Ingress 抵抗军社群，发布社群动态、照片与活动信息。</description>
     </item>
@@ -74,9 +66,17 @@
       <title>武汉抵抗军（WHRES） — 地区社群</title>
       <link>https://whres.net/</link>
       <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-wuhan-resistance</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 23 Dec 2026 07:21:06 GMT</pubDate>
       <category>地区社群</category>
       <description>武汉地区的 Ingress 抵抗军社群，提供新手教程、工具与本地活动记录。</description>
+    </item>
+    <item>
+      <title>深绿社群（SZENL） — 地区社群</title>
+      <link>https://szenl.org/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-shenzhen-enlightened</guid>
+      <pubDate>Wed, 23 Dec 2026 01:38:27 GMT</pubDate>
+      <category>地区社群</category>
+      <description>深圳地区的 Ingress 启蒙军社群，又称「深绿」。</description>
     </item>
     <item>
       <title>Argo Token Calculator — 计算与规划</title>
@@ -104,15 +104,6 @@
       <category>项目</category>
       <category>多重</category>
       <description>桌面工具，从最多 1000 个书签传送门中搜索最高控制场（HCF）方案，输出可直接使用的 drawtools 与书签规划，包含最小、最大及随机布局。</description>
-    </item>
-    <item>
-      <title>中国奇异物质研究所 — 其它</title>
-      <link>https://nia.ac.cn/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#</guid>
-      <pubDate>Wed, 16 Dec 2026 13:44:59 GMT</pubDate>
-      <category>项目</category>
-      <category>其它</category>
-      <description>《奈安提克计划》世界观下的「中国奇异物质研究所」网站，发布虚构的科研动态、项目进展与会议通知，由电子科技大学 Ingress 社群维护。</description>
     </item>
     <item>
       <title>AgentMetBot — 机器人与自动化</title>
@@ -212,6 +203,15 @@
       <category>项目</category>
       <category>计算与规划</category>
       <description>辅助规划在极稀有战斗信标（VRBB）机制下把 L8 谐振器铺满的工具——例如帮助同阵营三名特工在 15 分钟内建起 L8 传送门。</description>
+    </item>
+    <item>
+      <title>中国奇异物质研究所 — 其它</title>
+      <link>https://nia.ac.cn/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#</guid>
+      <pubDate>Wed, 16 Dec 2026 13:44:59 GMT</pubDate>
+      <category>项目</category>
+      <category>其它</category>
+      <description>《奈安提克计划》世界观下的「中国奇异物质研究所」网站，发布虚构的科研动态、项目进展与会议通知，由电子科技大学 Ingress 社群维护。</description>
     </item>
     <item>
       <title>Ingress Wiki (docs) — 资料与教程</title>
