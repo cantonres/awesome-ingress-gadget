@@ -352,6 +352,36 @@
       ]
     },
     {
+      "id": "portal",
+      "title": "Portal",
+      "title_zh": "Portal",
+      "items": [
+        {
+          "name": "Ingress Intel",
+          "url": "https://ingress-intel.com/",
+          "description": "An unofficial archive of Ingress portals and the agents who held them — search a portal by name, browse by country, or look up an agent (about 4.9 million portals, 834k agents and 191 countries).",
+          "description_zh": "非官方的 Ingress 能量塔及持有者档案——可按名称搜索能量塔、按国家浏览或查询特工（收录约 490 万个能量塔、83 万名特工、191 个国家）。",
+          "tags": [
+            "portal",
+            "archive",
+            "search",
+            "database"
+          ],
+          "image": "assets/ingress-intel.png",
+          "added": "2026-12-24",
+          "updated": null,
+          "maintainedBy": null,
+          "links": [
+            {
+              "label": "Website",
+              "label_zh": "网站",
+              "url": "https://ingress-intel.com/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "multi-field",
       "title": "Multi-field",
       "title_zh": "多重",
@@ -632,6 +662,61 @@
               "label": "Website",
               "label_zh": "网站",
               "url": "https://profile.niantic.club/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "avatar",
+      "title": "Avatar",
+      "title_zh": "Avatar",
+      "items": [
+        {
+          "name": "Ingress Avatar Creator",
+          "url": "https://kofirs2634.github.io/ingress-avatar-creator/",
+          "description": "Create Ingress agent avatars at the game's 128×128 size — choose from 9 background patterns, 35 foreground figures and 16 colours, plus a [REDACTED] style with level border and faction.",
+          "description_zh": "按游戏内 128×128 规格制作 Ingress 特工头像——可选 9 种背景图案、35 种前景图案与 16 种颜色，还支持带等级边框与阵营的 [REDACTED] 风格。",
+          "tags": [
+            "avatar",
+            "generator",
+            "profile"
+          ],
+          "image": "assets/ingress-avatar-creator.png",
+          "added": "2026-12-24",
+          "updated": null,
+          "maintainedBy": null,
+          "links": [
+            {
+              "label": "Website",
+              "label_zh": "网站",
+              "url": "https://kofirs2634.github.io/ingress-avatar-creator/"
+            },
+            {
+              "label": "GitHub",
+              "url": "https://github.com/Kofirs2634/ingress-avatar-creator"
+            }
+          ]
+        },
+        {
+          "name": "Ingress Avatar Tester",
+          "url": "https://pc-3d.com/JavascriptDev/ingressCanvas.html",
+          "description": "An avatar tester that lets you click icons and colours to experiment with Ingress avatar combinations; the resulting URL saves your choices so you can share a custom avatar link.",
+          "description_zh": "点击图标与颜色即可试验 Ingress 头像组合的测试器；生成的 URL 会保存你的选择，可作为分享自定义头像的链接。",
+          "tags": [
+            "avatar",
+            "tester",
+            "canvas"
+          ],
+          "image": "assets/ingress-avatar-tester.png",
+          "added": "2026-12-24",
+          "updated": null,
+          "maintainedBy": null,
+          "links": [
+            {
+              "label": "Website",
+              "label_zh": "网站",
+              "url": "https://pc-3d.com/JavascriptDev/ingressCanvas.html"
             }
           ]
         }
@@ -1375,6 +1460,38 @@
               "url": "https://reirei0000.github.io/glyple/public/"
             }
           ]
+        },
+        {
+          "name": "Glyph Predict PWA",
+          "url": "https://szres.github.io/glyph-predict-pwa/",
+          "description": "An offline PWA that predicts Ingress glyph sequences in Normal and Overclock modes — draw or select glyphs in order to narrow the candidates.",
+          "description_zh": "离线可用的 Ingress 画图序列预测 PWA，支持普通与 Overclock 模式——按顺序画出或选择已知符号即可缩小候选范围。",
+          "tags": [
+            "glyph",
+            "predict",
+            "pwa",
+            "offline"
+          ],
+          "image": "assets/glyph-predict-pwa.png",
+          "added": "2026-12-24",
+          "updated": null,
+          "maintainedBy": null,
+          "links": [
+            {
+              "label": "Website",
+              "label_zh": "网站",
+              "url": "https://szres.github.io/glyph-predict-pwa/"
+            },
+            {
+              "label": "Project page",
+              "label_zh": "介绍页",
+              "url": "https://tecnico.cc/en/project/glyph-predict-pwa/"
+            },
+            {
+              "label": "GitHub",
+              "url": "https://github.com/szres/glyph-predict-pwa"
+            }
+          ]
         }
       ]
     },
@@ -1514,6 +1631,36 @@
               "url": "https://t.me/sojourner_reminder_bot"
             }
           ]
+        },
+        {
+          "name": "Ingress Almanac",
+          "url": "https://tecnico.cc/en/project/ingress-laohuangli/",
+          "description": "A Telegram bot that shares Ingress almanac entries tied to recurring in-game events — type @ingress_laohuangli_bot in a chat. Self-hostable, with optional AI generation.",
+          "description_zh": "在 Telegram 中分享与 Ingress 周期活动挂钩的「老黄历」条目——在聊天里输入 @ingress_laohuangli_bot 即可；支持自部署与可选 AI 生成。",
+          "tags": [
+            "telegram",
+            "bot",
+            "almanac"
+          ],
+          "image": "assets/ingress-laohuangli.png",
+          "added": "2026-12-24",
+          "updated": null,
+          "maintainedBy": null,
+          "links": [
+            {
+              "label": "Website",
+              "label_zh": "网站",
+              "url": "https://tecnico.cc/en/project/ingress-laohuangli/"
+            },
+            {
+              "label": "GitHub",
+              "url": "https://github.com/szres/ingress-laohuangli"
+            },
+            {
+              "label": "Telegram",
+              "url": "https://t.me/ingress_laohuangli_bot"
+            }
+          ]
         }
       ]
     },
@@ -1588,6 +1735,32 @@
               "url": "https://whres.net/page/bio%E5%8D%A1%E6%A8%A1%E6%9D%BF%E5%AD%98%E6%A1%A3"
             }
           ]
+        },
+        {
+          "name": "3D Ingress Biocard",
+          "url": "https://tecnico.cc/en/project/ingress-biocard-3d/",
+          "description": "Generate a two-colour 3D-printable Ingress biocard (63 × 88 mm) with a custom name, location and faction — edit ingress_biocard.scad in OpenSCAD or MakerWorld's parametric editor.",
+          "description_zh": "生成可双色 3D 打印的 Ingress 名片（63 × 88 mm），可自定义姓名、地点与阵营——用 OpenSCAD 或 MakerWorld 参数化编辑器打开 ingress_biocard.scad。",
+          "tags": [
+            "3d-printing",
+            "biocard",
+            "openscad"
+          ],
+          "image": "assets/ingress-biocard-3d.png",
+          "added": "2026-12-24",
+          "updated": null,
+          "maintainedBy": null,
+          "links": [
+            {
+              "label": "Website",
+              "label_zh": "网站",
+              "url": "https://tecnico.cc/en/project/ingress-biocard-3d/"
+            },
+            {
+              "label": "GitHub",
+              "url": "https://github.com/Nigh/ingress-biocard-3D"
+            }
+          ]
         }
       ]
     },
@@ -1615,59 +1788,6 @@
             {
               "label": "GitHub",
               "url": "https://github.com/ReiiNoki/ingress-decode-skill"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "archives",
-      "title": "Archives",
-      "title_zh": "存档",
-      "items": [
-        {
-          "name": "Ingress AMA Archive",
-          "url": "https://ingressama.com/",
-          "description": "An archive of 41 Ingress AMAs with 2,910 questions, searchable by event.",
-          "description_zh": "Ingress AMA 问答存档，收录 41 场活动、2910 个问题，可按活动检索。",
-          "tags": [
-            "archive",
-            "ama",
-            "qa",
-            "history"
-          ],
-          "image": "assets/ingressama.svg",
-          "added": "2026-12-11",
-          "updated": null,
-          "maintainedBy": null,
-          "links": [
-            {
-              "label": "Website",
-              "label_zh": "网站",
-              "url": "https://ingressama.com/"
-            }
-          ]
-        },
-        {
-          "name": "Mission Day China Archive",
-          "url": "https://17173mdc.archive.othing.xyz/",
-          "description": "An archived collection of Ingress Mission Day events in China, preserving event pages and mission data.",
-          "description_zh": "中国地区 Ingress 任务日活动的存档，保留活动页面与任务数据。",
-          "tags": [
-            "archive",
-            "mission-day",
-            "china",
-            "history"
-          ],
-          "image": "assets/17173mdc-archive.ico",
-          "added": "2026-12-11",
-          "updated": null,
-          "maintainedBy": null,
-          "links": [
-            {
-              "label": "Website",
-              "label_zh": "网站",
-              "url": "https://17173mdc.archive.othing.xyz/"
             }
           ]
         }
@@ -1842,6 +1962,59 @@
               "label": "Website",
               "label_zh": "网站",
               "url": "http://www.nianticproject.com/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "archives",
+      "title": "Archives",
+      "title_zh": "存档",
+      "items": [
+        {
+          "name": "Ingress AMA Archive",
+          "url": "https://ingressama.com/",
+          "description": "An archive of 41 Ingress AMAs with 2,910 questions, searchable by event.",
+          "description_zh": "Ingress AMA 问答存档，收录 41 场活动、2910 个问题，可按活动检索。",
+          "tags": [
+            "archive",
+            "ama",
+            "qa",
+            "history"
+          ],
+          "image": "assets/ingressama.svg",
+          "added": "2026-12-11",
+          "updated": null,
+          "maintainedBy": null,
+          "links": [
+            {
+              "label": "Website",
+              "label_zh": "网站",
+              "url": "https://ingressama.com/"
+            }
+          ]
+        },
+        {
+          "name": "Mission Day China Archive",
+          "url": "https://17173mdc.archive.othing.xyz/",
+          "description": "An archived collection of Ingress Mission Day events in China, preserving event pages and mission data.",
+          "description_zh": "中国地区 Ingress 任务日活动的存档，保留活动页面与任务数据。",
+          "tags": [
+            "archive",
+            "mission-day",
+            "china",
+            "history"
+          ],
+          "image": "assets/17173mdc-archive.ico",
+          "added": "2026-12-11",
+          "updated": null,
+          "maintainedBy": null,
+          "links": [
+            {
+              "label": "Website",
+              "label_zh": "网站",
+              "url": "https://17173mdc.archive.othing.xyz/"
             }
           ]
         }

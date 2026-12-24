@@ -37,8 +37,10 @@ test('buildFeed includes projects and communities with <category> tags', () => {
     if (totalEntries > FEED_ITEM_LIMIT) assert.ok(items.length >= FEED_ITEM_LIMIT);
     for (const item of items) assert.match(item, /<category>[^<]+<\/category>/);
   }
-  const zh = buildFeed('zh');
-  const en = buildFeed('en');
+  // The newest-50 window can legitimately be filled by one kind of entry (e.g. a busy day of new
+  // communities), so the coverage of both kinds is asserted against the untrimmed feed.
+  const zh = buildFeed('zh', Infinity);
+  const en = buildFeed('en', Infinity);
   assert.match(zh, /<category>项目<\/category>/);
   assert.match(zh, /<category>地区社群<\/category>/);
   assert.match(en, /<category>Projects<\/category>/);

@@ -134,8 +134,10 @@ function stageAssets() {
 const CATEGORY_EMOJI = {
   'resources-tutorials': '📚',
   intel: '🛰️',
+  portal: '⛩️',
   'multi-field': '🔺',
   'personal-data': '📊',
+  avatar: '👤',
   'calculators-planning': '🧮',
   'badges-achievements': '🏅',
   'mission-banners': '🧩',
@@ -156,6 +158,32 @@ const CATEGORY_EMOJI = {
 
 const CHANGELOG = {
   en: [
+    '## [2026-12-24]',
+    '',
+    '### Added',
+    '',
+    '- **Vancouver Ingress Resistance** was added to the Regional Communities map — the first community represented by its Facebook page.',
+    '- **Twenty-two more Regional Communities** were added from social media pages (Facebook and Instagram): Finland, Sri Lanka, Taiwan, Korea, Luxembourg, New Zealand, Philippines, India, Maldives, Northern Argentina, New Mexico, Connecticut, Utah, Westchester County, Norfolk, Greater Poland, Kaohsiung, Rome, Stockholm, Warsaw, Sydney and Cheung Sha Wan.',
+    '- **Eleven more Regional Communities** were added from Instagram, X (Twitter), Bluesky and Facebook: Yogyakarta, Czech Republic, Los Angeles, Enlightened India, New York City, Spain, Kanagawa, Belgium, Kansai, EnlightenedCN and Macau — Enlightened India shares the India marker with Resistance India (Resistance left, Enlightened right).',
+    '- **Three more Regional Communities** were added: Sydney Resistance (sydres.org, paired with Enlightened Sydney on the Sydney marker), Enlightened New Zealand (paired with The Resistance NZ) and Enlightened Kaohsiung (paired with Kaohsiung Resistance).',
+    '- **Seventeen more Regional Communities** were added: ENL Northern Ireland, Enlightened Vancouver, Quebec Resistance, Puget Sound Resistance, Bay Area Resistance, SATX Resistance, ResistanceUK, Ingress #Résistance France, Ingress Resistance YAMAGATA, Ingress Resistance Silesia, Ingress Resistance Kraków, Ingress Resistance Norway, Ingress Enlightened Norway, Ingress Enlightened Echigo, Ingress Enlightened Dresden, Ingress Bergen Enlightened and Blue Voodoo New Orleans Ingress Resistance — Enlightened Vancouver pairs with Vancouver Resistance, ResistanceUK pairs with Enlightened UK, and Norway\'s two communities share the Norway marker.',
+    '- **Five more Regional Communities** were added: Ingress Townsville, Ingress El Salvador, Ingress Resistencia Mexicana, Clockwork Resistance and Ingress Enlightened Finland — Enlightened Finland pairs with Resistance Finland on the Finland marker.',
+    '- **ATX Resistance** was added to the Regional Communities map, for Austin, Texas.',
+    '- **New Avatar category**: Ingress Avatar Creator and Ingress Avatar Tester were added to a new *Avatar* category.',
+    '- **Three more projects**: Ingress Almanac (a Telegram bot, in Bots & Automation), Glyph Predict PWA (Glyphs) and 3D Ingress Biocard (Collections) were added.',
+    '- **New Portal category**: Ingress Intel, an unofficial archive of Ingress portals and the agents who held them, joins the new *Portal* category.',
+    '',
+    '### Changed',
+    '',
+    '- **Wuhan Resistance** now uses the higher-resolution circular emblem from its official GitHub organization avatar instead of the small favicon.',
+    '- **Enlightened UK** now uses the higher-resolution Facebook page avatar instead of the small blog icon.',
+    '- **Ingress Resistance New Mexico** now links to nmresist.com and uses a new emblem.',
+    '- **Country-, province- and state-level communities** are now placed at the geographic centroid of their region instead of its capital, avoiding overlap with city-level communities.',
+    '- **Community marker popups now open on hover** instead of on click and close when the pointer leaves the marker and popup.',
+    '- **Category order**: Other is now second-last and Archives last; Portal sits after Intel. The Portal category also gained its ⛩️ emoji.',
+    '- **Map view table of contents**: clicking a category now switches back to the projects list and scrolls to that section.',
+    '- **Assets notice**: fixed the broken Per-asset sources table and added a map credits section for OpenStreetMap and Leaflet.',
+    '',
     '## [2026-12-23]',
     '',
     '### Added',
@@ -304,6 +332,32 @@ const CHANGELOG = {
     '- **Initial public release** of the list: a curated set of Ingress gadgets, tools, and resources, with English and Chinese READMEs and a project website. Search and tag filtering were available from the start.'
   ].join('\n'),
   zh: [
+    '## [2026-12-24]',
+    '',
+    '### 新增',
+    '',
+    '- **温哥华抵抗军（Vancouver Ingress Resistance）** 加入地区社群地图，是首个以 Facebook 主页作为入口的社群。',
+    '- **自社交平台（Facebook / Instagram）新增 22 个地区社群**：芬兰、斯里兰卡、中国台湾、韩国、卢森堡、新西兰、菲律宾、印度、马尔代夫、阿根廷北部、新墨西哥、康涅狄格、犹他、威彻斯特县、诺福克、大波兰、高雄、罗马、斯德哥尔摩、华沙、悉尼与长沙湾。',
+    '- **自 Instagram、X（Twitter）、Bluesky 与 Facebook 新增 11 个地区社群**：日惹、捷克、洛杉矶、印度启蒙军、纽约市、西班牙、神奈川、比利时、关西、中国启蒙军（EnlightenedCN）与澳门——印度启蒙军与印度抵抗军共用印度标记（抵抗军在左、启蒙军在右）。',
+    '- **新增 3 个地区社群**：悉尼抵抗军（sydres.org，与悉尼启蒙军共用悉尼标记）、新西兰启蒙军（与新西兰抵抗军共用标记）与高雄启蒙军（与高雄抵抗军共用标记）。',
+    '- **新增 17 个地区社群**：北爱尔兰启蒙军、温哥华启蒙军、魁北克抵抗军、普吉特海湾抵抗军、旧金山湾区抵抗军、圣安东尼奥抵抗军、英国抵抗军、法国抵抗军、山形抵抗军、西里西亚抵抗军、克拉科夫抵抗军、挪威抵抗军、挪威启蒙军、越后启蒙军、德累斯顿启蒙军、卑尔根启蒙军与新奥尔良抵抗军（Blue Voodoo）——温哥华启蒙军与温哥华抵抗军、英国抵抗军与英国启蒙军、挪威抵抗军与挪威启蒙军分别组对。',
+    '- **新增 5 个地区社群**：汤斯维尔 Ingress 社群、萨尔瓦多 Ingress 社群、墨西哥抵抗军、发条抵抗军（Clockwork Resistance）与芬兰启蒙军——芬兰启蒙军与芬兰抵抗军共用芬兰标记。',
+    '- **奥斯汀抵抗军（ATX Resistance）** 加入地区社群地图（美国德克萨斯州奥斯汀）。',
+    '- **新增 Avatar 分类**：Ingress Avatar Creator 与 Ingress Avatar Tester 加入新的 *Avatar* 分类。',
+    '- **新增 3 个项目**：Ingress Almanac（Telegram 机器人，机器人与自动化）、Glyph Predict PWA（画图）、3D Ingress Biocard（藏品）。',
+    '- **新增 Portal 分类**：Ingress Intel（非官方的 Ingress 能量塔与特工档案）加入新的 *Portal* 分类。',
+    '',
+    '### 变更',
+    '',
+    '- **武汉抵抗军** 改用其官方 GitHub 组织头像的高清圆形徽章，替换原先较小的 favicon。',
+    '- **英国启蒙军** 改用 Facebook 主页的高清头像，替换原先较小的博客图标。',
+    '- **新墨西哥抵抗军** 网站链接改为 nmresist.com，并换用新徽标。',
+    '- **国家、省、州级社群** 的标记改放在所在地区的地理形心，不再置于首都／省会／州府，避免与市级社群重叠。',
+    '- **社群标记的弹窗改为鼠标悬停即打开**，不再需要点击；指针离开标记与弹窗后自动关闭。',
+    '- **分类顺序**：Other 移到倒数第二、Archives 倒数第一，Portal 挨着 Intel；Portal 分类补上了 ⛩️ emoji。',
+    '- **地图页目录**：点击任意分类会切回项目列表并滚动到该分类。',
+    '- **资产声明**：修复「逐项来源」表格的 Markdown 断行（表格现可正常渲染），并新增 OpenStreetMap 与 Leaflet 的地图致谢。',
+    '',
     '## [2026-12-23]',
     '',
     '### 新增',
@@ -737,7 +791,7 @@ export function trimFeedEntries(entries, limit = FEED_ITEM_LIMIT) {
   return entries.slice(0, end);
 }
 
-export function buildFeed(lang) {
+export function buildFeed(lang, limit = FEED_ITEM_LIMIT) {
   const isZh = lang === 'zh';
   const site = safeUrl(data.meta.site);
   // feed.xml is the Chinese edition; feed_en.xml is the English edition.
@@ -783,7 +837,7 @@ export function buildFeed(lang) {
       };
     })
   ].sort((a, b) => b.date - a.date || a.name.localeCompare(b.name));
-  const items = trimFeedEntries(entries, FEED_ITEM_LIMIT)
+  const items = trimFeedEntries(entries, limit)
     .map((entry) => {
       const pubDate = entry.date.toUTCString();
       return [
@@ -1155,6 +1209,10 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
       e.preventDefault();
       var section = link.getAttribute('data-section');
       var currentLang = document.documentElement.lang === 'zh-CN' ? 'zh' : 'en';
+      // The table of contents stays visible on the map view: clicking a category there switches
+      // back to the projects list first, then scrolls to the (otherwise hidden) section.
+      var cv = document.getElementById('communities-view');
+      if(cv && cv.classList.contains('active') && typeof setView === 'function') setView('projects', false);
       writeHash(currentLang, section);
       var target = document.getElementById(section);
       if(target) target.scrollIntoView({behavior:'smooth', block:'start'});
@@ -1224,6 +1282,10 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
   var map = null;
   var communities = ${communitiesForScript()};
   var communityMarkers = [];
+  var hoverCloseTimer = null;
+  var hoverCapable = !window.matchMedia || window.matchMedia('(hover: hover)').matches;
+  function cancelHoverClose(){ if(hoverCloseTimer){ clearTimeout(hoverCloseTimer); hoverCloseTimer = null; } }
+  function scheduleHoverClose(close){ cancelHoverClose(); hoverCloseTimer = setTimeout(close, 220); }
 
   function factionOrder(a, b){
     var rank = { res: 0, enl: 1 };
@@ -1277,6 +1339,16 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
       referrerPolicy: 'origin-when-cross-origin',
       attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors'
     }).addTo(map);
+    // Keep the popup open while the pointer is over the popup itself (after opening it by hover).
+    map.on('popupopen', function(e){
+      // Leaflet's Popup has no getElement(); its DOM node is _container (DivOverlay._initLayout).
+      var el = e.popup ? (e.popup.getElement ? e.popup.getElement() : e.popup._container) : null;
+      if(!el) return;
+      L.DomEvent.on(el, 'mouseenter', cancelHoverClose);
+      L.DomEvent.on(el, 'mouseleave', function(){
+        scheduleHoverClose(function(){ map.closePopup(e.popup); });
+      });
+    });
     // Group communities by shared location; one marker per group, RES left / ENL right.
     var groups = {};
     communities.forEach(function(community){
@@ -1312,6 +1384,14 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
       var marker = L.marker([first.lat, first.lng], { icon: icon, title: label }).addTo(map);
       // A function is re-evaluated on every open and update, so the popup follows the current language.
       marker.bindPopup(function(){ return popupNode(members); });
+      // Pointer devices: hovering a marker opens its popup (no click needed); leaving closes it.
+      // Touch devices keep Leaflet's default tap-to-open behaviour.
+      if(hoverCapable){
+        marker.on('mouseover', function(){ cancelHoverClose(); marker.openPopup(); });
+        marker.on('mouseout', function(){
+          scheduleHoverClose(function(){ marker.closePopup(); });
+        });
+      }
       return marker;
     });
     map.invalidateSize();
