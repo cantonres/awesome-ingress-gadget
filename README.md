@@ -10,8 +10,10 @@ A curated collection of gadgets, tools, and resources for the Ingress community.
 
 - [Resources & Tutorials](#resources--tutorials)
 - [Intel](#intel)
+- [Portal](#portal)
 - [Multi-field](#multi-field)
 - [Personal Data](#personal-data)
+- [Avatar](#avatar)
 - [Calculators & Planning](#calculators--planning)
 - [Badges & Achievements](#badges--achievements)
 - [Mission Banners](#mission-banners)
@@ -23,11 +25,11 @@ A curated collection of gadgets, tools, and resources for the Ingress community.
 - [Bots & Automation](#bots--automation)
 - [Collections](#collections)
 - [Puzzles](#puzzles)
-- [Archives](#archives)
 - [Anime & Comics](#anime--comics)
 - [Podcasts](#podcasts)
 - [Hobbies & Social](#hobbies--social)
 - [Other](#other)
+- [Archives](#archives)
 - [Contributors](#contributors)
 
 ---
@@ -169,6 +171,19 @@ A bookmarklet that renders loaded Intel Map or IITC portals, links and fields on
 **Links:** [Website](https://reirei0000.github.io/intel-globe/)
 
 
+## Portal
+
+_1 project_
+
+### [Ingress Intel](https://ingress-intel.com/)
+
+An unofficial archive of Ingress portals and the agents who held them — search a portal by name, browse by country, or look up an agent (about 4.9 million portals, 834k agents and 191 countries).
+
+**Tags:** `portal` · `archive` · `search` · `database`
+
+**Links:** [Website](https://ingress-intel.com/)
+
+
 ## Multi-field
 
 _5 projects_
@@ -278,6 +293,28 @@ A 100% offline Ingress agent profile customizer supporting Ingress Prime and Sca
 **Tags:** `profile` · `stats` · `customizer` · `offline`
 
 **Links:** [Website](https://profile.niantic.club/)
+
+
+## Avatar
+
+_2 projects_
+
+### [Ingress Avatar Creator](https://kofirs2634.github.io/ingress-avatar-creator/)
+
+Create Ingress agent avatars at the game's 128×128 size — choose from 9 background patterns, 35 foreground figures and 16 colours, plus a [REDACTED] style with level border and faction.
+
+**Tags:** `avatar` · `generator` · `profile`
+
+**Links:** [Website](https://kofirs2634.github.io/ingress-avatar-creator/) · [GitHub](https://github.com/Kofirs2634/ingress-avatar-creator)
+
+
+### [Ingress Avatar Tester](https://pc-3d.com/JavascriptDev/ingressCanvas.html)
+
+An avatar tester that lets you click icons and colours to experiment with Ingress avatar combinations; the resulting URL saves your choices so you can share a custom avatar link.
+
+**Tags:** `avatar` · `tester` · `canvas`
+
+**Links:** [Website](https://pc-3d.com/JavascriptDev/ingressCanvas.html)
 
 
 ## Calculators & Planning
@@ -526,7 +563,7 @@ Global Resonator's coverage of Ingress First Saturday (FS) events.
 
 ## Glyphs
 
-_5 projects_
+_6 projects_
 
 ### [Ingress Glyph Tools](https://gm9.github.io/ingress-glyph-tools/)
 
@@ -575,9 +612,18 @@ A Wordle-like Ingress glyph game where you guess the glyph sequence in a few att
 **Links:** [Website](https://reirei0000.github.io/glyple/) · [Play](https://reirei0000.github.io/glyple/public/)
 
 
+### [Glyph Predict PWA](https://szres.github.io/glyph-predict-pwa/)
+
+An offline PWA that predicts Ingress glyph sequences in Normal and Overclock modes — draw or select glyphs in order to narrow the candidates.
+
+**Tags:** `glyph` · `predict` · `pwa` · `offline`
+
+**Links:** [Website](https://szres.github.io/glyph-predict-pwa/) · [Project page](https://tecnico.cc/en/project/glyph-predict-pwa/) · [GitHub](https://github.com/szres/glyph-predict-pwa)
+
+
 ## Bots & Automation
 
-_5 projects_
+_6 projects_
 
 ### [XM Gatekeeper](https://github.com/g0ddag/xm-gatekeeper)
 
@@ -627,9 +673,18 @@ A Telegram bot that reminds Ingress players to hack daily, helping them keep the
 
 <sub>commit 2024-12-30</sub>
 
+### [Ingress Almanac](https://tecnico.cc/en/project/ingress-laohuangli/)
+
+A Telegram bot that shares Ingress almanac entries tied to recurring in-game events — type @ingress_laohuangli_bot in a chat. Self-hostable, with optional AI generation.
+
+**Tags:** `telegram` · `bot` · `almanac`
+
+**Links:** [Website](https://tecnico.cc/en/project/ingress-laohuangli/) · [GitHub](https://github.com/szres/ingress-laohuangli) · [Telegram](https://t.me/ingress_laohuangli_bot)
+
+
 ## Collections
 
-_3 projects_
+_4 projects_
 
 ### [Canton Cards](https://cantonres.com/canton-ingress-cards/) *(maintained by [cantonres](https://github.com/cantonres))*
 
@@ -659,6 +714,15 @@ Resistance Wuhan’s archive of Ingress BioCard template PSDs (2018–2019) and 
 **Links:** [Website](https://whres.net/page/bio%E5%8D%A1%E6%A8%A1%E6%9D%BF%E5%AD%98%E6%A1%A3)
 
 
+### [3D Ingress Biocard](https://tecnico.cc/en/project/ingress-biocard-3d/)
+
+Generate a two-colour 3D-printable Ingress biocard (63 × 88 mm) with a custom name, location and faction — edit ingress_biocard.scad in OpenSCAD or MakerWorld's parametric editor.
+
+**Tags:** `3d-printing` · `biocard` · `openscad`
+
+**Links:** [Website](https://tecnico.cc/en/project/ingress-biocard-3d/) · [GitHub](https://github.com/Nigh/ingress-biocard-3D)
+
+
 ## Puzzles
 
 _1 project_
@@ -672,28 +736,6 @@ A skill and reference for decoding Ingress glyph and puzzle challenges, with a b
 **Links:** [GitHub](https://github.com/ReiiNoki/ingress-decode-skill)
 
 <sub>commit 2026-07-15</sub>
-
-## Archives
-
-_2 projects_
-
-### [Ingress AMA Archive](https://ingressama.com/)
-
-An archive of 41 Ingress AMAs with 2,910 questions, searchable by event.
-
-**Tags:** `archive` · `ama` · `qa` · `history`
-
-**Links:** [Website](https://ingressama.com/)
-
-
-### [Mission Day China Archive](https://17173mdc.archive.othing.xyz/)
-
-An archived collection of Ingress Mission Day events in China, preserving event pages and mission data.
-
-**Tags:** `archive` · `mission-day` · `china` · `history`
-
-**Links:** [Website](https://17173mdc.archive.othing.xyz/)
-
 
 ## Anime & Comics
 
@@ -765,6 +807,28 @@ The original Niantic Project investigation site — an archive of in-universe in
 **Links:** [Website](http://www.nianticproject.com/)
 
 
+## Archives
+
+_2 projects_
+
+### [Ingress AMA Archive](https://ingressama.com/)
+
+An archive of 41 Ingress AMAs with 2,910 questions, searchable by event.
+
+**Tags:** `archive` · `ama` · `qa` · `history`
+
+**Links:** [Website](https://ingressama.com/)
+
+
+### [Mission Day China Archive](https://17173mdc.archive.othing.xyz/)
+
+An archived collection of Ingress Mission Day events in China, preserving event pages and mission data.
+
+**Tags:** `archive` · `mission-day` · `china` · `history`
+
+**Links:** [Website](https://17173mdc.archive.othing.xyz/)
+
+
 ## Contributors
 
 Thanks to everyone who helped improve this list. PR authors are shown with their GitHub avatar; others contributed entries or assets by contacting the maintainer.
@@ -782,6 +846,32 @@ Thanks to everyone who helped improve this list. PR authors are shown with their
 - <img src="https://github.com/XClear0.png?size=48" width="32" height="32" alt="@XClear0"> [@XClear0](https://github.com/XClear0)
 
 ## Changelog
+
+## [2026-12-24]
+
+### Added
+
+- **Vancouver Ingress Resistance** was added to the Regional Communities map — the first community represented by its Facebook page.
+- **Twenty-two more Regional Communities** were added from social media pages (Facebook and Instagram): Finland, Sri Lanka, Taiwan, Korea, Luxembourg, New Zealand, Philippines, India, Maldives, Northern Argentina, New Mexico, Connecticut, Utah, Westchester County, Norfolk, Greater Poland, Kaohsiung, Rome, Stockholm, Warsaw, Sydney and Cheung Sha Wan.
+- **Eleven more Regional Communities** were added from Instagram, X (Twitter), Bluesky and Facebook: Yogyakarta, Czech Republic, Los Angeles, Enlightened India, New York City, Spain, Kanagawa, Belgium, Kansai, EnlightenedCN and Macau — Enlightened India shares the India marker with Resistance India (Resistance left, Enlightened right).
+- **Three more Regional Communities** were added: Sydney Resistance (sydres.org, paired with Enlightened Sydney on the Sydney marker), Enlightened New Zealand (paired with The Resistance NZ) and Enlightened Kaohsiung (paired with Kaohsiung Resistance).
+- **Seventeen more Regional Communities** were added: ENL Northern Ireland, Enlightened Vancouver, Quebec Resistance, Puget Sound Resistance, Bay Area Resistance, SATX Resistance, ResistanceUK, Ingress #Résistance France, Ingress Resistance YAMAGATA, Ingress Resistance Silesia, Ingress Resistance Kraków, Ingress Resistance Norway, Ingress Enlightened Norway, Ingress Enlightened Echigo, Ingress Enlightened Dresden, Ingress Bergen Enlightened and Blue Voodoo New Orleans Ingress Resistance — Enlightened Vancouver pairs with Vancouver Resistance, ResistanceUK pairs with Enlightened UK, and Norway's two communities share the Norway marker.
+- **Five more Regional Communities** were added: Ingress Townsville, Ingress El Salvador, Ingress Resistencia Mexicana, Clockwork Resistance and Ingress Enlightened Finland — Enlightened Finland pairs with Resistance Finland on the Finland marker.
+- **ATX Resistance** was added to the Regional Communities map, for Austin, Texas.
+- **New Avatar category**: Ingress Avatar Creator and Ingress Avatar Tester were added to a new *Avatar* category.
+- **Three more projects**: Ingress Almanac (a Telegram bot, in Bots & Automation), Glyph Predict PWA (Glyphs) and 3D Ingress Biocard (Collections) were added.
+- **New Portal category**: Ingress Intel, an unofficial archive of Ingress portals and the agents who held them, joins the new *Portal* category.
+
+### Changed
+
+- **Wuhan Resistance** now uses the higher-resolution circular emblem from its official GitHub organization avatar instead of the small favicon.
+- **Enlightened UK** now uses the higher-resolution Facebook page avatar instead of the small blog icon.
+- **Ingress Resistance New Mexico** now links to nmresist.com and uses a new emblem.
+- **Country-, province- and state-level communities** are now placed at the geographic centroid of their region instead of its capital, avoiding overlap with city-level communities.
+- **Community marker popups now open on hover** instead of on click and close when the pointer leaves the marker and popup.
+- **Category order**: Other is now second-last and Archives last; Portal sits after Intel. The Portal category also gained its ⛩️ emoji.
+- **Map view table of contents**: clicking a category now switches back to the projects list and scrolls to that section.
+- **Assets notice**: fixed the broken Per-asset sources table and added a map credits section for OpenStreetMap and Leaflet.
 
 ## [2026-12-23]
 

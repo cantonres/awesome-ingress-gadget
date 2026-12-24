@@ -10,8 +10,10 @@
 
 - [资料与教程](#资料与教程)
 - [Intel](#intel)
+- [Portal](#portal)
 - [多重](#多重)
 - [个人数据](#个人数据)
+- [Avatar](#avatar)
 - [计算与规划](#计算与规划)
 - [徽章与成就](#徽章与成就)
 - [拼图任务](#拼图任务)
@@ -23,11 +25,11 @@
 - [机器人与自动化](#机器人与自动化)
 - [藏品](#藏品)
 - [解谜](#解谜)
-- [存档](#存档)
 - [动画与漫画](#动画与漫画)
 - [播客](#播客)
 - [爱好与社交](#爱好与社交)
 - [其它](#其它)
+- [存档](#存档)
 - [贡献者](#贡献者)
 
 ---
@@ -169,6 +171,19 @@ IITC（Ingress Intel Total Conversion）的第三方安卓应用，在移动设�
 **链接:** [网站](https://reirei0000.github.io/intel-globe/)
 
 
+## Portal
+
+_1 个项目_
+
+### [Ingress Intel](https://ingress-intel.com/)
+
+非官方的 Ingress 能量塔及持有者档案——可按名称搜索能量塔、按国家浏览或查询特工（收录约 490 万个能量塔、83 万名特工、191 个国家）。
+
+**标签:** `portal` · `archive` · `search` · `database`
+
+**链接:** [网站](https://ingress-intel.com/)
+
+
 ## 多重
 
 _5 个项目_
@@ -278,6 +293,28 @@ Ingress 六边形技能图生成器——粘贴特工资料或自定义轴，导
 **标签:** `profile` · `stats` · `customizer` · `offline`
 
 **链接:** [网站](https://profile.niantic.club/)
+
+
+## Avatar
+
+_2 个项目_
+
+### [Ingress Avatar Creator](https://kofirs2634.github.io/ingress-avatar-creator/)
+
+按游戏内 128×128 规格制作 Ingress 特工头像——可选 9 种背景图案、35 种前景图案与 16 种颜色，还支持带等级边框与阵营的 [REDACTED] 风格。
+
+**标签:** `avatar` · `generator` · `profile`
+
+**链接:** [网站](https://kofirs2634.github.io/ingress-avatar-creator/) · [GitHub](https://github.com/Kofirs2634/ingress-avatar-creator)
+
+
+### [Ingress Avatar Tester](https://pc-3d.com/JavascriptDev/ingressCanvas.html)
+
+点击图标与颜色即可试验 Ingress 头像组合的测试器；生成的 URL 会保存你的选择，可作为分享自定义头像的链接。
+
+**标签:** `avatar` · `tester` · `canvas`
+
+**链接:** [网站](https://pc-3d.com/JavascriptDev/ingressCanvas.html)
 
 
 ## 计算与规划
@@ -526,7 +563,7 @@ Global Resonator 的 Ingress First Saturday（FS）活动资讯站。
 
 ## 画图
 
-_5 个项目_
+_6 个项目_
 
 ### [Ingress Glyph Tools](https://gm9.github.io/ingress-glyph-tools/)
 
@@ -575,9 +612,18 @@ iOS 工具，在每次入侵后读取物品面板、统计获得的物资并保�
 **链接:** [网站](https://reirei0000.github.io/glyple/) · [开始游戏](https://reirei0000.github.io/glyple/public/)
 
 
+### [Glyph Predict PWA](https://szres.github.io/glyph-predict-pwa/)
+
+离线可用的 Ingress 画图序列预测 PWA，支持普通与 Overclock 模式——按顺序画出或选择已知符号即可缩小候选范围。
+
+**标签:** `glyph` · `predict` · `pwa` · `offline`
+
+**链接:** [网站](https://szres.github.io/glyph-predict-pwa/) · [介绍页](https://tecnico.cc/en/project/glyph-predict-pwa/) · [GitHub](https://github.com/szres/glyph-predict-pwa)
+
+
 ## 机器人与自动化
 
-_5 个项目_
+_6 个项目_
 
 ### [XM Gatekeeper](https://github.com/g0ddag/xm-gatekeeper)
 
@@ -627,9 +673,18 @@ Telegram 机器人，每天提醒 Ingress 玩家入侵（hack），帮助保持 
 
 <sub>最新提交 2024-12-30</sub>
 
+### [Ingress Almanac](https://tecnico.cc/en/project/ingress-laohuangli/)
+
+在 Telegram 中分享与 Ingress 周期活动挂钩的「老黄历」条目——在聊天里输入 @ingress_laohuangli_bot 即可；支持自部署与可选 AI 生成。
+
+**标签:** `telegram` · `bot` · `almanac`
+
+**链接:** [网站](https://tecnico.cc/en/project/ingress-laohuangli/) · [GitHub](https://github.com/szres/ingress-laohuangli) · [Telegram](https://t.me/ingress_laohuangli_bot)
+
+
 ## 藏品
 
-_3 个项目_
+_4 个项目_
 
 ### [Canton Cards](https://cantonres.com/canton-ingress-cards/) *(维护者 [cantonres](https://github.com/cantonres))*
 
@@ -659,6 +714,15 @@ Ingress 实体周边与收藏卡数据库。
 **链接:** [网站](https://whres.net/page/bio%E5%8D%A1%E6%A8%A1%E6%9D%BF%E5%AD%98%E6%A1%A3)
 
 
+### [3D Ingress Biocard](https://tecnico.cc/en/project/ingress-biocard-3d/)
+
+生成可双色 3D 打印的 Ingress 名片（63 × 88 mm），可自定义姓名、地点与阵营——用 OpenSCAD 或 MakerWorld 参数化编辑器打开 ingress_biocard.scad。
+
+**标签:** `3d-printing` · `biocard` · `openscad`
+
+**链接:** [网站](https://tecnico.cc/en/project/ingress-biocard-3d/) · [GitHub](https://github.com/Nigh/ingress-biocard-3D)
+
+
 ## 解谜
 
 _1 个项目_
@@ -672,28 +736,6 @@ _1 个项目_
 **链接:** [GitHub](https://github.com/ReiiNoki/ingress-decode-skill)
 
 <sub>最新提交 2026-07-15</sub>
-
-## 存档
-
-_2 个项目_
-
-### [Ingress AMA Archive](https://ingressama.com/)
-
-Ingress AMA 问答存档，收录 41 场活动、2910 个问题，可按活动检索。
-
-**标签:** `archive` · `ama` · `qa` · `history`
-
-**链接:** [网站](https://ingressama.com/)
-
-
-### [Mission Day China Archive](https://17173mdc.archive.othing.xyz/)
-
-中国地区 Ingress 任务日活动的存档，保留活动页面与任务数据。
-
-**标签:** `archive` · `mission-day` · `china` · `history`
-
-**链接:** [网站](https://17173mdc.archive.othing.xyz/)
-
 
 ## 动画与漫画
 
@@ -765,6 +807,28 @@ _2 个项目_
 **链接:** [网站](http://www.nianticproject.com/)
 
 
+## 存档
+
+_2 个项目_
+
+### [Ingress AMA Archive](https://ingressama.com/)
+
+Ingress AMA 问答存档，收录 41 场活动、2910 个问题，可按活动检索。
+
+**标签:** `archive` · `ama` · `qa` · `history`
+
+**链接:** [网站](https://ingressama.com/)
+
+
+### [Mission Day China Archive](https://17173mdc.archive.othing.xyz/)
+
+中国地区 Ingress 任务日活动的存档，保留活动页面与任务数据。
+
+**标签:** `archive` · `mission-day` · `china` · `history`
+
+**链接:** [网站](https://17173mdc.archive.othing.xyz/)
+
+
 ## 贡献者
 
 感谢所有帮助改进这份清单的人。提交 PR 的贡献者展示其 GitHub 头像；其他通过联系维护者贡献条目或图标的朋友也列在下方。
@@ -782,6 +846,32 @@ _2 个项目_
 - <img src="https://github.com/XClear0.png?size=48" width="32" height="32" alt="@XClear0"> [@XClear0](https://github.com/XClear0)
 
 ## 更新日志
+
+## [2026-12-24]
+
+### 新增
+
+- **温哥华抵抗军（Vancouver Ingress Resistance）** 加入地区社群地图，是首个以 Facebook 主页作为入口的社群。
+- **自社交平台（Facebook / Instagram）新增 22 个地区社群**：芬兰、斯里兰卡、中国台湾、韩国、卢森堡、新西兰、菲律宾、印度、马尔代夫、阿根廷北部、新墨西哥、康涅狄格、犹他、威彻斯特县、诺福克、大波兰、高雄、罗马、斯德哥尔摩、华沙、悉尼与长沙湾。
+- **自 Instagram、X（Twitter）、Bluesky 与 Facebook 新增 11 个地区社群**：日惹、捷克、洛杉矶、印度启蒙军、纽约市、西班牙、神奈川、比利时、关西、中国启蒙军（EnlightenedCN）与澳门——印度启蒙军与印度抵抗军共用印度标记（抵抗军在左、启蒙军在右）。
+- **新增 3 个地区社群**：悉尼抵抗军（sydres.org，与悉尼启蒙军共用悉尼标记）、新西兰启蒙军（与新西兰抵抗军共用标记）与高雄启蒙军（与高雄抵抗军共用标记）。
+- **新增 17 个地区社群**：北爱尔兰启蒙军、温哥华启蒙军、魁北克抵抗军、普吉特海湾抵抗军、旧金山湾区抵抗军、圣安东尼奥抵抗军、英国抵抗军、法国抵抗军、山形抵抗军、西里西亚抵抗军、克拉科夫抵抗军、挪威抵抗军、挪威启蒙军、越后启蒙军、德累斯顿启蒙军、卑尔根启蒙军与新奥尔良抵抗军（Blue Voodoo）——温哥华启蒙军与温哥华抵抗军、英国抵抗军与英国启蒙军、挪威抵抗军与挪威启蒙军分别组对。
+- **新增 5 个地区社群**：汤斯维尔 Ingress 社群、萨尔瓦多 Ingress 社群、墨西哥抵抗军、发条抵抗军（Clockwork Resistance）与芬兰启蒙军——芬兰启蒙军与芬兰抵抗军共用芬兰标记。
+- **奥斯汀抵抗军（ATX Resistance）** 加入地区社群地图（美国德克萨斯州奥斯汀）。
+- **新增 Avatar 分类**：Ingress Avatar Creator 与 Ingress Avatar Tester 加入新的 *Avatar* 分类。
+- **新增 3 个项目**：Ingress Almanac（Telegram 机器人，机器人与自动化）、Glyph Predict PWA（画图）、3D Ingress Biocard（藏品）。
+- **新增 Portal 分类**：Ingress Intel（非官方的 Ingress 能量塔与特工档案）加入新的 *Portal* 分类。
+
+### 变更
+
+- **武汉抵抗军** 改用其官方 GitHub 组织头像的高清圆形徽章，替换原先较小的 favicon。
+- **英国启蒙军** 改用 Facebook 主页的高清头像，替换原先较小的博客图标。
+- **新墨西哥抵抗军** 网站链接改为 nmresist.com，并换用新徽标。
+- **国家、省、州级社群** 的标记改放在所在地区的地理形心，不再置于首都／省会／州府，避免与市级社群重叠。
+- **社群标记的弹窗改为鼠标悬停即打开**，不再需要点击；指针离开标记与弹窗后自动关闭。
+- **分类顺序**：Other 移到倒数第二、Archives 倒数第一，Portal 挨着 Intel；Portal 分类补上了 ⛩️ emoji。
+- **地图页目录**：点击任意分类会切回项目列表并滚动到该分类。
+- **资产声明**：修复「逐项来源」表格的 Markdown 断行（表格现可正常渲染），并新增 OpenStreetMap 与 Leaflet 的地图致谢。
 
 ## [2026-12-23]
 

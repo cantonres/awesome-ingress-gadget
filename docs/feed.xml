@@ -7,438 +7,538 @@
     <language>zh-CN</language>
     <atom:link href="https://cantonres.com/awesome-ingress-gadget/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>埼玉启蒙军（ENL埼玉） — 地区社群</title>
-      <link>https://sites.google.com/view/joinenlsaitama/home</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-saitama-enlightened</guid>
-      <pubDate>Wed, 23 Dec 2026 13:13:14 GMT</pubDate>
-      <category>地区社群</category>
-      <description>日本埼玉的 Ingress 启蒙军社群。</description>
-    </item>
-    <item>
-      <title>千叶启蒙军 — 地区社群</title>
-      <link>https://sites.google.com/site/enlchibasite/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-chiba-enlightened</guid>
-      <pubDate>Wed, 23 Dec 2026 13:13:14 GMT</pubDate>
-      <category>地区社群</category>
-      <description>日本千叶的 Ingress 启蒙军社群。</description>
-    </item>
-    <item>
-      <title>香川启蒙军 — 地区社群</title>
-      <link>https://sites.google.com/view/enl-kagawa</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-kagawa-enlightened</guid>
-      <pubDate>Wed, 23 Dec 2026 13:13:14 GMT</pubDate>
-      <category>地区社群</category>
-      <description>日本香川的 Ingress 启蒙军社群。</description>
-    </item>
-    <item>
-      <title>韩国启蒙军 — 地区社群</title>
-      <link>https://enl.kr/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-korea-enlightened</guid>
-      <pubDate>Wed, 23 Dec 2026 13:13:14 GMT</pubDate>
-      <category>地区社群</category>
-      <description>韩国的 Ingress 启蒙军社群。</description>
-    </item>
-    <item>
-      <title>马来西亚启蒙军（ENL.MY） — 地区社群</title>
-      <link>https://enl.my/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-malaysia-enlightened</guid>
-      <pubDate>Wed, 23 Dec 2026 13:13:14 GMT</pubDate>
-      <category>地区社群</category>
-      <description>马来西亚的 Ingress 启蒙军社群。</description>
-    </item>
-    <item>
-      <title>长野启蒙军 — 地区社群</title>
-      <link>https://www.enl-nagano.com/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-nagano-enlightened</guid>
-      <pubDate>Wed, 23 Dec 2026 13:13:14 GMT</pubDate>
-      <category>地区社群</category>
-      <description>日本长野的 Ingress 启蒙军社群。</description>
-    </item>
-    <item>
-      <title>菲律宾启蒙军（ENLPH） — 地区社群</title>
-      <link>https://enl.ph/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-philippines-enlightened</guid>
-      <pubDate>Wed, 23 Dec 2026 13:13:14 GMT</pubDate>
-      <category>地区社群</category>
-      <description>菲律宾的 Ingress 启蒙军官方社群，2012 年成立。</description>
-    </item>
-    <item>
-      <title>巴黎抵抗军 — 地区社群</title>
-      <link>https://res.paris/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-paris-resistance</guid>
-      <pubDate>Wed, 23 Dec 2026 13:13:14 GMT</pubDate>
-      <category>地区社群</category>
-      <description>巴黎及法兰西岛地区的 Ingress 抵抗军社群。</description>
-    </item>
-    <item>
-      <title>印度尼西亚抵抗军 — 地区社群</title>
-      <link>https://www.resistance.id/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-indonesia-resistance</guid>
-      <pubDate>Wed, 23 Dec 2026 13:13:14 GMT</pubDate>
-      <category>地区社群</category>
-      <description>印度尼西亚地区的 Ingress 抵抗军社群。</description>
-    </item>
-    <item>
-      <title>苏格兰抵抗军 — 地区社群</title>
-      <link>https://resistancescotland.com/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-scotland-resistance</guid>
-      <pubDate>Wed, 23 Dec 2026 13:13:14 GMT</pubDate>
-      <category>地区社群</category>
-      <description>苏格兰地区的 Ingress 抵抗军社群。</description>
-    </item>
-    <item>
-      <title>三重启蒙军 — 地区社群</title>
-      <link>https://sites.google.com/view/mienl/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-mie-enlightened</guid>
-      <pubDate>Wed, 23 Dec 2026 13:13:14 GMT</pubDate>
-      <category>地区社群</category>
-      <description>日本三重的 Ingress 启蒙军社群。</description>
-    </item>
-    <item>
-      <title>橙县抵抗军 — 地区社群</title>
-      <link>http://ocresistance.com/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-oc-resistance</guid>
-      <pubDate>Wed, 23 Dec 2026 13:13:14 GMT</pubDate>
-      <category>地区社群</category>
-      <description>美国加州橙县的 Ingress 抵抗军社群。</description>
-    </item>
-    <item>
-      <title>瑞士抵抗军历史 — 地区社群</title>
-      <link>https://swiss-ingress.ch/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-swiss-ingress-history</guid>
-      <pubDate>Wed, 23 Dec 2026 13:13:14 GMT</pubDate>
-      <category>地区社群</category>
-      <description>瑞士抵抗军的历史时间线档案，收录行动、异常事件与其他活动记录。</description>
-    </item>
-    <item>
-      <title>西澳抵抗军 — 地区社群</title>
-      <link>https://www.waresist.com/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-wa-resistance</guid>
-      <pubDate>Wed, 23 Dec 2026 13:13:14 GMT</pubDate>
-      <category>地区社群</category>
-      <description>西澳大利亚州的 Ingress 抵抗军社群。</description>
-    </item>
-    <item>
-      <title>意大利 Augmented Society 社群 — 地区社群</title>
-      <link>https://augmentedsociety.it/en/ingress-2/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-italy-augmented-society</guid>
-      <pubDate>Wed, 23 Dec 2026 07:21:06 GMT</pubDate>
-      <category>地区社群</category>
-      <description>意大利 Ingress 社群站点，介绍游戏并引导新特工加入意大利启蒙军社群。</description>
-    </item>
-    <item>
-      <title>印度尼西亚启蒙军（ENL ID） — 地区社群</title>
-      <link>https://enl.web.id/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-indonesia-enlightened</guid>
-      <pubDate>Wed, 23 Dec 2026 07:21:06 GMT</pubDate>
-      <category>地区社群</category>
-      <description>印度尼西亚地区的 Ingress 启蒙军社群。</description>
-    </item>
-    <item>
-      <title>中国台湾启蒙军 — 地区社群</title>
-      <link>https://ingress-taiwan.blogspot.com/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-taiwan-enlightened</guid>
-      <pubDate>Wed, 23 Dec 2026 07:21:06 GMT</pubDate>
-      <category>地区社群</category>
-      <description>中国台湾地区 Ingress 启蒙军社群的资讯交流站。</description>
-    </item>
-    <item>
-      <title>英国启蒙军 — 地区社群</title>
-      <link>https://enlighteneduk.blog/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-uk-enlightened</guid>
-      <pubDate>Wed, 23 Dec 2026 07:21:06 GMT</pubDate>
-      <category>地区社群</category>
-      <description>分享英国各地 Ingress 资讯与启蒙军特工动态的博客。</description>
-    </item>
-    <item>
-      <title>宁波绿军 — 地区社群</title>
-      <link>https://nbenl.com/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-ningbo-enlightened</guid>
-      <pubDate>Wed, 23 Dec 2026 07:21:06 GMT</pubDate>
-      <category>地区社群</category>
-      <description>宁波地区的 Ingress 启蒙军社群，提供任务、工具与徽章指南。</description>
-    </item>
-    <item>
-      <title>新加坡抵抗军 — 地区社群</title>
-      <link>https://www.resistance.sg/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-singapore-resistance</guid>
-      <pubDate>Wed, 23 Dec 2026 07:21:06 GMT</pubDate>
-      <category>地区社群</category>
-      <description>新加坡地区的 Ingress 抵抗军社群，提供战报、游戏指南与访客信息。</description>
-    </item>
-    <item>
-      <title>乌克兰抵抗军 — 地区社群</title>
-      <link>http://resistance.com.ua/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-ukraine-resistance</guid>
-      <pubDate>Wed, 23 Dec 2026 07:21:06 GMT</pubDate>
-      <category>地区社群</category>
-      <description>乌克兰地区的 Ingress 抵抗军社群，发布社群动态、照片与活动信息。</description>
-    </item>
-    <item>
-      <title>武汉抵抗军（WHRES） — 地区社群</title>
-      <link>https://whres.net/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-wuhan-resistance</guid>
-      <pubDate>Wed, 23 Dec 2026 07:21:06 GMT</pubDate>
-      <category>地区社群</category>
-      <description>武汉地区的 Ingress 抵抗军社群，提供新手教程、工具与本地活动记录。</description>
-    </item>
-    <item>
-      <title>深绿社群（SZENL） — 地区社群</title>
-      <link>https://szenl.org/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-shenzhen-enlightened</guid>
-      <pubDate>Wed, 23 Dec 2026 01:38:27 GMT</pubDate>
-      <category>地区社群</category>
-      <description>深圳地区的 Ingress 启蒙军社群，又称「深绿」。</description>
-    </item>
-    <item>
-      <title>Argo Token Calculator — 计算与规划</title>
-      <link>https://m5l.nl/argus</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#argo-token-calculator</guid>
-      <pubDate>Mon, 21 Dec 2026 09:11:19 GMT</pubDate>
-      <category>项目</category>
-      <category>计算与规划</category>
-      <description>Ingress Argo 赛季奖章规划计算器——填入扫描器中的 Argo Token 总数，再加上仍预期获得或收到的代币，预估可达到的奖章等级。</description>
-    </item>
-    <item>
-      <title>Ingress Insights — 播客</title>
-      <link>https://open.spotify.com/show/63ky0JsOsVqLUgtO5Vi53C</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-insights</guid>
-      <pubDate>Mon, 21 Dec 2026 09:11:19 GMT</pubDate>
-      <category>项目</category>
-      <category>播客</category>
-      <description>由 Agent PkmnTrainerJ 主持的每周 Ingress 播客，涵盖 Ingress 新闻、更新、异常活动、Recon/OPR 与 AR 资讯，并访谈其他特工与 Ingress 官方人员。</description>
-    </item>
-    <item>
-      <title>Ingress Field Design — 多重</title>
-      <link>https://github.com/Konano/Ingress-Field-Design/releases</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-field-design</guid>
-      <pubDate>Wed, 16 Dec 2026 15:48:32 GMT</pubDate>
-      <category>项目</category>
-      <category>多重</category>
-      <description>桌面工具，从最多 1000 个书签传送门中搜索最高控制场（HCF）方案，输出可直接使用的 drawtools 与书签规划，包含最小、最大及随机布局。</description>
-    </item>
-    <item>
-      <title>AgentMetBot — 机器人与自动化</title>
-      <link>https://metbotdocs.pages.dev/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#agentmetbot</guid>
-      <pubDate>Wed, 16 Dec 2026 13:44:59 GMT</pubDate>
-      <category>项目</category>
-      <category>机器人与自动化</category>
-      <description>AgentMetBot 的使用文档。这是一个用于 Ingress 特工线下见面（面基）的 Telegram 机器人：在群组中用 /met 确认面基、积累积分与成就、查看排行榜。提供中、英、日三语文档。</description>
-    </item>
-    <item>
-      <title>BioCard 模板存档 — 藏品</title>
-      <link>https://whres.net/page/bio%E5%8D%A1%E6%A8%A1%E6%9D%BF%E5%AD%98%E6%A1%A3</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#biocard</guid>
-      <pubDate>Wed, 16 Dec 2026 13:44:59 GMT</pubDate>
+      <title>3D Ingress Biocard — 藏品</title>
+      <link>https://tecnico.cc/en/project/ingress-biocard-3d/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#3d-ingress-biocard</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
       <category>项目</category>
       <category>藏品</category>
-      <description>武汉抵抗军整理的 Ingress BioCard 模板存档（2018–2019 年 PSD 源文件及配套字体）。</description>
+      <description>生成可双色 3D 打印的 Ingress 名片（63 × 88 mm），可自定义姓名、地点与阵营——用 OpenSCAD 或 MakerWorld 参数化编辑器打开 ingress_biocard.scad。</description>
     </item>
     <item>
-      <title>Ingress GO — 动画与漫画</title>
-      <link>https://ingress-go.tumblr.com/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-go</guid>
-      <pubDate>Wed, 16 Dec 2026 13:44:59 GMT</pubDate>
-      <category>项目</category>
-      <category>动画与漫画</category>
-      <description>hybridjunkie 创作的 Ingress 玩家同人网络漫画——灵感来自真实故事，充满 XM、剧情与蓝军（smurf）的眼泪。</description>
+      <title>奥斯汀抵抗军 — 地区社群</title>
+      <link>https://atxresistance.com/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-atx-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>地区社群</category>
+      <description>美国德克萨斯州奥斯汀的 Ingress 抵抗军社群。</description>
     </item>
     <item>
-      <title>Ingress Maths — 计算与规划</title>
-      <link>https://whres.net/page/IngressMaths.html</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-maths</guid>
-      <pubDate>Wed, 16 Dec 2026 13:44:59 GMT</pubDate>
-      <category>项目</category>
-      <category>计算与规划</category>
-      <description>根据传送门上部署的 Resonator、Link Amp、Heat Sink 与 Multi-hack 计算连线距离、冷却时间与入侵次数的工具。</description>
+      <title>旧金山湾区抵抗军 — 地区社群</title>
+      <link>http://sfbay.resists.org/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-bay-area-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>地区社群</category>
+      <description>美国加州旧金山湾区的 Ingress 抵抗军社群。</description>
     </item>
     <item>
-      <title>Ingress Sojourner Reminder — 机器人与自动化</title>
-      <link>https://github.com/Konano/IngressSojournerReminder</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-sojourner-reminder</guid>
-      <pubDate>Wed, 16 Dec 2026 13:44:59 GMT</pubDate>
-      <category>项目</category>
-      <category>机器人与自动化</category>
-      <description>Telegram 机器人，每天提醒 Ingress 玩家入侵（hack），帮助保持 Sojourner 连续天数。</description>
+      <title>新奥尔良抵抗军（Blue Voodoo） — 地区社群</title>
+      <link>https://bluevoodoo.la/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-new-orleans-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>地区社群</category>
+      <description>美国路易斯安那州新奥尔良的 Ingress 抵抗军社群。</description>
     </item>
     <item>
-      <title>Ingress: the Animation — 动画与漫画</title>
-      <link>https://www.bilibili.com/video/BV1Yt411q76b/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-the-animation</guid>
-      <pubDate>Wed, 16 Dec 2026 13:44:59 GMT</pubDate>
-      <category>项目</category>
-      <category>动画与漫画</category>
-      <description>2018 年 Netflix 推出的 Ingress 动画版，B 站中字 1080P 视频。</description>
+      <title>发条抵抗军 — 地区社群</title>
+      <link>https://www.facebook.com/ClockworkResistance/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-clockwork-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>地区社群</category>
+      <description>来自西班牙、参加 Ingress 活动的抵抗军团队。</description>
     </item>
     <item>
-      <title>Mission Day Info — 活动：任务日</title>
-      <link>https://missionday.info/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#mission-day-info</guid>
-      <pubDate>Wed, 16 Dec 2026 13:44:59 GMT</pubDate>
-      <category>项目</category>
-      <category>活动：任务日</category>
-      <description>按季度整理的 Ingress Mission Day 时间表，列出即将举行与往期的任务日日期及举办城市。</description>
+      <title>康涅狄格抵抗军 — 地区社群</title>
+      <link>https://www.facebook.com/ctresist/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-connecticut-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>地区社群</category>
+      <description>美国康涅狄格州的 Ingress 抵抗军社群。</description>
     </item>
     <item>
-      <title>Niantic Project — 其它</title>
-      <link>http://www.nianticproject.com/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#niantic-project</guid>
-      <pubDate>Wed, 16 Dec 2026 13:44:59 GMT</pubDate>
-      <category>项目</category>
-      <category>其它</category>
-      <description>最初的 Niantic Project 调查档案站，收录 2012–2013 年的世界观调查记录（如 The Niantic Calamity、The Sphere of Weirdness 等）。</description>
+      <title>捷克抵抗军 — 地区社群</title>
+      <link>https://www.instagram.com/czechresistancecrnn/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-czech-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>地区社群</category>
+      <description>捷克共和国的 Ingress 抵抗军社群。</description>
     </item>
     <item>
-      <title>PortalMapBot — 机器人与自动化</title>
-      <link>https://011842.xyz</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#portalmapbot</guid>
-      <pubDate>Wed, 16 Dec 2026 13:44:59 GMT</pubDate>
-      <category>项目</category>
-      <category>机器人与自动化</category>
-      <description>用于查询 Ingress 传送门的 Telegram 机器人——支持按名称、Intel 链接、坐标或 GUID 行内搜索，并可在群聊中自动解析 Intel 链接；附带 PortalFinder 用户脚本。</description>
+      <title>北爱尔兰启蒙军 — 地区社群</title>
+      <link>https://www.enlni.com/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-northern-ireland-enlightened</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>地区社群</category>
+      <description>英国北爱尔兰地区的 Ingress 启蒙军社群。</description>
     </item>
     <item>
-      <title>Rules of Beergress — 爱好与社交</title>
-      <link>https://pastebin.com/raw/19BEEeU3</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#rules-of-beergress</guid>
-      <pubDate>Wed, 16 Dec 2026 13:44:59 GMT</pubDate>
-      <category>项目</category>
-      <category>爱好与社交</category>
-      <description>Beergress Telegram 频道的群规：不许聊天，只发啤酒照片——违反者要请所有在现实中见到你的人喝啤酒。另附 Wall of Shame 与频道轶事。</description>
+      <title>温哥华启蒙军 — 地区社群</title>
+      <link>https://envan.org/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-vancouver-enlightened</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>地区社群</category>
+      <description>加拿大温哥华地区的 Ingress 启蒙军社群。</description>
     </item>
     <item>
-      <title>VRBB L8 Maximizer — 计算与规划</title>
-      <link>https://xelminoe.github.io/VRBB-L8-Maximizer/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#vrbb-l8-maximizer</guid>
-      <pubDate>Wed, 16 Dec 2026 13:44:59 GMT</pubDate>
-      <category>项目</category>
-      <category>计算与规划</category>
-      <description>辅助规划在极稀有战斗信标（VRBB）机制下把 L8 谐振器铺满的工具——例如帮助同阵营三名特工在 15 分钟内建起 L8 传送门。</description>
+      <title>中国启蒙军（EnlightenedCN） — 地区社群</title>
+      <link>https://bsky.app/profile/enlightenedcn.bsky.social</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-enlightened-china</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>地区社群</category>
+      <description>中国的 Ingress 启蒙军社群。</description>
     </item>
     <item>
-      <title>中国奇异物质研究所 — 其它</title>
-      <link>https://nia.ac.cn/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#</guid>
-      <pubDate>Wed, 16 Dec 2026 13:44:59 GMT</pubDate>
-      <category>项目</category>
-      <category>其它</category>
-      <description>《奈安提克计划》世界观下的「中国奇异物质研究所」网站，发布虚构的科研动态、项目进展与会议通知，由电子科技大学 Ingress 社群维护。</description>
-    </item>
-    <item>
-      <title>Ingress Wiki (docs) — 资料与教程</title>
-      <link>https://ingress.wiki/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-wiki-docs</guid>
-      <pubDate>Tue, 15 Dec 2026 12:50:30 GMT</pubDate>
-      <category>项目</category>
-      <category>资料与教程</category>
-      <description>基于 Starlight 构建的开放社区 Ingress 文档站，提供入门指南，源码在公开 GitHub 仓库。</description>
-    </item>
-    <item>
-      <title>Ingress Wiki (wiki.gg) — 资料与教程</title>
-      <link>https://ingress.wiki.gg/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-wiki-wiki-gg</guid>
-      <pubDate>Tue, 15 Dec 2026 12:50:30 GMT</pubDate>
-      <category>项目</category>
-      <category>资料与教程</category>
-      <description>wiki.gg 上的社区 Ingress 百科，331 篇条目涵盖游戏机制、传送门、人物与背景故事，人人可编辑。</description>
-    </item>
-    <item>
-      <title>Zaso Items — 资料与教程</title>
-      <link>https://www.giacintogarcea.com/ingress/items/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#zaso-items</guid>
-      <pubDate>Tue, 15 Dec 2026 12:50:30 GMT</pubDate>
-      <category>项目</category>
-      <category>资料与教程</category>
-      <description>Zaso 的 Ingress 创作合集：任务拼图裁切工具、贴纸与壁纸图形，以及大量 IITC 插件。</description>
-    </item>
-    <item>
-      <title>Glyple — 画图</title>
-      <link>https://reirei0000.github.io/glyple/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#glyple</guid>
-      <pubDate>Tue, 15 Dec 2026 02:02:45 GMT</pubDate>
+      <title>Glyph Predict PWA — 画图</title>
+      <link>https://szres.github.io/glyph-predict-pwa/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#glyph-predict-pwa</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
       <category>项目</category>
       <category>画图</category>
-      <description>类似 Wordle 的 Ingress 图纹猜谜游戏，在有限次数内猜出图纹序列。</description>
+      <description>离线可用的 Ingress 画图序列预测 PWA，支持普通与 Overclock 模式——按顺序画出或选择已知符号即可缩小候选范围。</description>
     </item>
     <item>
-      <title>Ingress Intel Globe — Intel</title>
-      <link>https://reirei0000.github.io/intel-globe/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-intel-globe</guid>
-      <pubDate>Tue, 15 Dec 2026 02:02:45 GMT</pubDate>
-      <category>项目</category>
-      <category>Intel</category>
-      <description>书签工具，将 Intel 地图或 IITC 已加载的传送门、连线与控制场以大圆航线渲染到 3D Mapbox 地球仪上。</description>
-    </item>
-    <item>
-      <title>Ingress MU Calculator — 多重</title>
-      <link>https://mu.investigatexm.com/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-mu-calculator</guid>
-      <pubDate>Tue, 15 Dec 2026 02:02:45 GMT</pubDate>
-      <category>项目</category>
-      <category>多重</category>
-      <description>根据三个传送门坐标计算控制场 Mind Units 的计算器，并提供相同算法的公开 API。</description>
-    </item>
-    <item>
-      <title>Ingress MU Heatmap — 多重</title>
-      <link>https://reirei0000.github.io/ingress-mu-heatmap/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-mu-heatmap</guid>
-      <pubDate>Tue, 15 Dec 2026 02:02:45 GMT</pubDate>
-      <category>项目</category>
-      <category>多重</category>
-      <description>基于人口数据的全球 S2 单元 MU 密度交互热力图，附控制场单元计算器用于估算场地价值。</description>
-    </item>
-    <item>
-      <title>Ingress Agent Profile Studio — 个人数据</title>
-      <link>https://profile.niantic.club/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-agent-profile-studio</guid>
-      <pubDate>Tue, 15 Dec 2026 00:34:37 GMT</pubDate>
-      <category>项目</category>
-      <category>个人数据</category>
-      <description>完全离线的 Ingress 特工档案定制器，支持 Ingress Prime 与 Scanner REDACTED，可编辑勋章、任务、3D 头像及全部 13 类数据。</description>
-    </item>
-    <item>
-      <title>香港启蒙军 — 地区社群</title>
-      <link>https://enlhk.com/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-hong-kong-enlightened</guid>
-      <pubDate>Mon, 14 Dec 2026 07:31:29 GMT</pubDate>
+      <title>法国抵抗军 — 地区社群</title>
+      <link>https://resfr.eu/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-france-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
       <category>地区社群</category>
-      <description>中国香港地区的 Ingress 启蒙军社群。</description>
+      <description>法国的 Ingress 抵抗军社群。</description>
     </item>
     <item>
-      <title>香港抵抗军 — 地区社群</title>
-      <link>https://hkresistance.com/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-hong-kong-resistance</guid>
-      <pubDate>Mon, 14 Dec 2026 07:31:29 GMT</pubDate>
-      <category>地区社群</category>
-      <description>中国香港地区的 Ingress 抵抗军社群。</description>
-    </item>
-    <item>
-      <title>Shanghai Mission Day 2026 Guide — 活动：任务日</title>
-      <link>https://shanghai-md2026-guide.app.workbuddy.host/?sharecode=MEBXKP6X2B</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#shanghai-mission-day-2026-guide</guid>
-      <pubDate>Sun, 13 Dec 2026 02:06:36 GMT</pubDate>
-      <category>项目</category>
-      <category>活动：任务日</category>
-      <description>上海 Mission Day 2026 路线指引：从交通大学到静安寺沿名人故居的六项任务，含交互地图、交通提示与夜刷路线。</description>
-    </item>
-    <item>
-      <title>Glyph Predictor — 画图</title>
-      <link>https://play.google.com/store/apps/details?id=com.chibatching.glyphpredictor</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#glyph-predictor</guid>
-      <pubDate>Sat, 12 Dec 2026 11:07:26 GMT</pubDate>
-      <category>项目</category>
-      <category>画图</category>
-      <description>安卓应用，根据已输入的图纹预测后续 Ingress 图纹序列，用于练习图纹小游戏。</description>
-    </item>
-    <item>
-      <title>ING-reCAPTCHA — 机器人与自动化</title>
-      <link>https://github.com/szres/ING-reCAPTCHA</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ing-recaptcha</guid>
-      <pubDate>Sat, 12 Dec 2026 11:07:26 GMT</pubDate>
+      <title>Ingress Almanac — 机器人与自动化</title>
+      <link>https://tecnico.cc/en/project/ingress-laohuangli/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-almanac</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
       <category>项目</category>
       <category>机器人与自动化</category>
-      <description>用于 Ingress 社群的 Telegram 入群验证机器人，新成员需通过图片识别验证才可发言。</description>
+      <description>在 Telegram 中分享与 Ingress 周期活动挂钩的「老黄历」条目——在聊天里输入 @ingress_laohuangli_bot 即可；支持自部署与可选 AI 生成。</description>
+    </item>
+    <item>
+      <title>阿根廷北部抵抗军 — 地区社群</title>
+      <link>https://www.facebook.com/IngressResistenciaNortena/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-argentina-norte-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>地区社群</category>
+      <description>阿根廷北部地区的 Ingress 抵抗军社群。</description>
+    </item>
+    <item>
+      <title>Ingress Avatar Creator — Avatar</title>
+      <link>https://kofirs2634.github.io/ingress-avatar-creator/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-avatar-creator</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>项目</category>
+      <category>Avatar</category>
+      <description>按游戏内 128×128 规格制作 Ingress 特工头像——可选 9 种背景图案、35 种前景图案与 16 种颜色，还支持带等级边框与阵营的 [REDACTED] 风格。</description>
+    </item>
+    <item>
+      <title>Ingress Avatar Tester — Avatar</title>
+      <link>https://pc-3d.com/JavascriptDev/ingressCanvas.html</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-avatar-tester</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>项目</category>
+      <category>Avatar</category>
+      <description>点击图标与颜色即可试验 Ingress 头像组合的测试器；生成的 URL 会保存你的选择，可作为分享自定义头像的链接。</description>
+    </item>
+    <item>
+      <title>卑尔根启蒙军 — 地区社群</title>
+      <link>https://www.instagram.com/bergenenlightened/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-bergen-enlightened</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>地区社群</category>
+      <description>挪威卑尔根的 Ingress 启蒙军社群。</description>
+    </item>
+    <item>
+      <title>萨尔瓦多 Ingress 社群 — 地区社群</title>
+      <link>https://www.facebook.com/IngressElSalvador</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-el-salvador-community</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>地区社群</category>
+      <description>面向萨尔瓦多两个阵营 Ingress 玩家的社群页面。</description>
+    </item>
+    <item>
+      <title>德累斯顿启蒙军 — 地区社群</title>
+      <link>https://www.instagram.com/enldresden/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-dresden-enlightened</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>地区社群</category>
+      <description>德国德累斯顿的 Ingress 启蒙军社群。</description>
+    </item>
+    <item>
+      <title>越后启蒙军 — 地区社群</title>
+      <link>https://www.instagram.com/ingressenlightenedechigo/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-echigo-enlightened</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>地区社群</category>
+      <description>日本越后（新潟）地区的 Ingress 启蒙军社群。</description>
+    </item>
+    <item>
+      <title>芬兰启蒙军 — 地区社群</title>
+      <link>https://www.facebook.com/enlightenedfinland/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-finland-enlightened</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>地区社群</category>
+      <description>芬兰的 Ingress 启蒙军社群。</description>
+    </item>
+    <item>
+      <title>印度启蒙军 — 地区社群</title>
+      <link>https://www.facebook.com/EnlightenedIndia/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-enlightened-india</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>地区社群</category>
+      <description>印度的 Ingress 启蒙军社群。</description>
+    </item>
+    <item>
+      <title>高雄启蒙军 — 地区社群</title>
+      <link>https://www.facebook.com/ingress.enl.kh/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-kaohsiung-enlightened</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>地区社群</category>
+      <description>中国台湾高雄地区的 Ingress 启蒙军社群。</description>
+    </item>
+    <item>
+      <title>新西兰启蒙军 — 地区社群</title>
+      <link>https://www.facebook.com/EnlightenedNZ/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-new-zealand-enlightened</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>地区社群</category>
+      <description>新西兰的 Ingress 启蒙军社群。</description>
+    </item>
+    <item>
+      <title>挪威启蒙军 — 地区社群</title>
+      <link>https://www.instagram.com/ingressenlightenednorway/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-norway-enlightened</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>地区社群</category>
+      <description>挪威的 Ingress 启蒙军社群。</description>
+    </item>
+    <item>
+      <title>悉尼启蒙军 — 地区社群</title>
+      <link>https://www.facebook.com/IESyd/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-sydney-enlightened</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>地区社群</category>
+      <description>澳大利亚悉尼地区的 Ingress 启蒙军社群。</description>
+    </item>
+    <item>
+      <title>Ingress Intel — Portal</title>
+      <link>https://ingress-intel.com/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-intel</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>项目</category>
+      <category>Portal</category>
+      <description>非官方的 Ingress 能量塔及持有者档案——可按名称搜索能量塔、按国家浏览或查询特工（收录约 490 万个能量塔、83 万名特工、191 个国家）。</description>
+    </item>
+    <item>
+      <title>诺福克抵抗军 — 地区社群</title>
+      <link>https://www.facebook.com/IngressNorfolkResistance/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-norfolk-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>地区社群</category>
+      <description>英国诺福克郡的 Ingress 抵抗军社群。</description>
+    </item>
+    <item>
+      <title>菲律宾抵抗军 — 地区社群</title>
+      <link>https://www.facebook.com/resph/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-philippines-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>地区社群</category>
+      <description>菲律宾的 Ingress 抵抗军官方社群。</description>
+    </item>
+    <item>
+      <title>芬兰抵抗军 — 地区社群</title>
+      <link>https://www.facebook.com/resistancefinland/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-finland-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>地区社群</category>
+      <description>芬兰地区的 Ingress 抵抗军社群。</description>
+    </item>
+    <item>
+      <title>关西抵抗军（IRK） — 地区社群</title>
+      <link>https://bsky.app/profile/irk-japan.bsky.social</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-kansai-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>地区社群</category>
+      <description>日本关西地区的 Ingress 抵抗军社群，2012 年起活动。</description>
+    </item>
+    <item>
+      <title>高雄抵抗军 — 地区社群</title>
+      <link>https://www.instagram.com/khresist/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-kaohsiung-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>地区社群</category>
+      <description>中国台湾高雄地区的 Ingress 抵抗军社群。</description>
+    </item>
+    <item>
+      <title>韩国抵抗军 — 地区社群</title>
+      <link>https://www.facebook.com/ingresskorea/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-korea-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>地区社群</category>
+      <description>韩国地区的 Ingress 抵抗军社群。</description>
+    </item>
+    <item>
+      <title>克拉科夫抵抗军 — 地区社群</title>
+      <link>https://x.com/IngressKrakow</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-krakow-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>地区社群</category>
+      <description>波兰克拉科夫市的 Ingress 抵抗军社群。</description>
+    </item>
+    <item>
+      <title>卢森堡抵抗军 — 地区社群</title>
+      <link>https://www.facebook.com/ingressresistanceletzebuerg/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-luxembourg-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>地区社群</category>
+      <description>卢森堡地区的 Ingress 抵抗军社群。</description>
+    </item>
+    <item>
+      <title>新墨西哥抵抗军 — 地区社群</title>
+      <link>https://www.nmresist.com/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-new-mexico-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>地区社群</category>
+      <description>美国新墨西哥州的 Ingress 抵抗军社群。</description>
+    </item>
+    <item>
+      <title>挪威抵抗军 — 地区社群</title>
+      <link>https://www.instagram.com/ingressresnorway/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-norway-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>地区社群</category>
+      <description>挪威的 Ingress 抵抗军社群。</description>
+    </item>
+    <item>
+      <title>西里西亚抵抗军 — 地区社群</title>
+      <link>https://x.com/IngressSilesia</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-silesia-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>地区社群</category>
+      <description>波兰西里西亚地区的 Ingress 抵抗军社群。</description>
+    </item>
+    <item>
+      <title>西班牙抵抗军 — 地区社群</title>
+      <link>https://x.com/ResistSpain</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-spain-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>地区社群</category>
+      <description>西班牙的 Ingress 抵抗军社群。</description>
+    </item>
+    <item>
+      <title>斯德哥尔摩抵抗军 — 地区社群</title>
+      <link>https://www.facebook.com/StockholmResistance/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-stockholm-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>地区社群</category>
+      <description>瑞典斯德哥尔摩地区的 Ingress 抵抗军社群。</description>
+    </item>
+    <item>
+      <title>华沙抵抗军 — 地区社群</title>
+      <link>https://www.facebook.com/IngressResistanceWarsaw/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-warsaw-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>地区社群</category>
+      <description>波兰华沙地区的 Ingress 抵抗军社群。</description>
+    </item>
+    <item>
+      <title>大波兰抵抗军 — 地区社群</title>
+      <link>https://www.facebook.com/ResistanceWLKP/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-wlkp-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>地区社群</category>
+      <description>波兰大波兰省的 Ingress 抵抗军社群。</description>
+    </item>
+    <item>
+      <title>山形抵抗军 — 地区社群</title>
+      <link>https://x.com/ingressy</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-yamagata-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>地区社群</category>
+      <description>日本山形县的 Ingress 抵抗军社群。</description>
+    </item>
+    <item>
+      <title>日惹抵抗军 — 地区社群</title>
+      <link>https://www.instagram.com/resistanceyk/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-yogyakarta-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>地区社群</category>
+      <description>印度尼西亚日惹地区的 Ingress 抵抗军社群。</description>
+    </item>
+    <item>
+      <title>神奈川抵抗军 — 地区社群</title>
+      <link>https://x.com/ingressresista2</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-kanagawa-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>地区社群</category>
+      <description>日本神奈川地区的 Ingress 抵抗军社群。</description>
+    </item>
+    <item>
+      <title>墨西哥抵抗军 — 地区社群</title>
+      <link>https://www.facebook.com/IngressRMX/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-mexico-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>地区社群</category>
+      <description>墨西哥的 Ingress 抵抗军社群。</description>
+    </item>
+    <item>
+      <title>罗马抵抗军 — 地区社群</title>
+      <link>https://www.facebook.com/IngressResistenzaRoma/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-rome-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>地区社群</category>
+      <description>意大利罗马地区的 Ingress 抵抗军社群。</description>
+    </item>
+    <item>
+      <title>斯里兰卡抵抗军 — 地区社群</title>
+      <link>https://www.facebook.com/SLKResistance/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-sri-lanka-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>地区社群</category>
+      <description>斯里兰卡地区的 Ingress 抵抗军社群。</description>
+    </item>
+    <item>
+      <title>汤斯维尔 Ingress 社群 — 地区社群</title>
+      <link>https://www.facebook.com/ingresstownsville/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-townsville-community</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>地区社群</category>
+      <description>澳大利亚昆士兰州汤斯维尔的 Ingress 玩家社群页面。</description>
+    </item>
+    <item>
+      <title>台湾反抗军 — 地区社群</title>
+      <link>https://www.facebook.com/resistancetw/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-taiwan-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>地区社群</category>
+      <description>中国台湾地区的 Ingress 抵抗军社群。</description>
+    </item>
+    <item>
+      <title>洛杉矶抵抗军 — 地区社群</title>
+      <link>https://www.instagram.com/resistance.la/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-los-angeles-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>地区社群</category>
+      <description>美国加州洛杉矶的 Ingress 抵抗军社群。</description>
+    </item>
+    <item>
+      <title>澳门抵抗军 — 地区社群</title>
+      <link>https://www.facebook.com/MacauIngressResistance/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-macau-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>地区社群</category>
+      <description>中国澳门地区的 Ingress 抵抗军社群。</description>
+    </item>
+    <item>
+      <title>纽约市抵抗军 — 地区社群</title>
+      <link>https://x.com/nycwillbeblue</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-nyc-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>地区社群</category>
+      <description>美国纽约市的 Ingress 抵抗军社群。</description>
+    </item>
+    <item>
+      <title>普吉特海湾抵抗军 — 地区社群</title>
+      <link>https://pugetsoundresistance.com/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-puget-sound-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>地区社群</category>
+      <description>美国华盛顿州普吉特海湾地区的 Ingress 抵抗军社群。</description>
+    </item>
+    <item>
+      <title>魁北克抵抗军 — 地区社群</title>
+      <link>https://resqc.ca/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-quebec-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>地区社群</category>
+      <description>加拿大魁北克省的 Ingress 抵抗军社群。</description>
+    </item>
+    <item>
+      <title>比利时抵抗军 — 地区社群</title>
+      <link>https://x.com/resbelgium</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-belgium-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>地区社群</category>
+      <description>比利时的 Ingress 抵抗军社群。</description>
+    </item>
+    <item>
+      <title>印度抵抗军 — 地区社群</title>
+      <link>https://www.facebook.com/ResistanceIndia/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-india-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>地区社群</category>
+      <description>印度玩家自发组织的 Ingress 抵抗军社群。</description>
+    </item>
+    <item>
+      <title>马尔代夫抵抗军 — 地区社群</title>
+      <link>https://www.facebook.com/ResistanceMV/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-maldives-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>地区社群</category>
+      <description>马尔代夫地区的 Ingress 抵抗军社群。</description>
+    </item>
+    <item>
+      <title>英国抵抗军 — 地区社群</title>
+      <link>https://x.com/Resistance_UK</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-uk-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>地区社群</category>
+      <description>英国的 Ingress 抵抗军社群。</description>
+    </item>
+    <item>
+      <title>圣安东尼奥抵抗军 — 地区社群</title>
+      <link>https://satxresist.com/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-satx-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>地区社群</category>
+      <description>美国德克萨斯州圣安东尼奥的 Ingress 抵抗军社群。</description>
+    </item>
+    <item>
+      <title>悉尼抵抗军 — 地区社群</title>
+      <link>https://sydres.org/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-sydney-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>地区社群</category>
+      <description>澳大利亚悉尼地区的 Ingress 抵抗军社群。</description>
+    </item>
+    <item>
+      <title>新西兰抵抗军 — 地区社群</title>
+      <link>https://www.facebook.com/TheResistanceNZ/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-new-zealand-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>地区社群</category>
+      <description>新西兰地区的 Ingress 抵抗军社群。</description>
+    </item>
+    <item>
+      <title>犹他抵抗军 — 地区社群</title>
+      <link>https://www.facebook.com/utahresistance/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-utah-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>地区社群</category>
+      <description>美国犹他州的 Ingress 抵抗军社群。</description>
+    </item>
+    <item>
+      <title>温哥华抵抗军 — 地区社群</title>
+      <link>https://www.facebook.com/ingress.vanre/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-vancouver-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>地区社群</category>
+      <description>加拿大温哥华地区的 Ingress 抵抗军社群（Facebook 主页）。</description>
+    </item>
+    <item>
+      <title>威彻斯特抵抗军 — 地区社群</title>
+      <link>https://www.facebook.com/WestchesterCountyNYIngress/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-westchester-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>地区社群</category>
+      <description>美国纽约州威彻斯特县的 Ingress 抵抗军社群。</description>
+    </item>
+    <item>
+      <title>长沙湾反抗军 — 地区社群</title>
+      <link>https://www.facebook.com/CSWRes/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-cheung-sha-wan-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>地区社群</category>
+      <description>中国香港长沙湾地区的 Ingress 抵抗军社群。</description>
     </item>
   </channel>
 </rss>

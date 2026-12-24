@@ -7,438 +7,538 @@
     <language>en</language>
     <atom:link href="https://cantonres.com/awesome-ingress-gadget/feed_en.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>ENL Saitama — Regional Communities</title>
-      <link>https://sites.google.com/view/joinenlsaitama/home</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-saitama-enlightened</guid>
-      <pubDate>Wed, 23 Dec 2026 13:13:14 GMT</pubDate>
-      <category>Regional Communities</category>
-      <description>The Ingress Enlightened community in Saitama, Japan.</description>
-    </item>
-    <item>
-      <title>Enlightened Chiba — Regional Communities</title>
-      <link>https://sites.google.com/site/enlchibasite/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-chiba-enlightened</guid>
-      <pubDate>Wed, 23 Dec 2026 13:13:14 GMT</pubDate>
-      <category>Regional Communities</category>
-      <description>The Ingress Enlightened community in Chiba, Japan.</description>
-    </item>
-    <item>
-      <title>Enlightened Kagawa — Regional Communities</title>
-      <link>https://sites.google.com/view/enl-kagawa</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-kagawa-enlightened</guid>
-      <pubDate>Wed, 23 Dec 2026 13:13:14 GMT</pubDate>
-      <category>Regional Communities</category>
-      <description>The Ingress Enlightened community in Kagawa, Japan.</description>
-    </item>
-    <item>
-      <title>Enlightened Korea — Regional Communities</title>
-      <link>https://enl.kr/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-korea-enlightened</guid>
-      <pubDate>Wed, 23 Dec 2026 13:13:14 GMT</pubDate>
-      <category>Regional Communities</category>
-      <description>The Ingress Enlightened community in South Korea.</description>
-    </item>
-    <item>
-      <title>Enlightened Malaysia (ENL.MY) — Regional Communities</title>
-      <link>https://enl.my/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-malaysia-enlightened</guid>
-      <pubDate>Wed, 23 Dec 2026 13:13:14 GMT</pubDate>
-      <category>Regional Communities</category>
-      <description>The Ingress Enlightened community in Malaysia.</description>
-    </item>
-    <item>
-      <title>Enlightened Nagano — Regional Communities</title>
-      <link>https://www.enl-nagano.com/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-nagano-enlightened</guid>
-      <pubDate>Wed, 23 Dec 2026 13:13:14 GMT</pubDate>
-      <category>Regional Communities</category>
-      <description>The Ingress Enlightened community in Nagano, Japan.</description>
-    </item>
-    <item>
-      <title>Enlightened Philippines (ENLPH) — Regional Communities</title>
-      <link>https://enl.ph/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-philippines-enlightened</guid>
-      <pubDate>Wed, 23 Dec 2026 13:13:14 GMT</pubDate>
-      <category>Regional Communities</category>
-      <description>The official Ingress Enlightened community of the Philippines, active since 2012.</description>
-    </item>
-    <item>
-      <title>Ingress #Résistance Paris — Regional Communities</title>
-      <link>https://res.paris/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-paris-resistance</guid>
-      <pubDate>Wed, 23 Dec 2026 13:13:14 GMT</pubDate>
-      <category>Regional Communities</category>
-      <description>The Ingress Resistance community for Paris and the Île-de-France region.</description>
-    </item>
-    <item>
-      <title>Ingress Indonesia Resistance — Regional Communities</title>
-      <link>https://www.resistance.id/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-indonesia-resistance</guid>
-      <pubDate>Wed, 23 Dec 2026 13:13:14 GMT</pubDate>
-      <category>Regional Communities</category>
-      <description>The Ingress Resistance community for the Indonesia region.</description>
-    </item>
-    <item>
-      <title>Ingress Resistance Scotland — Regional Communities</title>
-      <link>https://resistancescotland.com/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-scotland-resistance</guid>
-      <pubDate>Wed, 23 Dec 2026 13:13:14 GMT</pubDate>
-      <category>Regional Communities</category>
-      <description>The Ingress Resistance community in Scotland.</description>
-    </item>
-    <item>
-      <title>Mie Ingress Enlightened — Regional Communities</title>
-      <link>https://sites.google.com/view/mienl/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-mie-enlightened</guid>
-      <pubDate>Wed, 23 Dec 2026 13:13:14 GMT</pubDate>
-      <category>Regional Communities</category>
-      <description>The Ingress Enlightened community in Mie, Japan.</description>
-    </item>
-    <item>
-      <title>Orange County Resistance — Regional Communities</title>
-      <link>http://ocresistance.com/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-oc-resistance</guid>
-      <pubDate>Wed, 23 Dec 2026 13:13:14 GMT</pubDate>
-      <category>Regional Communities</category>
-      <description>The Ingress Resistance community in Orange County, California.</description>
-    </item>
-    <item>
-      <title>Swiss Ingress History — Regional Communities</title>
-      <link>https://swiss-ingress.ch/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-swiss-ingress-history</guid>
-      <pubDate>Wed, 23 Dec 2026 13:13:14 GMT</pubDate>
-      <category>Regional Communities</category>
-      <description>A timeline archive of the history of Resistance Switzerland — operations, anomalies and other events.</description>
-    </item>
-    <item>
-      <title>WA Resistance — Regional Communities</title>
-      <link>https://www.waresist.com/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-wa-resistance</guid>
-      <pubDate>Wed, 23 Dec 2026 13:13:14 GMT</pubDate>
-      <category>Regional Communities</category>
-      <description>The Ingress Resistance community for Western Australia.</description>
-    </item>
-    <item>
-      <title>Augmented Society Italia — Regional Communities</title>
-      <link>https://augmentedsociety.it/en/ingress-2/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-italy-augmented-society</guid>
-      <pubDate>Wed, 23 Dec 2026 07:21:06 GMT</pubDate>
-      <category>Regional Communities</category>
-      <description>An Italian Ingress community site introducing the game and connecting new agents to the Italian Enlightened community.</description>
-    </item>
-    <item>
-      <title>Enlightened Indonesia (ENL ID) — Regional Communities</title>
-      <link>https://enl.web.id/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-indonesia-enlightened</guid>
-      <pubDate>Wed, 23 Dec 2026 07:21:06 GMT</pubDate>
-      <category>Regional Communities</category>
-      <description>The Ingress Enlightened community in Indonesia.</description>
-    </item>
-    <item>
-      <title>Enlightened Taiwan — Regional Communities</title>
-      <link>https://ingress-taiwan.blogspot.com/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-taiwan-enlightened</guid>
-      <pubDate>Wed, 23 Dec 2026 07:21:06 GMT</pubDate>
-      <category>Regional Communities</category>
-      <description>An information and news blog for the Ingress Enlightened community in Taiwan, China.</description>
-    </item>
-    <item>
-      <title>Enlightened UK — Regional Communities</title>
-      <link>https://enlighteneduk.blog/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-uk-enlightened</guid>
-      <pubDate>Wed, 23 Dec 2026 07:21:06 GMT</pubDate>
-      <category>Regional Communities</category>
-      <description>A blog spreading the word about Ingress and Enlightened agents across the UK.</description>
-    </item>
-    <item>
-      <title>Ningbo Enlightened — Regional Communities</title>
-      <link>https://nbenl.com/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-ningbo-enlightened</guid>
-      <pubDate>Wed, 23 Dec 2026 07:21:06 GMT</pubDate>
-      <category>Regional Communities</category>
-      <description>The Ingress Enlightened community in Ningbo, with missions, tools and badge guides.</description>
-    </item>
-    <item>
-      <title>Singapore Resistance — Regional Communities</title>
-      <link>https://www.resistance.sg/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-singapore-resistance</guid>
-      <pubDate>Wed, 23 Dec 2026 07:21:06 GMT</pubDate>
-      <category>Regional Communities</category>
-      <description>The Ingress Resistance community in Singapore, with sitreps, game guides and visitor information.</description>
-    </item>
-    <item>
-      <title>Ukraine Resistance — Regional Communities</title>
-      <link>http://resistance.com.ua/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-ukraine-resistance</guid>
-      <pubDate>Wed, 23 Dec 2026 07:21:06 GMT</pubDate>
-      <category>Regional Communities</category>
-      <description>The Ingress Resistance community in Ukraine, with community news, photos and events.</description>
-    </item>
-    <item>
-      <title>Wuhan Resistance (WHRES) — Regional Communities</title>
-      <link>https://whres.net/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-wuhan-resistance</guid>
-      <pubDate>Wed, 23 Dec 2026 07:21:06 GMT</pubDate>
-      <category>Regional Communities</category>
-      <description>The Ingress Resistance community in Wuhan, with beginner guides, tools and local event logs.</description>
-    </item>
-    <item>
-      <title>Shenzhen Enlightened (SZENL) — Regional Communities</title>
-      <link>https://szenl.org/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-shenzhen-enlightened</guid>
-      <pubDate>Wed, 23 Dec 2026 01:38:27 GMT</pubDate>
-      <category>Regional Communities</category>
-      <description>The Ingress Enlightened community in Shenzhen, also known as 深绿.</description>
-    </item>
-    <item>
-      <title>Argo Token Calculator — Calculators &amp; Planning</title>
-      <link>https://m5l.nl/argus</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#argo-token-calculator</guid>
-      <pubDate>Mon, 21 Dec 2026 09:11:19 GMT</pubDate>
-      <category>Projects</category>
-      <category>Calculators &amp; Planning</category>
-      <description>A calculator that projects your Ingress Argo Season Medal — enter your scanner’s Argo Token total and add only the tokens you still expect to earn or receive.</description>
-    </item>
-    <item>
-      <title>Ingress Insights — Podcasts</title>
-      <link>https://open.spotify.com/show/63ky0JsOsVqLUgtO5Vi53C</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-insights</guid>
-      <pubDate>Mon, 21 Dec 2026 09:11:19 GMT</pubDate>
-      <category>Projects</category>
-      <category>Podcasts</category>
-      <description>A weekly Ingress podcast hosted by Agent PkmnTrainerJ, covering Ingress news, updates, anomalies, Recon/OPR and AR news, plus interviews with fellow agents and Ingress staff.</description>
-    </item>
-    <item>
-      <title>Ingress Field Design — Multi-field</title>
-      <link>https://github.com/Konano/Ingress-Field-Design/releases</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-field-design</guid>
-      <pubDate>Wed, 16 Dec 2026 15:48:32 GMT</pubDate>
-      <category>Projects</category>
-      <category>Multi-field</category>
-      <description>A desktop tool that searches for the highest control field (HCF) from up to 1000 bookmarked portals and outputs ready-to-use drawtools and bookmark plans, with the smallest, largest and random layouts.</description>
-    </item>
-    <item>
-      <title>AgentMetBot — Bots &amp; Automation</title>
-      <link>https://metbotdocs.pages.dev/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#agentmetbot</guid>
-      <pubDate>Wed, 16 Dec 2026 13:44:59 GMT</pubDate>
-      <category>Projects</category>
-      <category>Bots &amp; Automation</category>
-      <description>Documentation for AgentMetBot, a Telegram bot for Ingress agent meetups: confirm a meetup with /met in a group, earn points and achievements, and see the leaderboard. Docs are available in Chinese, English and Japanese.</description>
-    </item>
-    <item>
-      <title>BioCard 模板存档 — Collections</title>
-      <link>https://whres.net/page/bio%E5%8D%A1%E6%A8%A1%E6%9D%BF%E5%AD%98%E6%A1%A3</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#biocard</guid>
-      <pubDate>Wed, 16 Dec 2026 13:44:59 GMT</pubDate>
+      <title>3D Ingress Biocard — Collections</title>
+      <link>https://tecnico.cc/en/project/ingress-biocard-3d/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#3d-ingress-biocard</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
       <category>Projects</category>
       <category>Collections</category>
-      <description>Resistance Wuhan’s archive of Ingress BioCard template PSDs (2018–2019) and the fonts needed to edit them.</description>
+      <description>Generate a two-colour 3D-printable Ingress biocard (63 × 88 mm) with a custom name, location and faction — edit ingress_biocard.scad in OpenSCAD or MakerWorld&apos;s parametric editor.</description>
     </item>
     <item>
-      <title>Ingress GO — Anime &amp; Comics</title>
-      <link>https://ingress-go.tumblr.com/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-go</guid>
-      <pubDate>Wed, 16 Dec 2026 13:44:59 GMT</pubDate>
-      <category>Projects</category>
-      <category>Anime &amp; Comics</category>
-      <description>A fan webcomic about Ingress players by hybridjunkie — inspired by true stories, full of XM, drama and smurf tears.</description>
+      <title>ATX Resistance — Regional Communities</title>
+      <link>https://atxresistance.com/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-atx-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>Regional Communities</category>
+      <description>The Ingress Resistance community in Austin, Texas.</description>
     </item>
     <item>
-      <title>Ingress Maths — Calculators &amp; Planning</title>
-      <link>https://whres.net/page/IngressMaths.html</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-maths</guid>
-      <pubDate>Wed, 16 Dec 2026 13:44:59 GMT</pubDate>
-      <category>Projects</category>
-      <category>Calculators &amp; Planning</category>
-      <description>A calculator for portal link range, cooldown and hack count based on the resonators, Link Amps, Heat Sinks and Multi-hacks deployed on a portal.</description>
+      <title>Bay Area Resistance (BAR) — Regional Communities</title>
+      <link>http://sfbay.resists.org/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-bay-area-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>Regional Communities</category>
+      <description>The Ingress Resistance community in the San Francisco Bay Area.</description>
     </item>
     <item>
-      <title>Ingress Sojourner Reminder — Bots &amp; Automation</title>
-      <link>https://github.com/Konano/IngressSojournerReminder</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-sojourner-reminder</guid>
-      <pubDate>Wed, 16 Dec 2026 13:44:59 GMT</pubDate>
-      <category>Projects</category>
-      <category>Bots &amp; Automation</category>
-      <description>A Telegram bot that reminds Ingress players to hack daily, helping them keep their Sojourner streak.</description>
+      <title>Blue Voodoo New Orleans Ingress Resistance — Regional Communities</title>
+      <link>https://bluevoodoo.la/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-new-orleans-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>Regional Communities</category>
+      <description>The Ingress Resistance community in New Orleans, Louisiana.</description>
     </item>
     <item>
-      <title>Ingress: the Animation — Anime &amp; Comics</title>
-      <link>https://www.bilibili.com/video/BV1Yt411q76b/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-the-animation</guid>
-      <pubDate>Wed, 16 Dec 2026 13:44:59 GMT</pubDate>
-      <category>Projects</category>
-      <category>Anime &amp; Comics</category>
-      <description>The 2018 Netflix anime adaptation of Ingress, uploaded to Bilibili with Chinese subtitles in 1080p.</description>
+      <title>Clockwork Resistance — Regional Communities</title>
+      <link>https://www.facebook.com/ClockworkResistance/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-clockwork-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>Regional Communities</category>
+      <description>An Ingress Resistance team based in Spain that takes part in Ingress events.</description>
     </item>
     <item>
-      <title>Mission Day Info — Events: Mission Day</title>
-      <link>https://missionday.info/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#mission-day-info</guid>
-      <pubDate>Wed, 16 Dec 2026 13:44:59 GMT</pubDate>
-      <category>Projects</category>
-      <category>Events: Mission Day</category>
-      <description>A chronological list of upcoming and past Ingress Mission Days, grouped by quarter with dates and host cities.</description>
+      <title>Connecticut Resistance - Ingress — Regional Communities</title>
+      <link>https://www.facebook.com/ctresist/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-connecticut-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>Regional Communities</category>
+      <description>The Ingress Resistance community for Connecticut, USA.</description>
     </item>
     <item>
-      <title>Niantic Project — Other</title>
-      <link>http://www.nianticproject.com/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#niantic-project</guid>
-      <pubDate>Wed, 16 Dec 2026 13:44:59 GMT</pubDate>
-      <category>Projects</category>
-      <category>Other</category>
-      <description>The original Niantic Project investigation site — an archive of in-universe investigations from 2012–2013 (The Niantic Calamity, The Sphere of Weirdness and more).</description>
+      <title>Czech Resistance [CZRES] — Regional Communities</title>
+      <link>https://www.instagram.com/czechresistancecrnn/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-czech-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>Regional Communities</category>
+      <description>The Ingress Resistance community in the Czech Republic.</description>
     </item>
     <item>
-      <title>PortalMapBot — Bots &amp; Automation</title>
-      <link>https://011842.xyz</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#portalmapbot</guid>
-      <pubDate>Wed, 16 Dec 2026 13:44:59 GMT</pubDate>
-      <category>Projects</category>
-      <category>Bots &amp; Automation</category>
-      <description>A Telegram bot for looking up Ingress portals — inline search by title, Intel link, coordinates or GUID, plus automatic Intel-link resolution in group chats. Ships with the PortalFinder userscript.</description>
+      <title>ENL Northern Ireland — Regional Communities</title>
+      <link>https://www.enlni.com/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-northern-ireland-enlightened</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>Regional Communities</category>
+      <description>The Ingress Enlightened community in Northern Ireland.</description>
     </item>
     <item>
-      <title>Rules of Beergress — Hobbies &amp; Social</title>
-      <link>https://pastebin.com/raw/19BEEeU3</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#rules-of-beergress</guid>
-      <pubDate>Wed, 16 Dec 2026 13:44:59 GMT</pubDate>
-      <category>Projects</category>
-      <category>Hobbies &amp; Social</category>
-      <description>The house rules of the Beergress Telegram channel: no chat, just pictures of your beer — break the rule and you owe a beer to everyone who catches you. Includes the Wall of Shame and channel trivia.</description>
+      <title>Enlightened Vancouver — Regional Communities</title>
+      <link>https://envan.org/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-vancouver-enlightened</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>Regional Communities</category>
+      <description>The Ingress Enlightened community in Metro Vancouver, Canada.</description>
     </item>
     <item>
-      <title>VRBB L8 Maximizer — Calculators &amp; Planning</title>
-      <link>https://xelminoe.github.io/VRBB-L8-Maximizer/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#vrbb-l8-maximizer</guid>
-      <pubDate>Wed, 16 Dec 2026 13:44:59 GMT</pubDate>
-      <category>Projects</category>
-      <category>Calculators &amp; Planning</category>
-      <description>A planning tool for maximising L8 resonator placement under Very Rare Battle Beacon (VRBB) mechanics — for example helping three agents of the same faction build an L8 portal in 15 minutes.</description>
+      <title>EnlightenedCN — Regional Communities</title>
+      <link>https://bsky.app/profile/enlightenedcn.bsky.social</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-enlightened-china</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>Regional Communities</category>
+      <description>The Ingress Enlightened community in China.</description>
     </item>
     <item>
-      <title>中国奇异物质研究所 — Other</title>
-      <link>https://nia.ac.cn/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#</guid>
-      <pubDate>Wed, 16 Dec 2026 13:44:59 GMT</pubDate>
-      <category>Projects</category>
-      <category>Other</category>
-      <description>An in-universe site for the China Institute of Exotic Matter from the Niantic Project (奈安提克计划) storyline, publishing fictional research news, project updates and conference notices. Maintained by the UESTC Ingress community.</description>
-    </item>
-    <item>
-      <title>Ingress Wiki (docs) — Resources &amp; Tutorials</title>
-      <link>https://ingress.wiki/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-wiki-docs</guid>
-      <pubDate>Tue, 15 Dec 2026 12:50:30 GMT</pubDate>
-      <category>Projects</category>
-      <category>Resources &amp; Tutorials</category>
-      <description>An open, community-maintained Ingress documentation site built on Starlight, with starter guides and a public GitHub repository.</description>
-    </item>
-    <item>
-      <title>Ingress Wiki (wiki.gg) — Resources &amp; Tutorials</title>
-      <link>https://ingress.wiki.gg/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-wiki-wiki-gg</guid>
-      <pubDate>Tue, 15 Dec 2026 12:50:30 GMT</pubDate>
-      <category>Projects</category>
-      <category>Resources &amp; Tutorials</category>
-      <description>A community-written Ingress encyclopedia on wiki.gg, with 331 articles covering the game, portals, characters and lore, open for anyone to edit.</description>
-    </item>
-    <item>
-      <title>Zaso Items — Resources &amp; Tutorials</title>
-      <link>https://www.giacintogarcea.com/ingress/items/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#zaso-items</guid>
-      <pubDate>Tue, 15 Dec 2026 12:50:30 GMT</pubDate>
-      <category>Projects</category>
-      <category>Resources &amp; Tutorials</category>
-      <description>Zaso&apos;s Ingress creations: a mission banner cropper, sticker and wallpaper graphics, and a large collection of IITC plugins.</description>
-    </item>
-    <item>
-      <title>Glyple — Glyphs</title>
-      <link>https://reirei0000.github.io/glyple/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#glyple</guid>
-      <pubDate>Tue, 15 Dec 2026 02:02:45 GMT</pubDate>
+      <title>Glyph Predict PWA — Glyphs</title>
+      <link>https://szres.github.io/glyph-predict-pwa/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#glyph-predict-pwa</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
       <category>Projects</category>
       <category>Glyphs</category>
-      <description>A Wordle-like Ingress glyph game where you guess the glyph sequence in a few attempts.</description>
+      <description>An offline PWA that predicts Ingress glyph sequences in Normal and Overclock modes — draw or select glyphs in order to narrow the candidates.</description>
     </item>
     <item>
-      <title>Ingress Intel Globe — Intel</title>
-      <link>https://reirei0000.github.io/intel-globe/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-intel-globe</guid>
-      <pubDate>Tue, 15 Dec 2026 02:02:45 GMT</pubDate>
-      <category>Projects</category>
-      <category>Intel</category>
-      <description>A bookmarklet that renders loaded Intel Map or IITC portals, links and fields on a 3D Mapbox globe with great-circle geodesics.</description>
-    </item>
-    <item>
-      <title>Ingress MU Calculator — Multi-field</title>
-      <link>https://mu.investigatexm.com/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-mu-calculator</guid>
-      <pubDate>Tue, 15 Dec 2026 02:02:45 GMT</pubDate>
-      <category>Projects</category>
-      <category>Multi-field</category>
-      <description>A calculator that computes the Mind Units of a control field from three portal coordinates, with a public API for the same calculation.</description>
-    </item>
-    <item>
-      <title>Ingress MU Heatmap — Multi-field</title>
-      <link>https://reirei0000.github.io/ingress-mu-heatmap/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-mu-heatmap</guid>
-      <pubDate>Tue, 15 Dec 2026 02:02:45 GMT</pubDate>
-      <category>Projects</category>
-      <category>Multi-field</category>
-      <description>An interactive global S2-cell MU density heatmap built from population data, with a control-field cell calculator for estimating field value.</description>
-    </item>
-    <item>
-      <title>Ingress Agent Profile Studio — Personal Data</title>
-      <link>https://profile.niantic.club/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-agent-profile-studio</guid>
-      <pubDate>Tue, 15 Dec 2026 00:34:37 GMT</pubDate>
-      <category>Projects</category>
-      <category>Personal Data</category>
-      <description>A 100% offline Ingress agent profile customizer supporting Ingress Prime and Scanner REDACTED, with editable medals, missions, 3D avatars and all 13 stat categories.</description>
-    </item>
-    <item>
-      <title>Enlightened Hong Kong — Regional Communities</title>
-      <link>https://enlhk.com/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-hong-kong-enlightened</guid>
-      <pubDate>Mon, 14 Dec 2026 07:31:29 GMT</pubDate>
+      <title>Ingress #Résistance France — Regional Communities</title>
+      <link>https://resfr.eu/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-france-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
       <category>Regional Communities</category>
-      <description>The Ingress Enlightened community in Hong Kong.</description>
+      <description>The Ingress Resistance community in France.</description>
     </item>
     <item>
-      <title>Hong Kong Resistance — Regional Communities</title>
-      <link>https://hkresistance.com/</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-hong-kong-resistance</guid>
-      <pubDate>Mon, 14 Dec 2026 07:31:29 GMT</pubDate>
-      <category>Regional Communities</category>
-      <description>The Ingress Resistance community in Hong Kong.</description>
-    </item>
-    <item>
-      <title>Shanghai Mission Day 2026 Guide — Events: Mission Day</title>
-      <link>https://shanghai-md2026-guide.app.workbuddy.host/?sharecode=MEBXKP6X2B</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#shanghai-mission-day-2026-guide</guid>
-      <pubDate>Sun, 13 Dec 2026 02:06:36 GMT</pubDate>
-      <category>Projects</category>
-      <category>Events: Mission Day</category>
-      <description>Route guide for Shanghai Mission Day 2026: six missions along the former residences from Jiaotong University to Jing&apos;an Temple, with an interactive map, transit notes and a night-route option.</description>
-    </item>
-    <item>
-      <title>Glyph Predictor — Glyphs</title>
-      <link>https://play.google.com/store/apps/details?id=com.chibatching.glyphpredictor</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#glyph-predictor</guid>
-      <pubDate>Sat, 12 Dec 2026 11:07:26 GMT</pubDate>
-      <category>Projects</category>
-      <category>Glyphs</category>
-      <description>An Android app that predicts the rest of an Ingress glyph sequence from the glyphs you have entered so far, for practising the glyph mini-game.</description>
-    </item>
-    <item>
-      <title>ING-reCAPTCHA — Bots &amp; Automation</title>
-      <link>https://github.com/szres/ING-reCAPTCHA</link>
-      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ing-recaptcha</guid>
-      <pubDate>Sat, 12 Dec 2026 11:07:26 GMT</pubDate>
+      <title>Ingress Almanac — Bots &amp; Automation</title>
+      <link>https://tecnico.cc/en/project/ingress-laohuangli/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-almanac</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
       <category>Projects</category>
       <category>Bots &amp; Automation</category>
-      <description>A Telegram bot for Ingress groups that verifies new members with an image challenge before granting them permission to speak.</description>
+      <description>A Telegram bot that shares Ingress almanac entries tied to recurring in-game events — type @ingress_laohuangli_bot in a chat. Self-hostable, with optional AI generation.</description>
+    </item>
+    <item>
+      <title>Ingress Argentina - Resistencia Norteña — Regional Communities</title>
+      <link>https://www.facebook.com/IngressResistenciaNortena/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-argentina-norte-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>Regional Communities</category>
+      <description>The Ingress Resistance community for northern Argentina.</description>
+    </item>
+    <item>
+      <title>Ingress Avatar Creator — Avatar</title>
+      <link>https://kofirs2634.github.io/ingress-avatar-creator/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-avatar-creator</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>Projects</category>
+      <category>Avatar</category>
+      <description>Create Ingress agent avatars at the game&apos;s 128×128 size — choose from 9 background patterns, 35 foreground figures and 16 colours, plus a [REDACTED] style with level border and faction.</description>
+    </item>
+    <item>
+      <title>Ingress Avatar Tester — Avatar</title>
+      <link>https://pc-3d.com/JavascriptDev/ingressCanvas.html</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-avatar-tester</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>Projects</category>
+      <category>Avatar</category>
+      <description>An avatar tester that lets you click icons and colours to experiment with Ingress avatar combinations; the resulting URL saves your choices so you can share a custom avatar link.</description>
+    </item>
+    <item>
+      <title>Ingress Bergen Enlightened — Regional Communities</title>
+      <link>https://www.instagram.com/bergenenlightened/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-bergen-enlightened</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>Regional Communities</category>
+      <description>The Ingress Enlightened community in Bergen, Norway.</description>
+    </item>
+    <item>
+      <title>Ingress El Salvador — Regional Communities</title>
+      <link>https://www.facebook.com/IngressElSalvador</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-el-salvador-community</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>Regional Communities</category>
+      <description>A fan page for Ingress players of both factions in El Salvador.</description>
+    </item>
+    <item>
+      <title>Ingress Enlightened Dresden — Regional Communities</title>
+      <link>https://www.instagram.com/enldresden/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-dresden-enlightened</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>Regional Communities</category>
+      <description>The Ingress Enlightened community in Dresden, Germany.</description>
+    </item>
+    <item>
+      <title>Ingress Enlightened Echigo — Regional Communities</title>
+      <link>https://www.instagram.com/ingressenlightenedechigo/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-echigo-enlightened</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>Regional Communities</category>
+      <description>The Ingress Enlightened community in the Echigo (Niigata) region of Japan.</description>
+    </item>
+    <item>
+      <title>Ingress Enlightened Finland — Regional Communities</title>
+      <link>https://www.facebook.com/enlightenedfinland/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-finland-enlightened</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>Regional Communities</category>
+      <description>The Ingress Enlightened community in Finland.</description>
+    </item>
+    <item>
+      <title>Ingress Enlightened India — Regional Communities</title>
+      <link>https://www.facebook.com/EnlightenedIndia/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-enlightened-india</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>Regional Communities</category>
+      <description>The Ingress Enlightened community in India.</description>
+    </item>
+    <item>
+      <title>Ingress Enlightened Kaohsiung — Regional Communities</title>
+      <link>https://www.facebook.com/ingress.enl.kh/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-kaohsiung-enlightened</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>Regional Communities</category>
+      <description>The Ingress Enlightened community in Kaohsiung, Taiwan, China.</description>
+    </item>
+    <item>
+      <title>Ingress Enlightened New Zealand — Regional Communities</title>
+      <link>https://www.facebook.com/EnlightenedNZ/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-new-zealand-enlightened</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>Regional Communities</category>
+      <description>The Ingress Enlightened community in New Zealand.</description>
+    </item>
+    <item>
+      <title>Ingress Enlightened Norway — Regional Communities</title>
+      <link>https://www.instagram.com/ingressenlightenednorway/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-norway-enlightened</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>Regional Communities</category>
+      <description>The Ingress Enlightened community in Norway.</description>
+    </item>
+    <item>
+      <title>Ingress Enlightened Sydney — Regional Communities</title>
+      <link>https://www.facebook.com/IESyd/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-sydney-enlightened</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>Regional Communities</category>
+      <description>The Ingress Enlightened community in Sydney, Australia.</description>
+    </item>
+    <item>
+      <title>Ingress Intel — Portal</title>
+      <link>https://ingress-intel.com/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#ingress-intel</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>Projects</category>
+      <category>Portal</category>
+      <description>An unofficial archive of Ingress portals and the agents who held them — search a portal by name, browse by country, or look up an agent (about 4.9 million portals, 834k agents and 191 countries).</description>
+    </item>
+    <item>
+      <title>Ingress Norfolk Resistance — Regional Communities</title>
+      <link>https://www.facebook.com/IngressNorfolkResistance/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-norfolk-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>Regional Communities</category>
+      <description>The Ingress Resistance community for Norfolk, United Kingdom.</description>
+    </item>
+    <item>
+      <title>Ingress Philippines - Resistance — Regional Communities</title>
+      <link>https://www.facebook.com/resph/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-philippines-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>Regional Communities</category>
+      <description>The official Ingress Resistance community in the Philippines.</description>
+    </item>
+    <item>
+      <title>Ingress Resistance Finland — Regional Communities</title>
+      <link>https://www.facebook.com/resistancefinland/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-finland-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>Regional Communities</category>
+      <description>The Ingress Resistance community in Finland.</description>
+    </item>
+    <item>
+      <title>Ingress Resistance Kansai (IRK) — Regional Communities</title>
+      <link>https://bsky.app/profile/irk-japan.bsky.social</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-kansai-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>Regional Communities</category>
+      <description>The Ingress Resistance community in the Kansai region of Japan, active since 2012.</description>
+    </item>
+    <item>
+      <title>Ingress RESistance Kaohsiung — Regional Communities</title>
+      <link>https://www.instagram.com/khresist/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-kaohsiung-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>Regional Communities</category>
+      <description>The Ingress Resistance community in Kaohsiung, Taiwan, China.</description>
+    </item>
+    <item>
+      <title>Ingress Resistance Korea — Regional Communities</title>
+      <link>https://www.facebook.com/ingresskorea/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-korea-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>Regional Communities</category>
+      <description>The Ingress Resistance community in South Korea.</description>
+    </item>
+    <item>
+      <title>Ingress Resistance Kraków — Regional Communities</title>
+      <link>https://x.com/IngressKrakow</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-krakow-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>Regional Communities</category>
+      <description>The Ingress Resistance community in Kraków, Poland.</description>
+    </item>
+    <item>
+      <title>Ingress Resistance Lëtzebuerg — Regional Communities</title>
+      <link>https://www.facebook.com/ingressresistanceletzebuerg/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-luxembourg-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>Regional Communities</category>
+      <description>The Ingress Resistance community in Luxembourg.</description>
+    </item>
+    <item>
+      <title>Ingress Resistance New Mexico — Regional Communities</title>
+      <link>https://www.nmresist.com/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-new-mexico-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>Regional Communities</category>
+      <description>The Ingress Resistance community for New Mexico, USA.</description>
+    </item>
+    <item>
+      <title>Ingress Resistance Norway — Regional Communities</title>
+      <link>https://www.instagram.com/ingressresnorway/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-norway-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>Regional Communities</category>
+      <description>The Ingress Resistance community in Norway.</description>
+    </item>
+    <item>
+      <title>Ingress Resistance Silesia — Regional Communities</title>
+      <link>https://x.com/IngressSilesia</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-silesia-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>Regional Communities</category>
+      <description>The Ingress Resistance community in Silesia, Poland.</description>
+    </item>
+    <item>
+      <title>Ingress Resistance Spain — Regional Communities</title>
+      <link>https://x.com/ResistSpain</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-spain-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>Regional Communities</category>
+      <description>The Ingress Resistance community in Spain.</description>
+    </item>
+    <item>
+      <title>Ingress Resistance Stockholm — Regional Communities</title>
+      <link>https://www.facebook.com/StockholmResistance/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-stockholm-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>Regional Communities</category>
+      <description>The Ingress Resistance community in Stockholm, Sweden.</description>
+    </item>
+    <item>
+      <title>Ingress Resistance Warsaw — Regional Communities</title>
+      <link>https://www.facebook.com/IngressResistanceWarsaw/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-warsaw-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>Regional Communities</category>
+      <description>The Ingress Resistance community in Warsaw, Poland.</description>
+    </item>
+    <item>
+      <title>Ingress Resistance Wielkopolska — Regional Communities</title>
+      <link>https://www.facebook.com/ResistanceWLKP/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-wlkp-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>Regional Communities</category>
+      <description>The Ingress Resistance community for Greater Poland (Wielkopolska).</description>
+    </item>
+    <item>
+      <title>Ingress Resistance YAMAGATA — Regional Communities</title>
+      <link>https://x.com/ingressy</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-yamagata-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>Regional Communities</category>
+      <description>The Ingress Resistance community in Yamagata, Japan.</description>
+    </item>
+    <item>
+      <title>Ingress Resistance Yogyakarta — Regional Communities</title>
+      <link>https://www.instagram.com/resistanceyk/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-yogyakarta-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>Regional Communities</category>
+      <description>The Ingress Resistance community in Yogyakarta, Indonesia.</description>
+    </item>
+    <item>
+      <title>Ingress Resistance かながわらへん — Regional Communities</title>
+      <link>https://x.com/ingressresista2</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-kanagawa-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>Regional Communities</category>
+      <description>The Ingress Resistance community in Kanagawa, Japan.</description>
+    </item>
+    <item>
+      <title>Ingress Resistencia Mexicana — Regional Communities</title>
+      <link>https://www.facebook.com/IngressRMX/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-mexico-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>Regional Communities</category>
+      <description>The Ingress Resistance community in Mexico.</description>
+    </item>
+    <item>
+      <title>Ingress Resistenza - Roma — Regional Communities</title>
+      <link>https://www.facebook.com/IngressResistenzaRoma/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-rome-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>Regional Communities</category>
+      <description>The Ingress Resistance community in Rome, Italy.</description>
+    </item>
+    <item>
+      <title>Ingress Sri Lanka Resistance — Regional Communities</title>
+      <link>https://www.facebook.com/SLKResistance/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-sri-lanka-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>Regional Communities</category>
+      <description>The Ingress Resistance community in Sri Lanka.</description>
+    </item>
+    <item>
+      <title>Ingress Townsville — Regional Communities</title>
+      <link>https://www.facebook.com/ingresstownsville/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-townsville-community</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>Regional Communities</category>
+      <description>A community page for the Ingress players of Townsville, Queensland.</description>
+    </item>
+    <item>
+      <title>Ingress 台灣反抗軍 — Regional Communities</title>
+      <link>https://www.facebook.com/resistancetw/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-taiwan-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>Regional Communities</category>
+      <description>The Ingress Resistance community in Taiwan, China.</description>
+    </item>
+    <item>
+      <title>Los Angeles Resistance — Regional Communities</title>
+      <link>https://www.instagram.com/resistance.la/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-los-angeles-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>Regional Communities</category>
+      <description>The Ingress Resistance community in Los Angeles, California.</description>
+    </item>
+    <item>
+      <title>Macau Resistance — Regional Communities</title>
+      <link>https://www.facebook.com/MacauIngressResistance/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-macau-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>Regional Communities</category>
+      <description>The Ingress Resistance community in Macau, China.</description>
+    </item>
+    <item>
+      <title>NYC Ingress Resistance — Regional Communities</title>
+      <link>https://x.com/nycwillbeblue</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-nyc-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>Regional Communities</category>
+      <description>The Ingress Resistance community in New York City.</description>
+    </item>
+    <item>
+      <title>Puget Sound Resistance — Regional Communities</title>
+      <link>https://pugetsoundresistance.com/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-puget-sound-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>Regional Communities</category>
+      <description>The Ingress Resistance community in the Puget Sound region of Washington.</description>
+    </item>
+    <item>
+      <title>Quebec Resistance — Regional Communities</title>
+      <link>https://resqc.ca/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-quebec-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>Regional Communities</category>
+      <description>The Ingress Resistance community across Quebec, Canada.</description>
+    </item>
+    <item>
+      <title>Resistance Belgium — Regional Communities</title>
+      <link>https://x.com/resbelgium</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-belgium-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>Regional Communities</category>
+      <description>The Ingress Resistance community in Belgium.</description>
+    </item>
+    <item>
+      <title>Resistance India — Regional Communities</title>
+      <link>https://www.facebook.com/ResistanceIndia/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-india-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>Regional Communities</category>
+      <description>The player-run Ingress Resistance community in India.</description>
+    </item>
+    <item>
+      <title>Resistance Maldives — Regional Communities</title>
+      <link>https://www.facebook.com/ResistanceMV/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-maldives-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>Regional Communities</category>
+      <description>The Ingress Resistance community in the Maldives.</description>
+    </item>
+    <item>
+      <title>ResistanceUK — Regional Communities</title>
+      <link>https://x.com/Resistance_UK</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-uk-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>Regional Communities</category>
+      <description>The Ingress Resistance community in the United Kingdom.</description>
+    </item>
+    <item>
+      <title>SATX Resistance — Regional Communities</title>
+      <link>https://satxresist.com/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-satx-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>Regional Communities</category>
+      <description>The Ingress Resistance community in San Antonio, Texas.</description>
+    </item>
+    <item>
+      <title>Sydney Resistance — Regional Communities</title>
+      <link>https://sydres.org/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-sydney-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>Regional Communities</category>
+      <description>The Ingress Resistance community in Sydney, Australia.</description>
+    </item>
+    <item>
+      <title>The Resistance NZ — Regional Communities</title>
+      <link>https://www.facebook.com/TheResistanceNZ/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-new-zealand-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>Regional Communities</category>
+      <description>The Ingress Resistance community in New Zealand.</description>
+    </item>
+    <item>
+      <title>Utah Resistance — Regional Communities</title>
+      <link>https://www.facebook.com/utahresistance/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-utah-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>Regional Communities</category>
+      <description>The Ingress Resistance community for Utah, USA.</description>
+    </item>
+    <item>
+      <title>Vancouver Ingress Resistance — Regional Communities</title>
+      <link>https://www.facebook.com/ingress.vanre/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-vancouver-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>Regional Communities</category>
+      <description>The Ingress Resistance community in Vancouver, Canada, on Facebook.</description>
+    </item>
+    <item>
+      <title>Westchester New York Resistance Ingress — Regional Communities</title>
+      <link>https://www.facebook.com/WestchesterCountyNYIngress/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-westchester-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>Regional Communities</category>
+      <description>The Ingress Resistance community for Westchester County, New York.</description>
+    </item>
+    <item>
+      <title>長沙灣反抗軍 - Ingress藍營 — Regional Communities</title>
+      <link>https://www.facebook.com/CSWRes/</link>
+      <guid isPermaLink="false">https://cantonres.com/awesome-ingress-gadget/#community-cheung-sha-wan-resistance</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:34 GMT</pubDate>
+      <category>Regional Communities</category>
+      <description>The Ingress Resistance community in Cheung Sha Wan, Hong Kong, China.</description>
     </item>
   </channel>
 </rss>
