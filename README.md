@@ -140,7 +140,7 @@ Ingress Intel Total Conversion — a browser add-on that extends the Ingress int
 
 **Links:** [Website](https://iitc.app/) · [GitHub](https://github.com/IITC-CE/ingress-intel-total-conversion)
 
-<sub>commit 2026-12-20</sub>
+<sub>commit 2026-12-23</sub>
 
 ### [Softspot Ingress](https://softspot.nl/ingress/)
 
@@ -385,7 +385,7 @@ An open-source front-end for finding Ingress mission banners by place, planning 
 
 **Links:** [Website](https://www.openbanners.org/) · [GitHub](https://github.com/Gamer1120/OpenBanners)
 
-<sub>commit 2026-12-21</sub>
+<sub>commit 2026-12-23</sub>
 
 ### [Mission Banner Cropper](https://softspot.nl/ingress/bannercropper/)
 
