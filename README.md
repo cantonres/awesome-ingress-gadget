@@ -851,6 +851,13 @@ Thanks to everyone who helped improve this list. PR authors are shown with their
 
 ## Changelog
 
+## [2026-12-25]
+
+### Added
+
+- **Emblem Wall view** was added to the site: a third tab beside Projects and Regional Communities shows all community emblems as a filterable wall (Isotope), a 3D Cover Flow (Swiper) and a letter index; clicking an emblem opens a lightbox that compares dark, light and circular crops.
+- **Swiper and Isotope** are now bundled under `docs/vendor/` for the Emblem Wall.
+
 ## [2026-12-24]
 
 ### Added
