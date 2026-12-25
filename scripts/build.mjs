@@ -158,6 +158,13 @@ const CATEGORY_EMOJI = {
 
 const CHANGELOG = {
   en: [
+    '## [2026-12-25]',
+    '',
+    '### Added',
+    '',
+    '- **Emblem Wall view** was added to the site: a third tab beside Projects and Regional Communities shows all community emblems as a filterable wall (Isotope), a 3D Cover Flow (Swiper) and a letter index; clicking an emblem opens a lightbox that compares dark, light and circular crops.',
+    '- **Swiper and Isotope** are now bundled under `docs/vendor/` for the Emblem Wall.',
+    '',
     '## [2026-12-24]',
     '',
     '### Added',
@@ -332,6 +339,13 @@ const CHANGELOG = {
     '- **Initial public release** of the list: a curated set of Ingress gadgets, tools, and resources, with English and Chinese READMEs and a project website. Search and tag filtering were available from the start.'
   ].join('\n'),
   zh: [
+    '## [2026-12-25]',
+    '',
+    '### 新增',
+    '',
+    '- **徽标墙（Emblem Wall）视图**上线：在「项目」「地区社群」旁新增第三个标签页，用可筛选的墙（Isotope）、3D Cover Flow（Swiper）与字母索引展示全部社群徽标；点击徽标弹出 Lightbox，可对比深底、白底与圆形裁切。',
+    '- **Swiper 与 Isotope** 以本地文件形式放在 `docs/vendor/`。',
+    '',
     '## [2026-12-24]',
     '',
     '### 新增',
@@ -672,6 +686,35 @@ function communitiesForScript() {
   return JSON.stringify(entries).replaceAll('<', '\\u003c');
 }
 
+function inferFaction(community) {
+  if (community.faction === 'res' || community.faction === 'enl') return community.faction;
+  const name = [community.name, community.id, community.name_zh].join(' ').toLowerCase();
+  if (/enlightened|\benl\b|enlightenedcn/.test(name)) return 'enl';
+  if (/resistance|resistencia|resistenza|résistance|反抗|抵抗|藍營|蓝营|\bres\b/.test(name)) return 'res';
+  const desc = [community.description, community.description_zh].join(' ').toLowerCase();
+  if (/enlightened|启蒙/.test(desc)) return 'enl';
+  if (/resistance|抵抗/.test(desc)) return 'res';
+  return 'none';
+}
+
+function emblemsForScript() {
+  const entries = communities.map((community) => ({
+    id: community.id,
+    name: community.name,
+    name_zh: community.name_zh,
+    website: safeUrl(community.website),
+    logo: imageSrc(community.logo),
+    faction: inferFaction(community),
+    group: community.group || '',
+    region: community.region || '',
+    region_zh: community.region_zh || '',
+    country: (community.region || '').split(',').pop().trim(),
+    description: community.description || '',
+    description_zh: community.description_zh || ''
+  }));
+  return JSON.stringify(entries).replaceAll('<', '\\u003c');
+}
+
 function buildCardHtml(item) {
   const parts = [];
   const searchTerms = [item.name, item.description, item.description_zh, ...(item.tags || [])]
@@ -933,6 +976,7 @@ function buildHtml() {
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Figtree:wght@400;500;600&family=Martian+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="vendor/swiper/swiper-bundle.min.css">
 <script src="vendor/leaflet/leaflet.js"></script>
 <style>
 :root{--font-display:"Sora",system-ui,sans-serif;--font-text:"Figtree",system-ui,sans-serif;--font-mono:"Martian Mono",ui-monospace,Menlo,monospace;--accent:#6b3a9e;--accent-rgb:107,58,158;--sub:#b388d9;--sub-rgb:179,136,217;--tag-bg:rgba(var(--accent-rgb),.12);--tag-fg:var(--accent);--own-bg:rgba(245,215,110,.14);--own-fg:#f5d76e;--shadow:0 1px 2px rgba(0,0,0,.22),0 12px 32px rgba(0,0,0,.22)}
@@ -998,6 +1042,8 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
 .search:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-color:var(--accent)}
 .toc-title{font-family:var(--font-mono);font-size:11px;font-weight:500;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:0 0 8px}
 .toc{display:flex;flex-direction:column}
+.toc[hidden]{display:none}
+.toc a.on{background:var(--surface);color:var(--accent)}
 .toc a{padding:6px 8px;border-radius:6px;color:var(--fg);font-size:13px;transition:background .15s ease,color .15s ease;display:flex;align-items:center;gap:8px}
 .toc a:hover{background:var(--surface);color:var(--accent);text-decoration:none}
 .toc-emoji{flex:0 0 auto;font-size:14px;line-height:1}
@@ -1058,6 +1104,100 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
 @media(max-width:900px){.cards{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:760px){.layout{grid-template-columns:minmax(0,1fr);gap:20px;padding:20px 16px}.sidebar{position:static}.toc{flex-direction:row;flex-wrap:wrap;min-width:0}.toc a{padding:12px 0;overflow-wrap:anywhere;min-height:44px;display:flex;align-items:center}.content-header-top{flex-wrap:wrap;gap:6px}.tag-cloud{flex-basis:100%;max-width:100%;margin-left:0;justify-content:flex-start;max-height:44px}.content-header,.card-body{min-width:0}.card-desc,.content-header p{overflow-wrap:anywhere}.card{grid-template-columns:40px minmax(0,1fr);gap:10px}.card-img{width:40px;height:40px}.lang-switch button{min-height:44px;padding:0 14px}.pref-switch button{min-height:44px;padding:0 14px}.tag{min-height:44px;display:inline-flex;align-items:center;padding:0 12px}.cloud-tag{min-height:30px;padding:2px 8px}.card-links a{min-height:44px;display:inline-flex;align-items:center}.card-head h3 a{min-height:44px;display:inline-flex;align-items:center}.contribute-cta{min-height:44px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+/* ---------- Emblem Wall view ---------- */
+.emblems-view{display:none}
+.emblems-view.active{display:block}
+.em-toolbar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:0 0 16px}
+.em-seg{display:inline-flex;border:1px solid var(--border);border-radius:999px;padding:3px}
+.em-view-btn{border:0;background:transparent;color:var(--muted);font-size:12.5px;padding:6px 14px;border-radius:999px;cursor:pointer;transition:color .18s ease,background .18s ease}
+.em-view-btn:hover{color:var(--fg)}
+.em-view-btn.on{background:var(--accent);color:var(--accent-ink)}
+.em-chips{display:flex;gap:6px;flex-wrap:wrap}
+.em-chip{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--border);background:transparent;color:var(--muted);border-radius:999px;padding:6px 11px;font-size:12px;cursor:pointer;transition:color .18s ease,border-color .18s ease,background .18s ease}
+.em-chip i{width:6px;height:6px;border-radius:50%;background:var(--muted);display:inline-block}
+.em-chip[data-fac="res"] i{background:#0991fd}
+.em-chip[data-fac="enl"] i{background:#3ad45a}
+.em-chip b{font-weight:500;color:var(--muted);font-variant-numeric:tabular-nums}
+.em-chip:hover{color:var(--fg);border-color:var(--fg)}
+.em-chip.on{color:var(--fg);border-color:var(--accent);background:rgba(var(--accent-rgb),.12)}
+.em-chip.on b{color:var(--fg)}
+.em-country{appearance:none;background:transparent;color:var(--muted);border:1px solid var(--border);border-radius:999px;padding:7px 12px;font-size:12px;outline:none;max-width:180px}
+.em-country option{background:var(--surface);color:var(--fg)}
+.em-count{margin-left:auto;font-family:var(--font-mono);font-size:11px;color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums}
+.em-pane{display:none}
+.em-pane.active{display:block}
+#em-wall{position:relative;min-height:160px}
+.em-tile{width:112px;height:112px;margin:0;padding:0;border:0;background:transparent;cursor:pointer;display:block;position:relative;border-radius:14px;overflow:hidden;transition:transform .18s cubic-bezier(.2,.8,.2,1)}
+.em-tile-in{position:absolute;inset:0;border-radius:14px;border:1px solid var(--border);background:linear-gradient(180deg,#171b24 0%,#0e1117 100%);display:flex;align-items:center;justify-content:center;transition:border-color .18s ease,box-shadow .18s ease}
+.em-tile img{width:64%;height:64%;object-fit:contain;transition:transform .24s ease}
+.em-tile:hover{transform:translateY(-2px)}
+.em-tile:hover .em-tile-in{border-color:var(--accent);box-shadow:0 14px 26px -20px rgba(0,0,0,.6)}
+.em-tile:hover img{transform:scale(1.03)}
+.em-tile .em-dot{position:absolute;top:8px;right:8px;width:5px;height:5px;border-radius:50%;opacity:.85}
+.em-tile[data-fac="res"] .em-dot{background:#0991fd}
+.em-tile[data-fac="enl"] .em-dot{background:#3ad45a}
+.em-tile .em-cap{position:absolute;left:0;right:0;bottom:0;padding:16px 6px 6px;text-align:center;font-size:10px;line-height:1.3;color:#eef0f4;opacity:0;transform:translateY(3px);background:linear-gradient(180deg,transparent,rgba(6,7,10,.92) 62%);transition:opacity .18s ease,transform .18s ease;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;pointer-events:none}
+.em-tile:hover .em-cap{opacity:.95;transform:none}
+.em-empty{color:var(--muted);font-size:13px;padding:40px 0;text-align:center}
+.em-swiper{width:100%;height:420px;overflow:hidden;cursor:grab}
+.em-swiper:active{cursor:grabbing}
+.em-slide{width:250px;height:300px;display:flex;align-items:center;justify-content:center}
+.em-plate{position:relative;width:250px;height:250px;border-radius:18px;display:flex;align-items:center;justify-content:center;background:linear-gradient(180deg,#171b24 0%,#0e1117 100%);border:1px solid var(--border);box-shadow:0 24px 40px -30px rgba(0,0,0,.6);transition:border-color .18s ease}
+.swiper-slide-active .em-plate{border-color:var(--accent)}
+.em-plate img{width:62%;height:62%;object-fit:contain;pointer-events:none;transition:transform .24s ease}
+.swiper-slide-active:hover .em-plate img{transform:scale(1.02)}
+.em-name{position:absolute;left:16px;right:16px;bottom:14px;text-align:center;font-size:11px;color:#9aa1b0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.swiper-slide-active .em-name{color:#eef0f4}
+.em-flow-bar{display:flex;align-items:center;justify-content:center;gap:14px;font-family:var(--font-mono);font-size:11px;color:var(--muted)}
+.em-flow-btn{width:36px;height:36px;border-radius:50%;border:1px solid var(--border);background:transparent;color:var(--muted);cursor:pointer;font-size:14px;line-height:1}
+.em-flow-btn:hover{color:var(--fg);border-color:var(--accent)}
+.em-flow-pos{min-width:60px;text-align:center;font-variant-numeric:tabular-nums}
+.em-idx-group{display:grid;grid-template-columns:40px 1fr;gap:6px;padding:14px 0;border-top:1px solid var(--border)}
+.em-idx-letter{font-family:var(--font-display);font-size:20px;font-weight:600;color:var(--muted);line-height:1.2;padding-top:2px}
+.em-idx-rows{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:0 18px}
+.em-idx-row{display:flex;align-items:center;gap:10px;padding:6px 6px;margin:0 -6px;border-radius:6px;border:0;background:transparent;text-align:left;cursor:pointer;width:calc(100% + 12px);color:var(--fg)}
+.em-idx-row:hover{background:var(--surface)}
+.em-idx-row img{width:26px;height:26px;object-fit:contain;flex:0 0 auto;background:#141821;border-radius:6px;padding:3px}
+.em-idx-name{font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.em-idx-name small{color:var(--muted);margin-left:6px;font-size:10.5px}
+.em-idx-region{margin-left:auto;font-family:var(--font-mono);font-size:10px;color:var(--muted);white-space:nowrap;padding-left:8px}
+.em-lb[hidden]{display:none}
+.em-lb{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;padding:24px}
+.em-lb-backdrop{position:absolute;inset:0;background:rgba(0,0,0,.62);backdrop-filter:blur(6px)}
+.em-lb-panel{position:relative;width:min(880px,100%);max-height:92vh;overflow:auto;background:var(--surface);border:1px solid var(--border);border-radius:18px;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);box-shadow:0 40px 90px -40px rgba(0,0,0,.8)}
+.em-lb-close{position:absolute;top:12px;right:12px;width:36px;height:36px;border-radius:50%;border:1px solid var(--border);background:var(--surface);color:var(--muted);cursor:pointer;font-size:18px;line-height:1;z-index:2}
+.em-lb-close:hover{color:var(--fg);border-color:var(--accent)}
+.em-lb-left{padding:24px;display:flex;flex-direction:column;gap:12px;align-items:center;justify-content:center;border-right:1px solid var(--border)}
+.em-lb-hero{width:100%;aspect-ratio:1/1;max-width:300px;border-radius:16px;display:flex;align-items:center;justify-content:center;overflow:hidden;background:#0e1117;border:1px solid var(--border);transition:background .2s ease,border-radius .2s ease}
+.em-lb-hero img{width:70%;height:70%;object-fit:contain;transition:border-radius .2s ease}
+.em-lb-hero.light{background:#f2f3f5}
+.em-lb-hero.round{border-radius:50%}
+.em-lb-hero.round img{border-radius:50%;width:76%;height:76%}
+.em-lb-variants{display:flex;gap:10px;justify-content:center}
+.em-lb-var{position:relative;width:82px;height:82px;border-radius:10px;padding:0;display:flex;align-items:center;justify-content:center;overflow:hidden;cursor:pointer;border:1px solid var(--border);background:#0e1117;transition:border-color .18s ease,transform .18s ease}
+.em-lb-var:hover{transform:translateY(-2px);border-color:var(--accent)}
+.em-lb-var img{width:62%;height:62%;object-fit:contain;pointer-events:none}
+.em-lb-var.light{background:#f2f3f5}
+.em-lb-var.round{border-radius:50%}
+.em-lb-var.round img{border-radius:50%;width:78%;height:78%}
+.em-lb-var.on{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent) inset}
+.em-lb-var span{position:absolute;left:0;right:0;bottom:0;padding:2px 0 3px;font-size:9px;text-align:center;letter-spacing:.06em;color:var(--muted);background:rgba(0,0,0,.55)}
+.em-lb-var.light span{background:rgba(255,255,255,.75);color:#555}
+.em-lb-right{padding:32px 26px 22px;display:flex;flex-direction:column;gap:8px}
+.em-lb-fac{display:inline-flex;align-items:center;gap:8px;font-family:var(--font-mono);font-size:11px;letter-spacing:.16em;color:var(--muted);text-transform:uppercase}
+.em-lb-fac i{width:8px;height:8px;border-radius:50%;background:var(--muted);display:inline-block}
+.em-lb-fac.res i{background:#0991fd}
+.em-lb-fac.enl i{background:#3ad45a}
+.em-lb-right h2{margin:4px 0 0;font-family:var(--font-display);font-size:22px;font-weight:600;letter-spacing:-.02em;line-height:1.25}
+.em-lb-zh{color:var(--muted);font-size:13px}
+.em-lb-desc{color:var(--fg);opacity:.85;font-size:13px;line-height:1.75;margin:8px 0 0}
+.em-lb-region{margin-top:8px;font-family:var(--font-mono);font-size:11px;color:var(--muted)}
+.em-lb-link{display:inline-flex;align-items:center;gap:6px;margin-top:12px;width:fit-content;padding:9px 16px;border-radius:8px;border:1px solid var(--border);text-decoration:none;font-size:12.5px;color:var(--fg)}
+.em-lb-link:hover{background:var(--accent);color:var(--accent-ink);border-color:var(--accent);text-decoration:none}
+.em-lb-nav{margin-top:auto;padding-top:18px;display:flex;align-items:center;gap:12px;font-family:var(--font-mono);font-size:11px;color:var(--muted)}
+.em-lb-nav button{width:34px;height:34px;border-radius:50%;border:1px solid var(--border);background:transparent;color:var(--muted);cursor:pointer}
+.em-lb-nav button:hover{color:var(--fg);border-color:var(--accent)}
+@media(max-width:760px){.em-lb-panel{grid-template-columns:1fr}.em-lb-left{border-right:0;border-bottom:1px solid var(--border)}.em-idx-group{grid-template-columns:28px 1fr}.em-idx-region{display:none}.em-swiper{height:380px}.em-slide{width:220px;height:270px}.em-plate{width:220px;height:220px}}
 </style>
 </head>
 <body>
@@ -1084,14 +1224,19 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
     <label class="search-label" for="search" ${biAttr('Search projects', '搜索项目')}>Search projects</label>
     <input id="search" class="search" type="search" data-ph-en="Search ${total} projects…" data-ph-zh="搜索 ${total} 个项目…" placeholder="Search ${total} projects…" aria-label="Search">
     <p class="toc-title" ${biAttr('Contents', '目录')}>Contents</p>
-    <nav class="toc">
+    <nav class="toc" id="cat-toc">
         ${toc}
     </nav>
-    <a class="contribute-cta" href="https://github.com/cantonres/awesome-ingress-gadget/blob/main/contributing.md" target="_blank" rel="noopener">
+    <nav class="toc" id="em-toc" hidden aria-label="Emblem views">
+      <a href="#em-wall" data-em-view="wall" class="on"><span class="toc-emoji" aria-hidden="true">🧩</span><span class="toc-label" ${biAttr('Wall', '墙')}>Wall</span><span class="toc-count">${communities.length}</span></a>
+      <a href="#em-flow" data-em-view="flow"><span class="toc-emoji" aria-hidden="true">🎞️</span><span class="toc-label" ${biAttr('Cover Flow', 'Cover Flow')}>Cover Flow</span><span class="toc-count">${communities.length}</span></a>
+      <a href="#em-index" data-em-view="index"><span class="toc-emoji" aria-hidden="true">🔤</span><span class="toc-label" ${biAttr('Index', '索引')}>Index</span><span class="toc-count">${communities.length}</span></a>
+    </nav>
+    <a class="contribute-cta" id="contribute-cta" href="https://github.com/cantonres/awesome-ingress-gadget/blob/main/contributing.md" target="_blank" rel="noopener">
       <span class="contribute-icon" aria-hidden="true">✦</span>
       <span class="contribute-text">
-        <strong ${biAttr('Contribute a project', '欢迎提交项目')}>Contribute a project</strong>
-        <small ${biAttr('Found a gadget we are missing? Add it to the list.', '发现遗漏的小玩意儿？把它加入清单。')}>Found a gadget we are missing? Add it to the list.</small>
+        <strong id="contribute-title" ${biAttr('Contribute a project', '欢迎提交项目')}>Contribute a project</strong>
+        <small id="contribute-sub" ${biAttr('Found a gadget we are missing? Add it to the list.', '发现遗漏的小玩意儿？把它加入清单。')}>Found a gadget we are missing? Add it to the list.</small>
       </span>
       <span class="contribute-arrow" aria-hidden="true">↗</span>
     </a>
@@ -1110,6 +1255,7 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
         <div class="view-tabs" role="tablist">
           <a class="active" href="#lang=en&view=projects" data-view-href="projects" data-view="projects" role="tab" aria-selected="true"><span ${biAttr('Projects', '项目')}>Projects</span></a>
           <a href="#lang=en&view=communities" data-view-href="communities" data-view="communities" role="tab" aria-selected="false"><span ${biAttr('Regional Communities', '地区社群')}>Regional Communities</span></a>
+          <a href="#lang=en&view=emblems" data-view-href="emblems" data-view="emblems" role="tab" aria-selected="false"><span ${biAttr('Emblem Wall', '徽标墙')}>Emblem Wall</span></a>
         </div>
         <div class="tag-cloud" id="tag-cloud">
           ${tagCloud}
@@ -1124,8 +1270,67 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
     <div id="communities-view" class="map-view">
       <div id="map"></div>
     </div>
+    <div id="emblems-view" class="emblems-view">
+      <div class="em-toolbar">
+        <div class="em-seg" role="tablist" aria-label="Emblem views">
+          <button type="button" class="em-view-btn on" data-em-view="wall" role="tab" aria-selected="true"><span ${biAttr('Wall', '墙')}>Wall</span></button>
+          <button type="button" class="em-view-btn" data-em-view="flow" role="tab" aria-selected="false"><span ${biAttr('Cover Flow', 'Cover Flow')}>Cover Flow</span></button>
+          <button type="button" class="em-view-btn" data-em-view="index" role="tab" aria-selected="false"><span ${biAttr('Index', '索引')}>Index</span></button>
+        </div>
+        <div class="em-chips" id="em-chips" role="group" aria-label="Faction">
+          <button type="button" class="em-chip on" data-fac="all"><span ${biAttr('All', '全部')}>All</span> <b data-n="all"></b></button>
+          <button type="button" class="em-chip" data-fac="res"><i></i>RES <b data-n="res"></b></button>
+          <button type="button" class="em-chip" data-fac="enl"><i></i>ENL <b data-n="enl"></b></button>
+          <button type="button" class="em-chip" data-fac="none"><i></i><span ${biAttr('Community', '社区')}>Community</span> <b data-n="none"></b></button>
+        </div>
+        <select class="em-country" id="em-country" aria-label="Country"><option value="all" ${biAttr('All countries', '全部国家')}>All countries</option></select>
+        <span class="em-count" id="em-count"></span>
+      </div>
+      <div class="em-pane active" id="em-wall-view"><div id="em-wall"></div></div>
+      <div class="em-pane" id="em-flow-view">
+        <div class="swiper em-swiper" id="em-swiper"><div class="swiper-wrapper" id="em-flow-wrapper"></div></div>
+        <div class="em-flow-bar">
+          <button type="button" class="em-flow-btn" id="em-flow-prev" aria-label="Previous">←</button>
+          <span class="em-flow-pos" id="em-flow-pos">— / —</span>
+          <button type="button" class="em-flow-btn" id="em-flow-next" aria-label="Next">→</button>
+          <span ${biAttr('Drag · wheel · ← →', '拖动 · 滚轮 · ← →')}>Drag · wheel · ← →</span>
+        </div>
+      </div>
+      <div class="em-pane" id="em-index-view"><div id="em-index"></div></div>
+    </div>
   </main>
 </div>
+
+<div class="em-lb" id="em-lb" hidden role="dialog" aria-modal="true" aria-label="Emblem details">
+  <div class="em-lb-backdrop" id="em-lb-backdrop"></div>
+  <div class="em-lb-panel">
+    <button type="button" class="em-lb-close" id="em-lb-close" aria-label="Close">×</button>
+    <div class="em-lb-left">
+      <div class="em-lb-hero" id="em-lb-hero"><img id="em-lb-hero-img" alt=""/></div>
+      <div class="em-lb-variants" role="group" aria-label="Background">
+        <button type="button" class="em-lb-var on" data-v="dark" aria-pressed="true"><img alt=""/><span ${biAttr('Dark', '深底')}>Dark</span></button>
+        <button type="button" class="em-lb-var light" data-v="light" aria-pressed="false"><img alt=""/><span ${biAttr('Light', '白底')}>Light</span></button>
+        <button type="button" class="em-lb-var round" data-v="round" aria-pressed="false"><img alt=""/><span ${biAttr('Circle', '圆形')}>Circle</span></button>
+      </div>
+    </div>
+    <div class="em-lb-right">
+      <div class="em-lb-fac" id="em-lb-fac"><i></i><span></span></div>
+      <h2 id="em-lb-name"></h2>
+      <div class="em-lb-zh" id="em-lb-zh"></div>
+      <p class="em-lb-desc" id="em-lb-desc"></p>
+      <div class="em-lb-region" id="em-lb-region"></div>
+      <a class="em-lb-link" id="em-lb-link" target="_blank" rel="noopener">↗</a>
+      <div class="em-lb-nav">
+        <button type="button" id="em-lb-prev" aria-label="Previous">←</button>
+        <span id="em-lb-pos"></span>
+        <button type="button" id="em-lb-next" aria-label="Next">→</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="vendor/swiper/swiper-bundle.min.js"></script>
+<script src="vendor/isotope/isotope.pkgd.min.js"></script>
 <script>
 (function(){
   var nodes = document.querySelectorAll('[data-en][data-zh]');
@@ -1148,7 +1353,7 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
   function writeHash(lang, section, view){
     var parts = ['lang=' + lang];
     if(section) parts.push('section=' + section);
-    if(view === 'communities') parts.push('view=communities');
+    if(view && view !== 'projects') parts.push('view=' + view);
     var next = '#' + parts.join('&');
     if(location.hash !== next){
       history.replaceState(null, '', next);
@@ -1156,7 +1361,7 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
     // Keep shareable hrefs on the view tabs in sync with the current language.
     document.querySelectorAll('.view-tabs a[data-view-href]').forEach(function(a){
       var v = a.getAttribute('data-view-href');
-      a.href = '#lang=' + lang + (v === 'communities' ? '&view=communities' : '');
+      a.href = '#lang=' + lang + (v === 'projects' ? '' : '&view=' + v);
     });
   }
 
@@ -1178,7 +1383,8 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
     if(feedLink) feedLink.href = feedLink.getAttribute('data-' + lang + '-href');
     filter();
     var section = parseHash().section;
-    var currentView = document.getElementById('communities-view') && document.getElementById('communities-view').classList.contains('active') ? 'communities' : 'projects';
+    var currentView = document.getElementById('communities-view') && document.getElementById('communities-view').classList.contains('active') ? 'communities'
+      : (document.getElementById('emblems-view') && document.getElementById('emblems-view').classList.contains('active') ? 'emblems' : 'projects');
     if(updateHash) writeHash(lang, section, parseHash().view || currentView);
   }
 
@@ -1204,7 +1410,7 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
     });
   });
 
-  document.querySelectorAll('.toc a').forEach(function(link){
+  document.querySelectorAll('.toc a[data-section]').forEach(function(link){
     link.addEventListener('click', function(e){
       e.preventDefault();
       var section = link.getAttribute('data-section');
@@ -1212,7 +1418,8 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
       // The table of contents stays visible on the map view: clicking a category there switches
       // back to the projects list first, then scrolls to the (otherwise hidden) section.
       var cv = document.getElementById('communities-view');
-      if(cv && cv.classList.contains('active') && typeof setView === 'function') setView('projects', false);
+      var ev = document.getElementById('emblems-view');
+      if(((cv && cv.classList.contains('active')) || (ev && ev.classList.contains('active'))) && typeof setView === 'function') setView('projects', false);
       writeHash(currentLang, section);
       var target = document.getElementById(section);
       if(target) target.scrollIntoView({behavior:'smooth', block:'start'});
@@ -1222,6 +1429,7 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
   input.addEventListener('input', function(){
     syncTags();
     filter();
+    emFilter();
   });
 
   function syncTags(){
@@ -1281,6 +1489,256 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
   var mapReady = false;
   var map = null;
   var communities = ${communitiesForScript()};
+
+  var emblems = ${emblemsForScript()};
+  var emblemsView = document.getElementById('emblems-view');
+  var emCounts = { all: emblems.length, res: 0, enl: 0, none: 0 };
+  emblems.forEach(function(c){ emCounts[c.faction] = (emCounts[c.faction] || 0) + 1; });
+  var emCountryMap = {};
+  emblems.forEach(function(c){ if(c.country) emCountryMap[c.country] = 1; });
+  var emCountryList = Object.keys(emCountryMap).sort();
+  var emPairMap = {};
+  emblems.forEach(function(c){ if(c.group) emPairMap[c.group] = (emPairMap[c.group] || 0) + 1; });
+  var emState = { view: 'wall', fac: 'all', country: 'all', q: '', flowIdx: 4, inited: false, lbList: [], lbIdx: -1 };
+  var emIso = null, emSwiper = null;
+  var emLb = document.getElementById('em-lb');
+  var emHero = document.getElementById('em-lb-hero');
+  var emHeroImg = document.getElementById('em-lb-hero-img');
+  var emVariantBtns = Array.prototype.slice.call(document.querySelectorAll('.em-lb-var'));
+
+  function emIsZh(){ return document.documentElement.lang === 'zh-CN'; }
+  function emFactionLabel(f){
+    if(f === 'res') return emIsZh() ? '抵抗军' : 'Resistance';
+    if(f === 'enl') return emIsZh() ? '启蒙军' : 'Enlightened';
+    return emIsZh() ? '社区' : 'Community';
+  }
+  function emblemSubText(){
+    return emIsZh()
+      ? emblems.length + ' 枚徽标，来自 ' + emCountryList.length + ' 个国家：' + emCounts.res + ' 抵抗军、' + emCounts.enl + ' 启蒙军、' + emCounts.none + ' 社区。'
+      : emblems.length + ' emblems from ' + emCountryList.length + ' countries — ' + emCounts.res + ' Resistance, ' + emCounts.enl + ' Enlightened, ' + emCounts.none + ' Community.';
+  }
+  function updateSearchPlaceholder(){
+    var view = document.getElementById('emblems-view');
+    var active = view && view.classList.contains('active');
+    var zh = emIsZh();
+    if(active){
+      input.placeholder = zh ? ('搜索 ' + emblems.length + ' 个徽标…') : ('Search ' + emblems.length + ' emblems…');
+    } else {
+      input.placeholder = input.getAttribute('data-ph-' + (zh ? 'zh' : 'en'));
+    }
+    var label = document.querySelector('.search-label');
+    if(label){
+      label.setAttribute('data-en', active ? 'Search emblems' : 'Search projects');
+      label.setAttribute('data-zh', active ? '搜索徽标' : '搜索项目');
+      label.textContent = zh ? (active ? '搜索徽标' : '搜索项目') : (active ? 'Search emblems' : 'Search projects');
+    }
+  }
+  function setContribute(isEmblems){
+    var title = document.getElementById('contribute-title');
+    var sub = document.getElementById('contribute-sub');
+    if(!title || !sub) return;
+    var zh = emIsZh();
+    var en1 = isEmblems ? 'Contribute a community' : 'Contribute a project';
+    var zh1 = isEmblems ? '欢迎提交社群' : '欢迎提交项目';
+    var en2 = isEmblems ? 'Know a local Ingress community we are missing? Add it to the map.' : 'Found a gadget we are missing? Add it to the list.';
+    var zh2 = isEmblems ? '知道遗漏的本地社群？把它加到地图上。' : '发现遗漏的小玩意儿？把它加入清单。';
+    title.setAttribute('data-en', en1); title.setAttribute('data-zh', zh1); title.textContent = zh ? zh1 : en1;
+    sub.setAttribute('data-en', en2); sub.setAttribute('data-zh', zh2); sub.textContent = zh ? zh2 : en2;
+  }
+  function emMatches(c){
+    if(emState.fac !== 'all' && c.faction !== emState.fac) return false;
+    if(emState.country !== 'all' && c.country !== emState.country) return false;
+    if(emState.q){
+      var q = emState.q.toLowerCase();
+      var hay = (c.name + ' ' + c.name_zh + ' ' + c.region + ' ' + c.region_zh + ' ' + c.id).toLowerCase();
+      if(hay.indexOf(q) === -1) return false;
+    }
+    return true;
+  }
+  function emFiltered(){ return emblems.filter(emMatches); }
+  function emEsc(v){ return String(v == null ? '' : v).replace(/[&<>"']/g, function(c){ return ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]; }); }
+  function emSetCount(list){
+    var el = document.getElementById('em-count');
+    if(el) el.textContent = list.length + ' / ' + emblems.length + ' EMBLEMS';
+  }
+  function emBuildFlow(list){
+    if(emSwiper){ try { emSwiper.destroy(true, true); } catch(_){} emSwiper = null; }
+    var wrap = document.getElementById('em-flow-wrapper');
+    if(!list.length){ wrap.innerHTML = ''; document.getElementById('em-flow-pos').textContent = '0 / 0'; return; }
+    wrap.innerHTML = list.map(function(c){
+      return '<div class="swiper-slide em-slide" data-id="' + emEsc(c.id) + '">' +
+        '<div class="em-plate"><img src="' + emEsc(c.logo) + '" alt="' + emEsc(c.name) + '" draggable="false"/><span class="em-name">' + emEsc(c.name) + '</span></div>' +
+      '</div>';
+    }).join('');
+    var start = Math.min(emState.flowIdx || 4, list.length - 1);
+    emSwiper = new Swiper('#em-swiper', {
+      effect: 'coverflow', grabCursor: true, centeredSlides: true, slidesPerView: 'auto',
+      spaceBetween: 18, speed: 520, initialSlide: start,
+      coverflowEffect: { rotate: 32, stretch: 0, depth: 170, modifier: 1, slideShadows: false },
+      mousewheel: { thresholdDelta: 18, sensitivity: 1 },
+      slideToClickedSlide: true,
+      on: { slideChange: function(){ emUpdateFlowPos(list); } }
+    });
+    emState.flowIdx = emSwiper.activeIndex;
+    emUpdateFlowPos(list);
+    wrap.onclick = function(e){
+      var slide = e.target.closest('.em-slide'); if(!slide || !emSwiper) return;
+      var i = Array.prototype.indexOf.call(wrap.children, slide);
+      if(i === emSwiper.activeIndex) emOpenLightbox(list, i);
+    };
+  }
+  function emUpdateFlowPos(list){
+    var el = document.getElementById('em-flow-pos');
+    if(!emSwiper || !list.length){ el.textContent = '0 / 0'; return; }
+    el.textContent = (emSwiper.activeIndex + 1) + ' / ' + list.length;
+  }
+  function emIndexKey(name){
+    var s = String(name || '');
+    var re = /^[#\\s\\-\\u2013\\u2014]*(?:ingress|enlightened|resistance|r\\u00e9sistance|resistencia|resistenza|enl|the)\\b[\\s\\-\\u2013\\u2014]*/i;
+    var re2 = /^[#\\s\\-\\u2013\\u2014]*(?:ingress|enlightened|resistance|r\\u00e9sistance|resistencia|resistenza|enl|the)(?=[A-Z0-9])/i;
+    for(var i = 0; i < 6; i++){ var m0 = s.match(re) || s.match(re2); if(!m0) break; s = s.slice(m0[0].length); }
+    s = s.replace(/\\b(ingress|enlightened|resistance|r\\u00e9sistance|resistencia|resistenza)\\b/gi, ' ').replace(/\\s+/g, ' ').trim();
+    s = s.replace(/^[\\s\\-\\u2013\\u2014:\\u00b7|]+|[\\s\\-\\u2013\\u2014:\\u00b7|]+$/g, '').trim();
+    if(!s) s = String(name || '');
+    var m = s.match(/[A-Za-z]/);
+    return { clean: s, letter: m ? m[0].toUpperCase() : '#' };
+  }
+  function emRenderIndex(list){
+    var wrap = document.getElementById('em-index');
+    if(!list.length){ wrap.innerHTML = '<div class="em-empty">' + (emIsZh() ? '没有匹配的徽标' : 'No emblems match.') + '</div>'; return; }
+    var groups = {};
+    list.forEach(function(c){ var k = emIndexKey(c.name); (groups[k.letter] = groups[k.letter] || []).push({ c: c, clean: k.clean }); });
+    wrap.innerHTML = Object.keys(groups).sort().map(function(ch){
+      var rows = groups[ch].sort(function(a, b){ return a.clean.localeCompare(b.clean); }).map(function(it){
+        var c = it.c;
+        return '<button type="button" class="em-idx-row" data-id="' + emEsc(c.id) + '">' +
+          '<img src="' + emEsc(c.logo) + '" alt="' + emEsc(c.name) + '"/>' +
+          '<span class="em-idx-name">' + emEsc(it.clean) + (c.name_zh ? '<small>' + emEsc(c.name_zh) + '</small>' : '') + '</span>' +
+          '<span class="em-idx-region">' + emEsc(c.region) + '</span>' +
+        '</button>';
+      }).join('');
+      return '<div class="em-idx-group"><div class="em-idx-letter">' + emEsc(ch) + '</div><div class="em-idx-rows">' + rows + '</div></div>';
+    }).join('');
+    wrap.querySelectorAll('.em-idx-row').forEach(function(el){
+      el.addEventListener('click', function(){
+        var idx = list.findIndex(function(c){ return c.id === el.getAttribute('data-id'); });
+        if(idx > -1) emOpenLightbox(list, idx);
+      });
+    });
+  }
+  function emFilter(){
+    if(!emState.inited) return;
+    emState.q = input.value;
+    var list = emFiltered();
+    var ids = {}; list.forEach(function(c){ ids[c.id] = 1; });
+    if(emIso) emIso.arrange({ filter: function(el){ return !!ids[el.getAttribute('data-id')]; } });
+    if(emState.view === 'flow') emBuildFlow(list);
+    if(emState.view === 'index') emRenderIndex(list);
+    emSetCount(list);
+  }
+  function emSetView(v){
+    emState.view = v;
+    document.querySelectorAll('.em-view-btn, #em-toc a').forEach(function(b){
+      var on = b.getAttribute('data-em-view') === v;
+      b.classList.toggle('on', on);
+      if(b.classList.contains('em-view-btn')) b.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+    ['wall', 'flow', 'index'].forEach(function(k){ document.getElementById('em-' + k + '-view').classList.toggle('active', k === v); });
+    var list = emFiltered();
+    if(v === 'wall'){ if(emIso) emIso.layout(); }
+    else if(v === 'flow'){ emBuildFlow(list); }
+    else if(v === 'index'){ emRenderIndex(list); }
+  }
+  function emSetVariant(v){
+    emHero.className = 'em-lb-hero' + (v === 'dark' ? '' : ' ' + v);
+    emVariantBtns.forEach(function(b){
+      var on = b.getAttribute('data-v') === v;
+      b.classList.toggle('on', on); b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  }
+  function emOpenLightbox(list, idx){
+    if(idx < 0) return;
+    emState.lbList = list; emState.lbIdx = idx;
+    emSetVariant('dark');
+    emFillLightbox();
+    emLb.hidden = false;
+    document.body.style.overflow = 'hidden';
+  }
+  function emCloseLightbox(){ emLb.hidden = true; document.body.style.overflow = ''; emState.lbIdx = -1; }
+  function emFillLightbox(){
+    var list = emState.lbList, i = emState.lbIdx; if(i < 0 || i >= list.length) return;
+    var c = list[i], zh = emIsZh();
+    emHeroImg.src = c.logo; emHeroImg.alt = c.name;
+    emVariantBtns.forEach(function(b){ b.querySelector('img').src = c.logo; b.querySelector('img').alt = c.name; });
+    document.getElementById('em-lb-name').textContent = c.name;
+    document.getElementById('em-lb-zh').textContent = c.name_zh || '';
+    document.getElementById('em-lb-desc').textContent = zh ? (c.description_zh || c.description || '') : (c.description || c.description_zh || '');
+    document.getElementById('em-lb-region').textContent = zh ? ((c.region_zh || c.region || '') + (c.region ? ' · ' + c.region : '')) : ((c.region || c.region_zh || '') + (c.region_zh ? ' · ' + c.region_zh : ''));
+    var fac = document.getElementById('em-lb-fac'); fac.className = 'em-lb-fac ' + (c.faction === 'none' ? '' : c.faction);
+    fac.querySelector('span').textContent = emFactionLabel(c.faction);
+    var link = document.getElementById('em-lb-link');
+    if(c.website){ link.style.display = 'inline-flex'; link.href = c.website; link.textContent = (zh ? '访问网站' : 'Visit website') + ' ↗'; }
+    else link.style.display = 'none';
+    document.getElementById('em-lb-pos').textContent = (i + 1) + ' / ' + list.length;
+  }
+  function initEmblems(){
+    if(emState.inited) return;
+    emState.inited = true;
+    Array.prototype.forEach.call(document.querySelectorAll('#em-chips b'), function(b){ b.textContent = emCounts[b.getAttribute('data-n')]; });
+    var sel = document.getElementById('em-country');
+    emCountryList.forEach(function(k){ var o = document.createElement('option'); o.value = k; o.textContent = k; sel.appendChild(o); });
+    var wall = document.getElementById('em-wall');
+    wall.innerHTML = emblems.map(function(c){
+      return '<button type="button" class="em-tile" data-id="' + emEsc(c.id) + '" data-fac="' + emEsc(c.faction) + '" title="' + emEsc(c.name) + '" aria-label="' + emEsc(c.name) + '">' +
+        '<span class="em-tile-in"><img loading="lazy" src="' + emEsc(c.logo) + '" alt="' + emEsc(c.name) + '"/><span class="em-dot"></span></span>' +
+        '<span class="em-cap">' + emEsc(c.name) + '</span>' +
+      '</button>';
+    }).join('');
+    emIso = new Isotope(wall, {
+      itemSelector: '.em-tile', layoutMode: 'masonry',
+      masonry: { columnWidth: 112, gutter: 12 },
+      transitionDuration: '0.35s',
+      hiddenStyle: { opacity: 0, transform: 'scale(.92)' },
+      visibleStyle: { opacity: 1, transform: 'none' }
+    });
+    wall.addEventListener('click', function(e){
+      var tile = e.target.closest('.em-tile'); if(!tile) return;
+      var list = emFiltered();
+      var idx = list.findIndex(function(c){ return c.id === tile.getAttribute('data-id'); });
+      if(idx > -1) emOpenLightbox(list, idx);
+    });
+    document.querySelectorAll('.em-view-btn, #em-toc a').forEach(function(b){ b.addEventListener('click', function(e){ if(b.tagName === 'A') e.preventDefault(); emSetView(b.getAttribute('data-em-view')); }); });
+    document.getElementById('em-flow-prev').addEventListener('click', function(){ if(emSwiper) emSwiper.slidePrev(); });
+    document.getElementById('em-flow-next').addEventListener('click', function(){ if(emSwiper) emSwiper.slideNext(); });
+    document.querySelectorAll('#em-chips .em-chip').forEach(function(btn){
+      btn.addEventListener('click', function(){
+        emState.fac = btn.getAttribute('data-fac');
+        document.querySelectorAll('#em-chips .em-chip').forEach(function(b){ b.classList.toggle('on', b === btn); });
+        emFilter();
+      });
+    });
+    sel.addEventListener('change', function(){ emState.country = sel.value; emFilter(); });
+    emVariantBtns.forEach(function(b){ b.addEventListener('click', function(){ emSetVariant(b.getAttribute('data-v')); }); });
+    document.getElementById('em-lb-close').addEventListener('click', emCloseLightbox);
+    document.getElementById('em-lb-backdrop').addEventListener('click', emCloseLightbox);
+    document.getElementById('em-lb-prev').addEventListener('click', function(){ var n = emState.lbList.length; emState.lbIdx = (emState.lbIdx - 1 + n) % n; emFillLightbox(); });
+    document.getElementById('em-lb-next').addEventListener('click', function(){ var n = emState.lbList.length; emState.lbIdx = (emState.lbIdx + 1) % n; emFillLightbox(); });
+    document.addEventListener('keydown', function(e){
+      if(emLb.hidden){
+        if(!emblemsView || !emblemsView.classList.contains('active')) return;
+        if(emState.view !== 'flow' || !emSwiper) return;
+        var t = e.target;
+        if(t && (t.tagName === 'INPUT' || t.tagName === 'SELECT' || t.tagName === 'TEXTAREA')) return;
+        if(e.key === 'ArrowLeft'){ e.preventDefault(); emSwiper.slidePrev(); }
+        if(e.key === 'ArrowRight'){ e.preventDefault(); emSwiper.slideNext(); }
+        return;
+      }
+      if(e.key === 'Escape') emCloseLightbox();
+      if(e.key === 'ArrowLeft'){ var n = emState.lbList.length; emState.lbIdx = (emState.lbIdx - 1 + n) % n; emFillLightbox(); }
+      if(e.key === 'ArrowRight'){ var n2 = emState.lbList.length; emState.lbIdx = (emState.lbIdx + 1) % n2; emFillLightbox(); }
+    });
+    emSetCount(emFiltered());
+  }
   var communityMarkers = [];
   var hoverCloseTimer = null;
   var hoverCapable = !window.matchMedia || window.matchMedia('(hover: hover)').matches;
@@ -1399,22 +1857,33 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
 
   function setView(view, updateHash){
     var isCommunities = view === 'communities';
+    var isEmblems = view === 'emblems';
     viewTabs.forEach(function(b){
       var on = b.getAttribute('data-view') === view;
       b.classList.toggle('active', on);
       b.setAttribute('aria-selected', on ? 'true' : 'false');
     });
-    projectsView.style.display = isCommunities ? 'none' : '';
+    projectsView.style.display = (isCommunities || isEmblems) ? 'none' : '';
     communitiesView.classList.toggle('active', isCommunities);
+    emblemsView.classList.toggle('active', isEmblems);
+    var catToc = document.getElementById('cat-toc');
+    var emToc = document.getElementById('em-toc');
+    if(catToc) catToc.hidden = isEmblems;
+    if(emToc) emToc.hidden = !isEmblems;
+    setContribute(isEmblems);
     if(isCommunities){
       viewSub.textContent = document.documentElement.lang === 'zh-CN' ? '地图上的 Ingress 玩家社群。' : 'Ingress player communities on the map.';
       initMap();
       map.invalidateSize();
+    } else if(isEmblems){
+      viewSub.textContent = emblemSubText();
+      initEmblems();
     } else {
       viewSub.textContent = document.documentElement.lang === 'zh-CN'
         ? '共 ' + ${total} + ' 个项目，' + ${categories.length} + ' 个分类。'
         : ${total} + ' curated projects across ' + ${categories.length} + ' categories.';
     }
+    updateSearchPlaceholder();
     if(updateHash){
       writeHash(document.documentElement.lang === 'zh-CN' ? 'zh' : 'en', parseHash().section, view);
     }
@@ -1429,19 +1898,24 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
 
   // Open the view encoded in the URL on load (e.g. #lang=en&view=communities).
   var initialView = parseHash().view;
-  if(initialView === 'projects' || initialView === 'communities') setView(initialView, false);
+  if(initialView === 'projects' || initialView === 'communities' || initialView === 'emblems') setView(initialView, false);
 
   // Keep view labels in sync when language changes
   var originalSetLang = setLang;
   setLang = function(lang, updateHash){
     originalSetLang(lang, updateHash);
     var isCommunities = communitiesView.classList.contains('active');
+    var isEmblems = emblemsView && emblemsView.classList.contains('active');
     viewSub.textContent = isCommunities
       ? (lang === 'zh' ? '地图上的 Ingress 玩家社群。' : 'Ingress player communities on the map.')
-      : (lang === 'zh' ? '共 ' + ${total} + ' 个项目，' + ${categories.length} + ' 个分类。' : ${total} + ' curated projects across ' + ${categories.length} + ' categories.');
+      : isEmblems
+        ? emblemSubText()
+        : (lang === 'zh' ? '共 ' + ${total} + ' 个项目，' + ${categories.length} + ' 个分类。' : ${total} + ' curated projects across ' + ${categories.length} + ' categories.');
     communityMarkers.forEach(function(marker){
       if(marker.isPopupOpen()) marker.getPopup().update();
     });
+    updateSearchPlaceholder();
+    setContribute(!!isEmblems);
   };
 
   // Faction (ENL/RES) and theme (dark/light) switching, persisted
