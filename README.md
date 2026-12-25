@@ -142,7 +142,7 @@ Ingress Intel Total Conversion — a browser add-on that extends the Ingress int
 
 **Links:** [Website](https://iitc.app/) · [GitHub](https://github.com/IITC-CE/ingress-intel-total-conversion)
 
-<sub>commit 2026-12-23</sub>
+<sub>commit 2026-12-24</sub>
 
 ### [Softspot Ingress](https://softspot.nl/ingress/)
 
@@ -307,6 +307,7 @@ Create Ingress agent avatars at the game's 128×128 size — choose from 9 backg
 
 **Links:** [Website](https://kofirs2634.github.io/ingress-avatar-creator/) · [GitHub](https://github.com/Kofirs2634/ingress-avatar-creator)
 
+<sub>commit 2024-07-30</sub>
 
 ### [Ingress Avatar Tester](https://pc-3d.com/JavascriptDev/ingressCanvas.html)
 
@@ -422,7 +423,7 @@ An open-source front-end for finding Ingress mission banners by place, planning 
 
 **Links:** [Website](https://www.openbanners.org/) · [GitHub](https://github.com/Gamer1120/OpenBanners)
 
-<sub>commit 2026-12-23</sub>
+<sub>commit 2026-12-24</sub>
 
 ### [Mission Banner Cropper](https://softspot.nl/ingress/bannercropper/)
 
@@ -620,6 +621,7 @@ An offline PWA that predicts Ingress glyph sequences in Normal and Overclock mod
 
 **Links:** [Website](https://szres.github.io/glyph-predict-pwa/) · [Project page](https://tecnico.cc/en/project/glyph-predict-pwa/) · [GitHub](https://github.com/szres/glyph-predict-pwa)
 
+<sub>commit 2026-07-20</sub>
 
 ## Bots & Automation
 
@@ -681,6 +683,7 @@ A Telegram bot that shares Ingress almanac entries tied to recurring in-game eve
 
 **Links:** [Website](https://tecnico.cc/en/project/ingress-laohuangli/) · [GitHub](https://github.com/szres/ingress-laohuangli) · [Telegram](https://t.me/ingress_laohuangli_bot)
 
+<sub>commit 2026-07-17</sub>
 
 ## Collections
 
@@ -722,6 +725,7 @@ Generate a two-colour 3D-printable Ingress biocard (63 × 88 mm) with a custom n
 
 **Links:** [Website](https://tecnico.cc/en/project/ingress-biocard-3d/) · [GitHub](https://github.com/Nigh/ingress-biocard-3D)
 
+<sub>commit 2026-10-14</sub>
 
 ## Puzzles
 

@@ -142,7 +142,7 @@ Ingress Intel Total Conversion——扩展 Ingress 情报地图的浏览器插�
 
 **链接:** [网站](https://iitc.app/) · [GitHub](https://github.com/IITC-CE/ingress-intel-total-conversion)
 
-<sub>最新提交 2026-12-23</sub>
+<sub>最新提交 2026-12-24</sub>
 
 ### [Softspot Ingress](https://softspot.nl/ingress/)
 
@@ -307,6 +307,7 @@ _2 个项目_
 
 **链接:** [网站](https://kofirs2634.github.io/ingress-avatar-creator/) · [GitHub](https://github.com/Kofirs2634/ingress-avatar-creator)
 
+<sub>最新提交 2024-07-30</sub>
 
 ### [Ingress Avatar Tester](https://pc-3d.com/JavascriptDev/ingressCanvas.html)
 
@@ -422,7 +423,7 @@ _5 个项目_
 
 **链接:** [网站](https://www.openbanners.org/) · [GitHub](https://github.com/Gamer1120/OpenBanners)
 
-<sub>最新提交 2026-12-23</sub>
+<sub>最新提交 2026-12-24</sub>
 
 ### [Mission Banner Cropper](https://softspot.nl/ingress/bannercropper/)
 
@@ -620,6 +621,7 @@ iOS 工具，在每次入侵后读取物品面板、统计获得的物资并保�
 
 **链接:** [网站](https://szres.github.io/glyph-predict-pwa/) · [介绍页](https://tecnico.cc/en/project/glyph-predict-pwa/) · [GitHub](https://github.com/szres/glyph-predict-pwa)
 
+<sub>最新提交 2026-07-20</sub>
 
 ## 机器人与自动化
 
@@ -681,6 +683,7 @@ Telegram 机器人，每天提醒 Ingress 玩家入侵（hack），帮助保持 
 
 **链接:** [网站](https://tecnico.cc/en/project/ingress-laohuangli/) · [GitHub](https://github.com/szres/ingress-laohuangli) · [Telegram](https://t.me/ingress_laohuangli_bot)
 
+<sub>最新提交 2026-07-17</sub>
 
 ## 藏品
 
@@ -722,6 +725,7 @@ Ingress 实体周边与收藏卡数据库。
 
 **链接:** [网站](https://tecnico.cc/en/project/ingress-biocard-3d/) · [GitHub](https://github.com/Nigh/ingress-biocard-3D)
 
+<sub>最新提交 2026-10-14</sub>
 
 ## 解谜
 
