@@ -142,7 +142,7 @@ Ingress Intel Total Conversion — a browser add-on that extends the Ingress int
 
 **Links:** [Website](https://iitc.app/) · [GitHub](https://github.com/IITC-CE/ingress-intel-total-conversion)
 
-<sub>commit 2026-12-24</sub>
+<sub>commit 2026-12-25</sub>
 
 ### [Softspot Ingress](https://softspot.nl/ingress/)
 
@@ -547,7 +547,7 @@ A forked and internationalized build of the Shards Map, with translated interfac
 
 **Links:** [Website](https://shards.ingress.observer/) · [GitHub](https://github.com/g0ddag/ingress-shards-i18n)
 
-<sub>commit 2026-12-21</sub>
+<sub>commit 2026-12-25</sub>
 
 ## Events: First Saturday
 
@@ -635,7 +635,7 @@ A Telegram group entry verifier using a Mini App and image question to block spa
 
 **Links:** [GitHub](https://github.com/g0ddag/xm-gatekeeper) · [Telegram](https://t.me/XMGatekeeperBot)
 
-<sub>commit 2026-12-21</sub>
+<sub>commit 2026-12-25</sub>
 
 ### [ING-reCAPTCHA](https://github.com/szres/ING-reCAPTCHA)
 

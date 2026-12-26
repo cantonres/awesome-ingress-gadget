@@ -142,7 +142,7 @@ Ingress Intel Total Conversion——扩展 Ingress 情报地图的浏览器插�
 
 **链接:** [网站](https://iitc.app/) · [GitHub](https://github.com/IITC-CE/ingress-intel-total-conversion)
 
-<sub>最新提交 2026-12-24</sub>
+<sub>最新提交 2026-12-25</sub>
 
 ### [Softspot Ingress](https://softspot.nl/ingress/)
 
@@ -547,7 +547,7 @@ _2 个项目_
 
 **链接:** [网站](https://shards.ingress.observer/) · [GitHub](https://github.com/g0ddag/ingress-shards-i18n)
 
-<sub>最新提交 2026-12-21</sub>
+<sub>最新提交 2026-12-25</sub>
 
 ## 活动：首周六
 
@@ -635,7 +635,7 @@ _6 个项目_
 
 **链接:** [GitHub](https://github.com/g0ddag/xm-gatekeeper) · [Telegram](https://t.me/XMGatekeeperBot)
 
-<sub>最新提交 2026-12-21</sub>
+<sub>最新提交 2026-12-25</sub>
 
 ### [ING-reCAPTCHA](https://github.com/szres/ING-reCAPTCHA)
 
