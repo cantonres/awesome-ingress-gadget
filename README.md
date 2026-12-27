@@ -142,7 +142,7 @@ Ingress Intel Total Conversion — a browser add-on that extends the Ingress int
 
 **Links:** [Website](https://iitc.app/) · [GitHub](https://github.com/IITC-CE/ingress-intel-total-conversion)
 
-<sub>commit 2026-12-25</sub>
+<sub>commit 2026-12-26</sub>
 
 ### [Softspot Ingress](https://softspot.nl/ingress/)
 
