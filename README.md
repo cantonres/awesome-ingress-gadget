@@ -848,6 +848,7 @@ Thanks to everyone who helped improve this list. PR authors are shown with their
 - <img src="https://github.com/Xyinkl.png?size=48" width="32" height="32" alt="@Xyinkl"> [@Xyinkl](https://github.com/Xyinkl)
 - <img src="https://github.com/ReiiNoki.png?size=48" width="32" height="32" alt="@ReiiNoki"> [@ReiiNoki](https://github.com/ReiiNoki)
 - <img src="https://github.com/XClear0.png?size=48" width="32" height="32" alt="@XClear0"> [@XClear0](https://github.com/XClear0)
+- [@AgentDiary](https://t.me/AgentDiary) (Telegram)
 
 ## Changelog
 
@@ -857,6 +858,7 @@ Thanks to everyone who helped improve this list. PR authors are shown with their
 
 - **Twenty-seven more Regional Communities** were added from the Telegram community index (@IngressIndex): Fujian Resistance, Enlightened Hangzhou, Ingress Nanjing, Enlightened Shandong, Shandong Resistance, Shanghai Resistance, Enlightened Shenyang, Suzhou Resistance (RES Soochow), Taichung Resistance, Enlightened Tamil Nadu, Enlightened Spain, Enlightened Portugal (ENL.PT), Resistance Rijnmond, Enlightened Poland, Enlightened Pomorskie, Belarus Enlightened, Belarus Resistance, Enlightened Russia, Enlightened Saint Petersburg, Enlightened Tolyatti, Ohio Resistance, Enlightened Mexico (ENLMX), Resistência Brasil (RESBR), Academia IRPI, Resistencia Perú, Enlightened Colombia (ILUMINADOS) and ETP - Noticias Ingress — Shandong, Belarus and Mexico pair their two factions on one marker (Mexico Resistance now shares the Mexico marker with Enlightened Mexico).
 - **Fifteen more Regional Communities** were added from Facebook and Instagram: Enlightened Switzerland (Central Switzerland), Enlightened Netherlands, Enlightened Sri Lanka, Enlightened Amsterdam, Enlightened Team Peru, Enlightened Bulgaria, Ingress Vancouver Island Enlightened (IVIE), Austin Enlightened, Enlightened South Africa, Canberra Enlightened, Colorado Enlightened, Enlightened Stockholm, Enlightened Erfurt, Queensland Enlightened and Enlightened Malang — Sri Lanka, Peru, Austin and Stockholm now pair their two factions on one marker.
+- **Foshan Resistance and Foshan Enlightened** were added as a paired marker in Foshan, Guangdong; both logos were contributed by [@AgentDiary](https://t.me/AgentDiary), and the two communities have no public link yet.
 
 ### Changed
 
