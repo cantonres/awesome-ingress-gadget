@@ -123,7 +123,7 @@ The asset will then be removed from `assets/`, `docs/assets/` and the generated 
 | `assets/singapore-resistance.png` | Singapore Resistance | [site](https://www.resistance.sg/) | Site favicon from resistance.sg, used for identification only |
 | `assets/ukraine-resistance.png` | Ukraine Resistance | [site](http://resistance.com.ua/) | Site favicon from resistance.com.ua, used for identification only |
 | `assets/indonesia-enlightened.png` | Enlightened Indonesia (ENL ID) | [site](https://enl.web.id/) | Site apple-touch-icon from enl.web.id, used for identification only |
-| `assets/uk-enlightened.png` | Enlightened UK | [site](https://enlighteneduk.blog/) | Page avatar from facebook.com/EnlightenedUK, used for identification only |
+| `assets/uk-enlightened.png` | Enlightened UK | [site](https://enlighteneduk.blog/) | Telegram channel avatar from t.me/enlightenedUK, used for identification only |
 | `assets/italy-augmented-society.png` | Augmented Society Italia | [site](https://augmentedsociety.it/en/ingress-2/) | Site icon from augmentedsociety.it, used for identification only |
 | `assets/wa-resistance.png` | WA Resistance | [site](https://www.waresist.com/) | Site favicon from waresist.com, used for identification only |
 | `assets/philippines-enlightened.png` | Enlightened Philippines (ENLPH) | [site](https://enl.ph/) | Site logo from enl.ph (enlph_v2.png), used for identification only |
@@ -182,7 +182,7 @@ The asset will then be removed from `assets/`, `docs/assets/` and the generated 
 | `assets/puget-sound-resistance.png` | Puget Sound Resistance | [site](https://pugetsoundresistance.com/) | Logo from pugetsoundresistance.com, used for identification only |
 | `assets/bay-area-resistance.png` | Bay Area Resistance (BAR) | [site](http://sfbay.resists.org/) | Map graphic from sfbay.resists.org, used for identification only |
 | `assets/satx-resistance.png` | SATX Resistance | [site](https://satxresist.com/) | Logo from satxresist.com, used for identification only |
-| `assets/uk-resistance.png` | ResistanceUK | [site](https://x.com/Resistance_UK) | X avatar from x.com/Resistance_UK, used for identification only |
+| `assets/uk-resistance.png` | ResistanceUK | [site](https://x.com/Resistance_UK) | Telegram channel avatar from t.me/JoinUKResistance, used for identification only |
 | `assets/france-resistance.png` | Ingress #Résistance France | [site](https://resfr.eu/) | X avatar from x.com/ResFrance, used for identification only |
 | `assets/yamagata-resistance.png` | Ingress Resistance YAMAGATA | [site](https://x.com/ingressy) | X avatar from x.com/ingressy, used for identification only |
 | `assets/silesia-resistance.png` | Ingress Resistance Silesia | [site](https://x.com/IngressSilesia) | X avatar from x.com/IngressSilesia, used for identification only |
@@ -199,11 +199,53 @@ The asset will then be removed from `assets/`, `docs/assets/` and the generated 
 | `assets/clockwork-resistance.png` | Clockwork Resistance | [site](https://www.facebook.com/ClockworkResistance/) | Page avatar from facebook.com/ClockworkResistance, used for identification only |
 | `assets/finland-enlightened.png` | Ingress Enlightened Finland | [site](https://www.facebook.com/enlightenedfinland/) | Page avatar from facebook.com/enlightenedfinland, used for identification only |
 | `assets/atx-resistance.png` | ATX Resistance | [site](https://atxresistance.com/) | Logo from atxresistance.com, used for identification only |
+| `assets/fujian-resistance.png` | Fujian Resistance | [site](https://t.me/FJRES) | Telegram channel avatar from t.me/FJRES, used for identification only |
+| `assets/hangzhou-enlightened.png` | Enlightened Hangzhou | [site](https://t.me/enlhangzhou) | Telegram channel avatar from t.me/enlhangzhou, used for identification only |
+| `assets/nanjing-enlightened.png` | Ingress Nanjing | [site](https://t.me/ingressnj) | Telegram channel avatar from t.me/ingressnj, used for identification only |
+| `assets/shandong-enlightened.png` | Enlightened Shandong | [site](https://t.me/sd_enl) | Telegram channel avatar from t.me/sd_enl, used for identification only |
+| `assets/shandong-resistance.png` | Shandong Resistance | [site](https://t.me/ingressshandong) | Telegram channel avatar from t.me/ingressshandong, used for identification only |
+| `assets/shanghai-resistance.png` | Shanghai Resistance | [site](https://t.me/IngressResS) | Telegram channel avatar from t.me/IngressResS, used for identification only |
+| `assets/shenyang-enlightened.png` | Enlightened Shenyang | [site](https://t.me/SY_Enl) | Telegram channel avatar from t.me/SY_Enl, used for identification only |
+| `assets/suzhou-resistance.png` | Suzhou Resistance (RES Soochow) | [site](https://t.me/ressuzhou) | Telegram channel avatar from t.me/ressuzhou, used for identification only |
+| `assets/taichung-resistance.png` | Taichung Resistance | [site](https://t.me/taichungRES) | Telegram channel avatar from t.me/taichungRES, used for identification only |
+| `assets/tamil-nadu-enlightened.png` | Enlightened Tamil Nadu | [site](http://enlightenedtamilnadu.blogspot.com/) | Telegram channel avatar from t.me/EnlightenedTamilnadu, used for identification only |
+| `assets/spain-enlightened.png` | Enlightened Spain | [site](https://t.me/spaingress) | Telegram channel avatar from t.me/spaingress, used for identification only |
+| `assets/portugal-enlightened.png` | Enlightened Portugal (ENL.PT) | [site](https://t.me/enlpt) | Telegram channel avatar from t.me/enlpt, used for identification only |
+| `assets/rijnmond-resistance.png` | Resistance Rijnmond | [site](https://t.me/ResistanceNL) | Telegram channel avatar from t.me/ResistanceNL, used for identification only |
+| `assets/poland-enlightened.png` | Enlightened Poland | [site](https://t.me/ENLPolska) | Telegram channel avatar from t.me/ENLPolska, used for identification only |
+| `assets/pomorskie-enlightened.png` | Enlightened Pomorskie | [site](https://t.me/enlpomorskie) | Telegram channel avatar from t.me/enlpomorskie, used for identification only |
+| `assets/belarus-enlightened.png` | Belarus Enlightened | [site](https://t.me/BelEnlightened) | Telegram channel avatar from t.me/BelEnlightened, used for identification only |
+| `assets/belarus-resistance.png` | Belarus Resistance | [site](https://t.me/ResistanceBelarus) | Telegram channel avatar from t.me/ResistanceBelarus, used for identification only |
+| `assets/russia-enlightened.png` | Enlightened Russia | [site](https://t.me/IERussia) | Telegram channel avatar from t.me/IERussia, used for identification only |
+| `assets/saint-petersburg-enlightened.png` | Enlightened Saint Petersburg | [site](https://t.me/iespb) | Telegram channel avatar from t.me/iespb, used for identification only |
+| `assets/tolyatti-enlightened.png` | Enlightened Tolyatti | [site](https://t.me/EnlTLT) | Telegram channel avatar from t.me/EnlTLT, used for identification only |
+| `assets/ohio-resistance.png` | Ohio Resistance | [site](https://t.me/JoinOhioResistance) | Telegram channel avatar from t.me/JoinOhioResistance, used for identification only |
+| `assets/mexico-enlightened.png` | Enlightened Mexico (ENLMX) | [site](https://t.me/ENLMX) | Telegram channel avatar from t.me/ENLMX, used for identification only |
+| `assets/brazil-resistance.png` | Resistência Brasil (RESBR) | [site](https://t.me/resbr) | Telegram channel avatar from t.me/resbr, used for identification only |
+| `assets/piracuruca-resistance.png` | Academia IRPI | [site](https://t.me/IngressRESPI) | Telegram channel avatar from t.me/IngressRESPI, used for identification only |
+| `assets/peru-resistance.png` | Resistencia Perú | [site](https://t.me/ResPe_2012) | Telegram channel avatar from t.me/ResPe_2012, used for identification only |
+| `assets/colombia-enlightened.png` | Enlightened Colombia (ILUMINADOS) | [site](https://t.me/ENLCOL) | Telegram channel avatar from t.me/ENLCOL, used for identification only |
+| `assets/latin-america-enlightened.png` | ETP - Noticias Ingress | [site](https://t.me/IUETP) | Telegram channel avatar from t.me/IUETP, used for identification only |
+| `assets/switzerland-enlightened.png` | Ingress: Enlightened Switzerland | [site](https://www.facebook.com/IngressCH/) | Facebook page avatar from facebook.com/IngressCH, used for identification only |
+| `assets/netherlands-enlightened.png` | Ingress Enlightened Netherlands | [site](https://www.facebook.com/enlnl/) | Facebook page avatar from facebook.com/enlnl, used for identification only |
+| `assets/sri-lanka-enlightened.png` | Ingress Sri Lanka - Enlightened LK | [site](https://www.facebook.com/EnlightenedLK/) | Facebook page avatar from facebook.com/EnlightenedLK, used for identification only |
+| `assets/amsterdam-enlightened.png` | Ingress Enlightened Amsterdam | [site](https://www.facebook.com/IngressEnlightenedAmsterdam/) | Facebook page avatar from facebook.com/IngressEnlightenedAmsterdam, used for identification only |
+| `assets/peru-enlightened.png` | Ingress Enlightened Team Peru | [site](https://www.facebook.com/enlteamperu/) | Facebook page avatar from facebook.com/enlteamperu, used for identification only |
+| `assets/bulgaria-enlightened.png` | Ingress Enlightened Bulgaria | [site](https://www.facebook.com/groups/EnlBulgaria/) | Telegram channel avatar from t.me/EnlBG, used for identification only |
+| `assets/vancouver-island-enlightened.png` | Ingress Vancouver Island Enlightened - IVIE | [site](https://www.facebook.com/IngressVIE/) | Facebook page avatar from facebook.com/IngressVIE, used for identification only |
+| `assets/austin-enlightened.png` | Austin Enlightened - Ingress | [site](https://www.facebook.com/austinenl/) | Facebook page avatar from facebook.com/austinenl, used for identification only |
+| `assets/south-africa-enlightened.png` | Ingress Enlightened South Africa | [site](https://www.facebook.com/EnlightenedZA/) | Facebook page avatar from facebook.com/EnlightenedZA, used for identification only |
+| `assets/canberra-enlightened.png` | Canberra Enlightened | [site](https://www.facebook.com/ENLCanberra/) | Facebook page avatar from facebook.com/ENLCanberra, used for identification only |
+| `assets/colorado-enlightened.png` | Colorado Enlightened Ingress | [site](https://www.facebook.com/coloenlightened/) | Facebook page avatar from facebook.com/coloenlightened, used for identification only |
+| `assets/stockholm-enlightened.png` | Ingress Enlightened Stockholm | [site](https://www.facebook.com/EnlightenedStockholm/) | Facebook page avatar from facebook.com/EnlightenedStockholm, used for identification only |
+| `assets/erfurt-enlightened.png` | Ingress Enlightened Erfurt | [site](https://www.facebook.com/IngressEnlightenedErfurt/) | Facebook page avatar from facebook.com/IngressEnlightenedErfurt, used for identification only |
+| `assets/queensland-enlightened.png` | Queensland Enlightened | [site](https://www.facebook.com/QLDEnlightened/) | Facebook page avatar from facebook.com/QLDEnlightened, used for identification only |
+| `assets/malang-enlightened.png` | Enlightened Malang | [site](https://www.instagram.com/enl_malang/) | Facebook page avatar from facebook.com/enl.malang, used for identification only |
 | `assets/favicon.svg` | Awesome Ingress Gadget | Original artwork | Original artwork of this repository (MIT) |
 
 ## Notes / 说明
 
-- 166 assets are listed. 46 of them are shown as identifying use only: no licence for the artwork itself has been confirmed with the owner.
+- 208 assets are listed. 46 of them are shown as identifying use only: no licence for the artwork itself has been confirmed with the owner.
 - Several icons are a project's own favicon or Open Graph image. Where the source site states a licence or usage terms for its artwork, those terms govern; this table does not override them.
 - `smurfling-guide.ico` is the generic favicon that the site itself declares as its icon.
 - **For contributors:** when a pull request adds or replaces an image, add or update its row here in the same pull request, with the source URL. The pull request check does not verify this table automatically.
