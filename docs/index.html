@@ -179,27 +179,29 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
 .em-pane{display:none}
 .em-pane.active{display:block}
 #em-wall{position:relative;min-height:160px}
+:root{--em-frame-bg:linear-gradient(180deg,#171b24 0%,#0e1117 100%);--em-frame-ink:#eef0f4;--em-frame-muted:#9aa1b0;--em-cap-bg:linear-gradient(180deg,transparent,rgba(6,7,10,.92) 62%);--em-frame-shadow:0 24px 40px -30px rgba(0,0,0,.6);--em-hover-shadow:0 14px 26px -20px rgba(0,0,0,.6)}
+html[data-theme="light"]{--em-frame-bg:linear-gradient(180deg,#ffffff 0%,#edf1f6 100%);--em-frame-ink:#1a1f26;--em-frame-muted:#4a5561;--em-cap-bg:linear-gradient(180deg,transparent,rgba(255,255,255,.96) 62%);--em-frame-shadow:0 24px 40px -30px rgba(16,24,40,.18);--em-hover-shadow:0 14px 26px -20px rgba(16,24,40,.28)}
 .em-tile{width:112px;height:112px;margin:0;padding:0;border:0;background:transparent;cursor:pointer;display:block;position:relative;border-radius:14px;overflow:hidden;transition:transform .18s cubic-bezier(.2,.8,.2,1)}
-.em-tile-in{position:absolute;inset:0;border-radius:14px;border:1px solid var(--border);background:linear-gradient(180deg,#171b24 0%,#0e1117 100%);display:flex;align-items:center;justify-content:center;transition:border-color .18s ease,box-shadow .18s ease}
+.em-tile-in{position:absolute;inset:0;border-radius:14px;border:1px solid var(--border);background:var(--em-frame-bg);display:flex;align-items:center;justify-content:center;transition:border-color .18s ease,box-shadow .18s ease}
 .em-tile img{width:64%;height:64%;object-fit:contain;transition:transform .24s ease}
 .em-tile:hover{transform:translateY(-2px)}
-.em-tile:hover .em-tile-in{border-color:var(--accent);box-shadow:0 14px 26px -20px rgba(0,0,0,.6)}
+.em-tile:hover .em-tile-in{border-color:var(--accent);box-shadow:var(--em-hover-shadow)}
 .em-tile:hover img{transform:scale(1.03)}
 .em-tile .em-dot{position:absolute;top:8px;right:8px;width:5px;height:5px;border-radius:50%;opacity:.85}
 .em-tile[data-fac="res"] .em-dot{background:#0991fd}
 .em-tile[data-fac="enl"] .em-dot{background:#3ad45a}
-.em-tile .em-cap{position:absolute;left:0;right:0;bottom:0;padding:16px 6px 6px;text-align:center;font-size:10px;line-height:1.3;color:#eef0f4;opacity:0;transform:translateY(3px);background:linear-gradient(180deg,transparent,rgba(6,7,10,.92) 62%);transition:opacity .18s ease,transform .18s ease;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;pointer-events:none}
+.em-tile .em-cap{position:absolute;left:0;right:0;bottom:0;padding:16px 6px 6px;text-align:center;font-size:10px;line-height:1.3;color:var(--em-frame-ink);opacity:0;transform:translateY(3px);background:var(--em-cap-bg);transition:opacity .18s ease,transform .18s ease;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;pointer-events:none}
 .em-tile:hover .em-cap{opacity:.95;transform:none}
 .em-empty{color:var(--muted);font-size:13px;padding:40px 0;text-align:center}
 .em-swiper{width:100%;height:420px;overflow:hidden;cursor:grab}
 .em-swiper:active{cursor:grabbing}
 .em-slide{width:250px;height:300px;display:flex;align-items:center;justify-content:center}
-.em-plate{position:relative;width:250px;height:250px;border-radius:18px;display:flex;align-items:center;justify-content:center;background:linear-gradient(180deg,#171b24 0%,#0e1117 100%);border:1px solid var(--border);box-shadow:0 24px 40px -30px rgba(0,0,0,.6);transition:border-color .18s ease}
+.em-plate{position:relative;width:250px;height:250px;border-radius:18px;display:flex;align-items:center;justify-content:center;background:var(--em-frame-bg);border:1px solid var(--border);box-shadow:var(--em-frame-shadow);transition:border-color .18s ease}
 .swiper-slide-active .em-plate{border-color:var(--accent)}
 .em-plate img{width:62%;height:62%;object-fit:contain;pointer-events:none;transition:transform .24s ease}
 .swiper-slide-active:hover .em-plate img{transform:scale(1.02)}
-.em-name{position:absolute;left:16px;right:16px;bottom:14px;text-align:center;font-size:11px;color:#9aa1b0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.swiper-slide-active .em-name{color:#eef0f4}
+.em-name{position:absolute;left:16px;right:16px;bottom:14px;text-align:center;font-size:11px;color:var(--em-frame-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.swiper-slide-active .em-name{color:var(--em-frame-ink)}
 .em-flow-bar{display:flex;align-items:center;justify-content:center;gap:14px;font-family:var(--font-mono);font-size:11px;color:var(--muted)}
 .em-flow-btn{width:36px;height:36px;border-radius:50%;border:1px solid var(--border);background:transparent;color:var(--muted);cursor:pointer;font-size:14px;line-height:1}
 .em-flow-btn:hover{color:var(--fg);border-color:var(--accent)}
@@ -1473,7 +1475,7 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
           <button type="button" class="em-flow-btn" id="em-flow-prev" aria-label="Previous">←</button>
           <span class="em-flow-pos" id="em-flow-pos">— / —</span>
           <button type="button" class="em-flow-btn" id="em-flow-next" aria-label="Next">→</button>
-          <span data-en="Drag · wheel · ← →" data-zh="拖动 · 滚轮 · ← →">Drag · wheel · ← →</span>
+          <span data-en="Drag · wheel · ← → · Enter" data-zh="拖动 · 滚轮 · ← → · Enter">Drag · wheel · ← → · Enter</span>
         </div>
       </div>
       <div class="em-pane" id="em-index-view"><div id="em-index"></div></div>
@@ -1911,6 +1913,12 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
         if(t && (t.tagName === 'INPUT' || t.tagName === 'SELECT' || t.tagName === 'TEXTAREA')) return;
         if(e.key === 'ArrowLeft'){ e.preventDefault(); emSwiper.slidePrev(); }
         if(e.key === 'ArrowRight'){ e.preventDefault(); emSwiper.slideNext(); }
+        if(e.key === 'Enter'){
+          var tag = t && t.tagName;
+          if(tag === 'BUTTON' || tag === 'A') return;
+          var list = emFiltered();
+          if(emSwiper && list.length){ e.preventDefault(); emOpenLightbox(list, emSwiper.activeIndex); }
+        }
         return;
       }
       if(e.key === 'Escape') emCloseLightbox();
