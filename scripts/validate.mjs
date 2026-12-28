@@ -155,7 +155,7 @@ export function validateCommunities(data, fileExists) {
     for (const field of ['name', 'name_zh']) {
       if (!isText(community[field])) errors.push(`${where}: "${field}" is required`);
     }
-    if (!isHttpUrl(community.website)) {
+    if (community.website !== undefined && community.website !== '' && !isHttpUrl(community.website)) {
       errors.push(`${where}: "website" must be an http(s) URL`);
     }
     checkAsset(community.logo, where, 'logo', fileExists, errors);

@@ -1,10 +1,21 @@
 {
   "pullRequests": [
-    { "login": "ChestnutLUO" }
+    {
+      "login": "ChestnutLUO"
+    }
   ],
   "submissions": [
-    { "login": "Xyinkl" },
-    { "login": "ReiiNoki" },
-    { "login": "XClear0" }
+    {
+      "login": "Xyinkl"
+    },
+    {
+      "login": "ReiiNoki"
+    },
+    {
+      "login": "XClear0"
+    },
+    {
+      "telegram": "AgentDiary"
+    }
   ]
 }

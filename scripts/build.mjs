@@ -164,6 +164,7 @@ const CHANGELOG = {
     '',
     '- **Twenty-seven more Regional Communities** were added from the Telegram community index (@IngressIndex): Fujian Resistance, Enlightened Hangzhou, Ingress Nanjing, Enlightened Shandong, Shandong Resistance, Shanghai Resistance, Enlightened Shenyang, Suzhou Resistance (RES Soochow), Taichung Resistance, Enlightened Tamil Nadu, Enlightened Spain, Enlightened Portugal (ENL.PT), Resistance Rijnmond, Enlightened Poland, Enlightened Pomorskie, Belarus Enlightened, Belarus Resistance, Enlightened Russia, Enlightened Saint Petersburg, Enlightened Tolyatti, Ohio Resistance, Enlightened Mexico (ENLMX), Resistência Brasil (RESBR), Academia IRPI, Resistencia Perú, Enlightened Colombia (ILUMINADOS) and ETP - Noticias Ingress — Shandong, Belarus and Mexico pair their two factions on one marker (Mexico Resistance now shares the Mexico marker with Enlightened Mexico).',
     '- **Fifteen more Regional Communities** were added from Facebook and Instagram: Enlightened Switzerland (Central Switzerland), Enlightened Netherlands, Enlightened Sri Lanka, Enlightened Amsterdam, Enlightened Team Peru, Enlightened Bulgaria, Ingress Vancouver Island Enlightened (IVIE), Austin Enlightened, Enlightened South Africa, Canberra Enlightened, Colorado Enlightened, Enlightened Stockholm, Enlightened Erfurt, Queensland Enlightened and Enlightened Malang — Sri Lanka, Peru, Austin and Stockholm now pair their two factions on one marker.',
+    '- **Foshan Resistance and Foshan Enlightened** were added as a paired marker in Foshan, Guangdong; both logos were contributed by [@AgentDiary](https://t.me/AgentDiary), and the two communities have no public link yet.',
     '',
     '### Changed',
     '',
@@ -356,6 +357,7 @@ const CHANGELOG = {
     '',
     '- **自 Telegram 社群索引（@IngressIndex）新增 27 个地区社群**：福建抵抗军、杭州启蒙军、南京启蒙军、山东启蒙军、山东抵抗军、上海抵抗军、沈阳启蒙军、苏州抵抗军（RES Soochow）、台中抵抗军、泰米尔纳德启蒙军、西班牙启蒙军、葡萄牙启蒙军（ENL.PT）、赖恩蒙德抵抗军、波兰启蒙军、波美拉尼亚启蒙军、白俄罗斯启蒙军、白俄罗斯抵抗军、俄罗斯启蒙军、圣彼得堡启蒙军、托里亚蒂启蒙军、俄亥俄抵抗军、墨西哥启蒙军（ENLMX）、巴西抵抗军（RESBR）、皮拉库鲁卡抵抗军（Academia IRPI）、秘鲁抵抗军、哥伦比亚启蒙军（ILUMINADOS）与拉美启蒙军资讯（ETP）——山东、白俄罗斯与墨西哥的双方阵营共用同一标记（墨西哥抵抗军现与墨西哥启蒙军共用墨西哥标记）。',
     '- **自 Facebook 与 Instagram 新增 15 个地区社群**：瑞士中部启蒙军、荷兰启蒙军、斯里兰卡启蒙军、阿姆斯特丹启蒙军、秘鲁启蒙军（ENL Team Peru）、保加利亚启蒙军、温哥华岛启蒙军（IVIE）、奥斯汀启蒙军、南非启蒙军、堪培拉启蒙军、科罗拉多启蒙军、斯德哥尔摩启蒙军、埃尔福特启蒙军、昆士兰启蒙军与玛琅启蒙军——斯里兰卡、秘鲁、奥斯汀与斯德哥尔摩的双方阵营现共用同一标记。',
+    '- **新增佛山抵抗军与佛山启蒙军**，两者共用广东佛山的同一标记；两枚图标由 [@AgentDiary](https://t.me/AgentDiary) 投稿，两个社群暂无公开链接。',
     '',
     '### 变更',
     '',
@@ -658,9 +660,11 @@ function buildReadme(lang) {
   if (contributors.submissions?.length) {
     lines.push(`**${t.contributedDirectly}**`);
     lines.push('');
-    lines.push(contributors.submissions.map((c) =>
-      `- <img src="https://github.com/${c.login}.png?size=48" width="32" height="32" alt="@${c.login}"> [@${c.login}](https://github.com/${c.login})`
-    ).join('\n'));
+    lines.push(contributors.submissions.map((c) => {
+      if (c.login) return `- <img src="https://github.com/${c.login}.png?size=48" width="32" height="32" alt="@${c.login}"> [@${c.login}](https://github.com/${c.login})`;
+      if (c.telegram) return `- [@${c.telegram}](https://t.me/${c.telegram}) (Telegram)`;
+      return '';
+    }).filter(Boolean).join('\n'));
     lines.push('');
   }
   lines.push(`## ${t.changelog}`);
@@ -700,7 +704,7 @@ function communitiesForScript() {
     faction: community.faction || null,
     name: community.name,
     name_zh: community.name_zh,
-    website: safeUrl(community.website),
+    website: community.website ? safeUrl(community.website) : '',
     logo: imageSrc(community.logo),
     lat: community.position.lat,
     lng: community.position.lng
@@ -724,7 +728,7 @@ function emblemsForScript() {
     id: community.id,
     name: community.name,
     name_zh: community.name_zh,
-    website: safeUrl(community.website),
+    website: community.website ? safeUrl(community.website) : '',
     logo: imageSrc(community.logo),
     faction: inferFaction(community),
     group: community.group || '',
@@ -895,7 +899,7 @@ export function buildFeed(lang, limit = FEED_ITEM_LIMIT) {
         name: community.name,
         date,
         title: `${isZh ? community.name_zh : community.name} — ${communitiesTitle}`,
-        link: safeUrl(community.website),
+        link: community.website ? safeUrl(community.website) : `${site}#lang=${lang}&view=communities`,
         guid: `${site}#community-${community.id}`,
         description: isZh ? community.description_zh : community.description,
         categories: [communitiesTitle]
@@ -1791,14 +1795,16 @@ html[data-theme="light"]{--em-frame-bg:linear-gradient(180deg,#ffffff 0%,#edf1f6
     logo.alt = name + ' logo';
     var title = document.createElement('strong');
     title.textContent = name;
-    var link = document.createElement('a');
-    link.href = community.website;
-    link.target = '_blank';
-    link.rel = 'noopener';
-    link.textContent = (zh ? '访问网站' : 'Visit website') + ' ↗';
     wrap.appendChild(logo);
     wrap.appendChild(title);
-    wrap.appendChild(link);
+    if (community.website) {
+      var link = document.createElement('a');
+      link.href = community.website;
+      link.target = '_blank';
+      link.rel = 'noopener';
+      link.textContent = (zh ? '访问网站' : 'Visit website') + ' ↗';
+      wrap.appendChild(link);
+    }
     return wrap;
   }
 

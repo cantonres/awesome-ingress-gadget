@@ -160,6 +160,7 @@ test('community problems are reported', () => {
   expectError(validateCommunities({ communities: [validCommunity({ position: { lat: 123, lng: 0 } })] }, allFilesExist), /position\.lat/);
   expectError(validateCommunities({ communities: [validCommunity({ position: { lat: 0 } })] }, allFilesExist), /position\.lng/);
   expectError(validateCommunities({ communities: [validCommunity({ website: 'cantonres.com' })] }, allFilesExist), /"website"/);
+  assert.deepEqual(validateCommunities({ communities: [validCommunity({ website: undefined })] }, allFilesExist), []);
   expectError(validateCommunities({ communities: [validCommunity()] }, () => false), /logo file not found/);
   expectError(validateCommunities({ communities: [validCommunity(), validCommunity()] }, allFilesExist), /duplicate community id/);
   expectError(validateCommunities({}, allFilesExist), /"communities" must be an array/);

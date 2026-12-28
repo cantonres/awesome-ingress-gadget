@@ -1794,6 +1794,34 @@
       "description": "The Ingress Enlightened community in Malang, East Java, Indonesia.",
       "description_zh": "印度尼西亚东爪哇省玛琅的 Ingress 启蒙军社群。",
       "added": "2026-12-28"
+    },
+    {
+      "id": "foshan-resistance",
+      "group": "foshan",
+      "faction": "res",
+      "name": "Foshan Resistance",
+      "name_zh": "佛山抵抗军",
+      "logo": "assets/foshan-resistance.png",
+      "position": { "lat": 23.0215, "lng": 113.1214 },
+      "region": "Foshan, Guangdong, China",
+      "region_zh": "中国广东佛山",
+      "description": "The Ingress Resistance community in Foshan, Guangdong, China.",
+      "description_zh": "中国广东佛山的 Ingress 抵抗军社群。",
+      "added": "2026-12-28"
+    },
+    {
+      "id": "foshan-enlightened",
+      "group": "foshan",
+      "faction": "enl",
+      "name": "Foshan Enlightened",
+      "name_zh": "佛山启蒙军",
+      "logo": "assets/foshan-enlightened.png",
+      "position": { "lat": 23.0215, "lng": 113.1214 },
+      "region": "Foshan, Guangdong, China",
+      "region_zh": "中国广东佛山",
+      "description": "The Ingress Enlightened community in Foshan, Guangdong, China.",
+      "description_zh": "中国广东佛山的 Ingress 启蒙军社群。",
+      "added": "2026-12-28"
     }
   ]
 }

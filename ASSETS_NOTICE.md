@@ -241,11 +241,13 @@ The asset will then be removed from `assets/`, `docs/assets/` and the generated 
 | `assets/erfurt-enlightened.png` | Ingress Enlightened Erfurt | [site](https://www.facebook.com/IngressEnlightenedErfurt/) | Facebook page avatar from facebook.com/IngressEnlightenedErfurt, used for identification only |
 | `assets/queensland-enlightened.png` | Queensland Enlightened | [site](https://www.facebook.com/QLDEnlightened/) | Facebook page avatar from facebook.com/QLDEnlightened, used for identification only |
 | `assets/malang-enlightened.png` | Enlightened Malang | [site](https://www.instagram.com/enl_malang/) | Facebook page avatar from facebook.com/enl.malang, used for identification only |
+| `assets/foshan-resistance.png` | Foshan Resistance | Not recorded | Logo submitted by @AgentDiary (t.me/AgentDiary), used for identification only |
+| `assets/foshan-enlightened.png` | Foshan Enlightened | Not recorded | Logo submitted by @AgentDiary (t.me/AgentDiary), used for identification only |
 | `assets/favicon.svg` | Awesome Ingress Gadget | Original artwork | Original artwork of this repository (MIT) |
 
 ## Notes / 说明
 
-- 208 assets are listed. 46 of them are shown as identifying use only: no licence for the artwork itself has been confirmed with the owner.
+- 210 assets are listed. 46 of them are shown as identifying use only: no licence for the artwork itself has been confirmed with the owner.
 - Several icons are a project's own favicon or Open Graph image. Where the source site states a licence or usage terms for its artwork, those terms govern; this table does not override them.
 - `smurfling-guide.ico` is the generic favicon that the site itself declares as its icon.
 - **For contributors:** when a pull request adds or replaces an image, add or update its row here in the same pull request, with the source URL. The pull request check does not verify this table automatically.
