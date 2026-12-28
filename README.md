@@ -851,6 +851,17 @@ Thanks to everyone who helped improve this list. PR authors are shown with their
 
 ## Changelog
 
+## [2026-12-28]
+
+### Added
+
+- **Twenty-seven more Regional Communities** were added from the Telegram community index (@IngressIndex): Fujian Resistance, Enlightened Hangzhou, Ingress Nanjing, Enlightened Shandong, Shandong Resistance, Shanghai Resistance, Enlightened Shenyang, Suzhou Resistance (RES Soochow), Taichung Resistance, Enlightened Tamil Nadu, Enlightened Spain, Enlightened Portugal (ENL.PT), Resistance Rijnmond, Enlightened Poland, Enlightened Pomorskie, Belarus Enlightened, Belarus Resistance, Enlightened Russia, Enlightened Saint Petersburg, Enlightened Tolyatti, Ohio Resistance, Enlightened Mexico (ENLMX), Resistência Brasil (RESBR), Academia IRPI, Resistencia Perú, Enlightened Colombia (ILUMINADOS) and ETP - Noticias Ingress — Shandong, Belarus and Mexico pair their two factions on one marker (Mexico Resistance now shares the Mexico marker with Enlightened Mexico).
+- **Fifteen more Regional Communities** were added from Facebook and Instagram: Enlightened Switzerland (Central Switzerland), Enlightened Netherlands, Enlightened Sri Lanka, Enlightened Amsterdam, Enlightened Team Peru, Enlightened Bulgaria, Ingress Vancouver Island Enlightened (IVIE), Austin Enlightened, Enlightened South Africa, Canberra Enlightened, Colorado Enlightened, Enlightened Stockholm, Enlightened Erfurt, Queensland Enlightened and Enlightened Malang — Sri Lanka, Peru, Austin and Stockholm now pair their two factions on one marker.
+
+### Changed
+
+- **Enlightened UK** and **ResistanceUK** now use the clearer Telegram channel avatars from t.me/enlightenedUK and t.me/JoinUKResistance.
+
 ## [2026-12-25]
 
 ### Added
