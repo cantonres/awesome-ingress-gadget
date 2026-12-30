@@ -425,13 +425,13 @@ An open-source front-end for finding Ingress mission banners by place, planning 
 
 <sub>commit 2026-12-28</sub>
 
-### [Mission Banner Cropper](https://softspot.nl/ingress/bannercropper/)
+### [Mission Banner Cropper](https://mekmek.nl/bannercropper/)
 
 A modified mission banner cropper with correct Ingress Prime badge spacing and extra functions.
 
 **Tags:** `banners` · `cropper` · `tool`
 
-**Links:** [Website](https://softspot.nl/ingress/bannercropper/) · [Mirror](https://mekmek.nl/bannercropper/)
+**Links:** [Website](https://mekmek.nl/bannercropper/) · [Mirror](https://softspot.nl/ingress/bannercropper/)
 
 
 ### [Ultimate Mission Maker](https://umm.vashiru.tech/)

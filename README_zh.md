@@ -425,13 +425,13 @@ _5 个项目_
 
 <sub>最新提交 2026-12-28</sub>
 
-### [Mission Banner Cropper](https://softspot.nl/ingress/bannercropper/)
+### [Mission Banner Cropper](https://mekmek.nl/bannercropper/)
 
 改进版任务拼图裁切工具，修正 Ingress Prime 徽章间距并增加额外功能。
 
 **标签:** `banners` · `cropper` · `tool`
 
-**链接:** [网站](https://softspot.nl/ingress/bannercropper/) · [镜像](https://mekmek.nl/bannercropper/)
+**链接:** [网站](https://mekmek.nl/bannercropper/) · [镜像](https://softspot.nl/ingress/bannercropper/)
 
 
 ### [Ultimate Mission Maker](https://umm.vashiru.tech/)
