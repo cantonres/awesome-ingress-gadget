@@ -423,7 +423,7 @@ _5 个项目_
 
 **链接:** [网站](https://www.openbanners.org/) · [GitHub](https://github.com/Gamer1120/OpenBanners)
 
-<sub>最新提交 2026-12-28</sub>
+<sub>最新提交 2026-12-30</sub>
 
 ### [Mission Banner Cropper](https://mekmek.nl/bannercropper/)
 
@@ -547,7 +547,7 @@ _2 个项目_
 
 **链接:** [网站](https://shards.ingress.observer/) · [GitHub](https://github.com/g0ddag/ingress-shards-i18n)
 
-<sub>最新提交 2026-12-25</sub>
+<sub>最新提交 2026-12-30</sub>
 
 ## 活动：首周六
 
@@ -635,7 +635,7 @@ _6 个项目_
 
 **链接:** [GitHub](https://github.com/g0ddag/xm-gatekeeper) · [Telegram](https://t.me/XMGatekeeperBot)
 
-<sub>最新提交 2026-12-25</sub>
+<sub>最新提交 2026-12-30</sub>
 
 ### [ING-reCAPTCHA](https://github.com/szres/ING-reCAPTCHA)
 
