@@ -976,7 +976,7 @@
         },
         {
           "name": "Mission Banner Cropper",
-          "url": "https://softspot.nl/ingress/bannercropper/",
+          "url": "https://mekmek.nl/bannercropper/",
           "description": "A modified mission banner cropper with correct Ingress Prime badge spacing and extra functions.",
           "description_zh": "改进版任务拼图裁切工具，修正 Ingress Prime 徽章间距并增加额外功能。",
           "tags": [
@@ -992,12 +992,12 @@
             {
               "label": "Website",
               "label_zh": "网站",
-              "url": "https://softspot.nl/ingress/bannercropper/"
+              "url": "https://mekmek.nl/bannercropper/"
             },
             {
               "label": "Mirror",
               "label_zh": "镜像",
-              "url": "https://mekmek.nl/bannercropper/"
+              "url": "https://softspot.nl/ingress/bannercropper/"
             }
           ]
         },
